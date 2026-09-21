@@ -1,0 +1,68 @@
+# ── Capital & universe ──────────────────────────────────────────────
+capital: 100000.0          # starting virtual capital (INR)
+currency: INR
+
+# NIFTY-50 large-cap watchlist. Add/remove tickers freely (must be .NS or .BO).
+universe:
+  - RELIANCE.NS
+  - HDFCBANK.NS
+  - ICICIBANK.NS
+  - INFY.NS
+  - TCS.NS
+  - SBIN.NS
+  - BHARTIARTL.NS
+  - ITC.NS
+  - LT.NS
+  - KOTAKBANK.NS
+  - AXISBANK.NS
+  - TITAN.NS
+  - SUNPHARMA.NS
+  - MARUTI.NS
+  - BEL.NS
+
+# ── Risk ──────────────────────────────────────────────────────────────
+risk:
+  max_positions: 5          # max concurrent open positions
+  max_position_pct: 0.20    # max 20% of portfolio value in one position
+  daily_loss_limit_pct: 0.03 # -3% day P&L → flatten all + lock (no new buys today)
+  atr_stop_mult: 2.0        # position sizing: risk 1% of portfolio per 2×ATR move
+  risk_per_trade_pct: 0.01
+  vix_threshold: 20.0       # ^INDIAVIX above this → CAUTIOUS (half size)
+  vix_hard_threshold: 28.0  # ^INDIAVIX above this → NO_NEW_BUYS
+
+# ── Scoring (fixed, documented weights — deterministic core) ──────────
+scoring:
+  weights:
+    technical: 0.35
+    fundamental: 0.30
+    news: 0.20
+    event: 0.15            # event-study "last time X happened" bias
+  buy_threshold: 30.0       # score >= this → BUY candidate
+  sell_threshold: -25.0     # score <= this → SELL existing position
+
+# ── LLM advisory (never in the order path) ────────────────────────────
+llm:
+  max_calls_per_run: 15     # HARD cap; run works fully deterministic at 0
+  temperature: 0
+  groq_model: llama-3.3-70b-versatile
+  gemini_model: gemini-2.5-flash-lite
+  advise_top_n: 3           # only top-N ranked candidates get an LLM verdict
+
+# ── News sources ──────────────────────────────────────────────────────
+outlets:
+  primary:                  # Indian outlets — headlines must match one of these
+    - moneycontrol.com
+    - economictimes.indiatimes.com
+    - livemint.com
+    - business-standard.com
+    - financialexpress.com
+    - ndtvprofit.com
+  secondary:                # allowed but weighted lower in news agent
+    - reuters.com
+    - bloomberg.com
+
+# ── Schedule ──────────────────────────────────────────────────────────
+schedule:
+  # GitHub Actions cron: '30 10 * * 1-5'  →  Mon–Fri 10:30 UTC = 16:00 IST,
+  # i.e. ~30 min after NSE close (15:30 IST), so the full day's data is in.
+  note: "Runs once daily after NSE close. No laptop needed — GitHub's cloud runs it."

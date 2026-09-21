@@ -1,0 +1,21 @@
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# ── Secrets (NEVER commit real keys) ───────────────────────────────────
+.env
+*.pem
+*.key
+
+# ── OS / editors ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NOTE: data/state.json is intentionally TRACKED — the daily workflow
+# commits the updated portfolio state back to the repo after each run.
