@@ -128,16 +128,22 @@ All news inputs are **keyless RSS feeds** — no API keys, no usage quotas:
   stock (~top 15 + held), filtered through an Indian-outlet allowlist
   (Moneycontrol, Economic Times, Livemint, Business Standard, Financial
   Express, NDTV Profit; Reuters/Bloomberg as lower-weighted secondary).
-- **Livemint Markets RSS** (`livemint.com/rss/markets`) — fetched **once
-  per run**, then filtered per ticker by whole-word company-name keyword
-  matching (`company_keywords` in settings). Headlines are deduped against
-  the Google News results by normalized title, keeping the publisher name.
+- **General market RSS feeds** — fetched **once per run**, then filtered
+  per ticker by whole-word company-name keyword matching
+  (`company_keywords` in settings). Headlines are deduped against the
+  Google News results by normalized title, keeping the publisher name.
+  - Livemint Markets (`livemint.com/rss/markets`)
+  - Hindu BusinessLine Markets
+    (`thehindubusinessline.com/markets/feeder/default.rss`)
+  - NDTV Profit Latest (`feeds.feedburner.com/ndtvprofit-latest`)
 
 Dead feeds never break a run: each general feed records its own ok/failed
 status in the API/data health section of the report. Verified 2026-09-21 —
 **dropped candidates:** Moneycontrol `latestnews.xml` (stale, Apr 2024),
 `marketnews.xml`/`stocks.xml` (503), `economy.xml` (502); Economic Times
-markets RSS (bot-blocked, returns an HTML error page). These can be
+markets RSS (bot-blocked, returns an HTML error page); Business Standard
+markets RSS (403 bot-block); Financial Express (no native RSS — page
+redirects to HTML). These can be
 re-added in `src/data/news.py: GENERAL_FEEDS` if they come back to life.
 
 ## Cost model (per paper order)

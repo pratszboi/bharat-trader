@@ -111,16 +111,27 @@ def fetch_headlines(query: str, primary: list[str], secondary: list[str],
 
 
 # ── General Indian market feeds (keyless RSS, fetched ONCE per run) ──
-# Verified 2026-09-21. Dropped candidates (do NOT re-add without checking):
+# Verified 2026-09-21 (all HTTP 200, fresh <48h items from a datacenter IP).
+# Dropped candidates (do NOT re-add without checking):
 #   moneycontrol latestnews.xml — resolves but STALE (items from Apr 2024)
 #   moneycontrol marketnews.xml / stocks.xml — HTTP 503
 #   moneycontrol economy.xml — HTTP 502
 #   economictimes markets/rss.cms, markets/stocks/rss.cms — bot-blocked
 #       (returns an HTML error page with HTTP 200)
+#   business-standard.com/rss/markets-106.rss — 403 bot-block
+#   financialexpress.com market pages — no native RSS (redirects to HTML)
 GENERAL_FEEDS = [
     {"name": "livemint-markets",
      "url": "https://www.livemint.com/rss/markets",
      "outlet": "livemint.com",
+     "tier": "primary"},
+    {"name": "businessline-markets",
+     "url": "https://www.thehindubusinessline.com/markets/feeder/default.rss",
+     "outlet": "thehindubusinessline.com",
+     "tier": "primary"},
+    {"name": "ndtvprofit-latest",
+     "url": "https://feeds.feedburner.com/ndtvprofit-latest",
+     "outlet": "ndtvprofit.com",
      "tier": "primary"},
 ]
 
