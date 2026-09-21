@@ -64,6 +64,14 @@ class LLMClient:
         self.gemini_model = gemini_model
         self.temperature = temperature
         self.provider_used: str | None = None
+        self.attempts: list[dict] = []  # {"provider","ok","reason"} per try
+
+    def _log_attempt(self, provider: str, ok: bool, reason: str = "") -> None:
+        try:
+            self.attempts.append({"provider": provider, "ok": bool(ok),
+                                  "reason": str(reason)[:120]})
+        except Exception:
+            pass
 
     def available(self) -> bool:
         if not self.budget.allow():
@@ -74,6 +82,7 @@ class LLMClient:
     def _try_groq(self, prompt: str) -> str | None:
         key = os.environ.get("GROQ_API_KEY")
         if not key:
+            self._log_attempt("groq", False, "no API key set")
             return None
         try:
             from groq import Groq
@@ -85,13 +94,16 @@ class LLMClient:
                 max_tokens=300,
                 response_format={"type": "json_object"},
             )
+            self._log_attempt("groq", True)
             return resp.choices[0].message.content or ""
-        except Exception:
+        except Exception as e:
+            self._log_attempt("groq", False, f"{type(e).__name__}")
             return None
 
     def _try_gemini(self, prompt: str) -> str | None:
         key = os.environ.get("GEMINI_API_KEY")
         if not key:
+            self._log_attempt("gemini", False, "no API key set")
             return None
         try:
             import google.generativeai as genai
@@ -102,8 +114,10 @@ class LLMClient:
                                    "max_output_tokens": 300,
                                    "response_mime_type": "application/json"})
             resp = model.generate_content(prompt)
+            self._log_attempt("gemini", True)
             return (getattr(resp, "text", "") or "").strip()
-        except Exception:
+        except Exception as e:
+            self._log_attempt("gemini", False, f"{type(e).__name__}")
             return None
 
     def complete_json(self, prompt: str) -> dict | None:

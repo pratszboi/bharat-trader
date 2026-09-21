@@ -101,9 +101,121 @@ def fetch_headlines(query: str, primary: list[str], secondary: list[str],
                 "link": link,
                 "published": getattr(e, "published", ""),
                 "tier": tier,
+                "feed": "google-news",
             })
             if len(out) >= max_items:
                 break
     except Exception:
         return out  # partial results are fine; never raise
     return out
+
+
+# ── General Indian market feeds (keyless RSS, fetched ONCE per run) ──
+# Verified 2026-09-21. Dropped candidates (do NOT re-add without checking):
+#   moneycontrol latestnews.xml — resolves but STALE (items from Apr 2024)
+#   moneycontrol marketnews.xml / stocks.xml — HTTP 503
+#   moneycontrol economy.xml — HTTP 502
+#   economictimes markets/rss.cms, markets/stocks/rss.cms — bot-blocked
+#       (returns an HTML error page with HTTP 200)
+GENERAL_FEEDS = [
+    {"name": "livemint-markets",
+     "url": "https://www.livemint.com/rss/markets",
+     "outlet": "livemint.com",
+     "tier": "primary"},
+]
+
+_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+
+
+def fetch_general_feeds(health=None, max_items: int = 60) -> list[dict]:
+    """Fetch each general market feed once. Returns headline dicts with
+    'feed' set to the feed name. Records per-feed ok/failed into the health
+    tracker (if given). A dead feed never breaks the run — it's skipped."""
+    out: list[dict] = []
+    for feed in GENERAL_FEEDS:
+        name = feed.get("name", "?")
+        try:
+            resp = requests.get(feed["url"], timeout=20,
+                                headers={"User-Agent": _UA})
+            resp.raise_for_status()
+            parsed = feedparser.parse(resp.content)
+            entries = getattr(parsed, "entries", []) or []
+            n = 0
+            for e in entries[:max_items]:
+                title = _clean(getattr(e, "title", ""))
+                if not title:
+                    continue
+                out.append({
+                    "title": title,
+                    "source": feed.get("outlet", name),
+                    "link": getattr(e, "link", "") or "",
+                    "published": getattr(e, "published", ""),
+                    "tier": feed.get("tier", "primary"),
+                    "feed": name,
+                })
+                n += 1
+            if health is not None:
+                health.record("news_" + name.replace("-", "_"), n > 0,
+                              item=name,
+                              reason="" if n else "no entries parsed")
+        except Exception as ex:
+            if health is not None:
+                try:
+                    health.record("news_" + name.replace("-", "_"), False,
+                                  item=name,
+                                  reason=type(ex).__name__)
+                except Exception:
+                    pass
+    return out
+
+
+_WORD_RE = re.compile(r"[a-z0-9]+")
+
+
+def _words(s: str) -> set[str]:
+    return set(_WORD_RE.findall((s or "").lower()))
+
+
+def filter_by_keywords(headlines: list[dict],
+                       keywords: list[str]) -> list[dict]:
+    """Keep headlines mentioning the company: every word of at least one
+    keyword must appear as a whole word in the title. Whole-word matching
+    avoids 'itc' matching 'critical'. Never raises."""
+    try:
+        kws = [k for k in (keywords or []) if k]
+        if not kws:
+            return []
+        kw_sets = [_words(k) for k in kws]
+        kw_sets = [s for s in kw_sets if s]
+        out = []
+        for h in headlines or []:
+            tw = _words(str(h.get("title", "")))
+            if any(ks <= tw for ks in kw_sets):
+                out.append(h)
+        return out
+    except Exception:
+        return []
+
+
+def _norm_title(t: str) -> str:
+    return "".join(_WORD_RE.findall((t or "").lower()))
+
+
+def dedup(headlines: list[dict]) -> list[dict]:
+    """Drop duplicate headlines by normalized title. When two copies of the
+    same story exist, keep the one with a publisher name. Never raises."""
+    try:
+        seen: dict[str, dict] = {}
+        for h in headlines or []:
+            key = _norm_title(str(h.get("title", "")))
+            if not key:
+                continue
+            prev = seen.get(key)
+            if prev is None:
+                seen[key] = h
+            elif not str(prev.get("source", "")) and h.get("source"):
+                seen[key] = h  # prefer the copy that names its publisher
+        return list(seen.values())
+    except Exception:
+        return list(headlines or [])

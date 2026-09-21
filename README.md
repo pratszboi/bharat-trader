@@ -117,7 +117,28 @@ python -m pytest tests -q            # test suite
 
 All behaviour lives in `config/settings.yaml`: starting capital, the
 universe list (any `.NS`/`.BO` tickers), risk limits, scoring weights &
-thresholds, LLM budget, and the news outlet allowlist.
+thresholds, LLM budget, the news outlet allowlist, and per-company keyword
+lists used to match general RSS feeds against tickers.
+
+## News sources
+
+All news inputs are **keyless RSS feeds** — no API keys, no usage quotas:
+
+- **Per-ticker Google News RSS** (India edition) — one query per stage-2
+  stock (~top 15 + held), filtered through an Indian-outlet allowlist
+  (Moneycontrol, Economic Times, Livemint, Business Standard, Financial
+  Express, NDTV Profit; Reuters/Bloomberg as lower-weighted secondary).
+- **Livemint Markets RSS** (`livemint.com/rss/markets`) — fetched **once
+  per run**, then filtered per ticker by whole-word company-name keyword
+  matching (`company_keywords` in settings). Headlines are deduped against
+  the Google News results by normalized title, keeping the publisher name.
+
+Dead feeds never break a run: each general feed records its own ok/failed
+status in the API/data health section of the report. Verified 2026-09-21 —
+**dropped candidates:** Moneycontrol `latestnews.xml` (stale, Apr 2024),
+`marketnews.xml`/`stocks.xml` (503), `economy.xml` (502); Economic Times
+markets RSS (bot-blocked, returns an HTML error page). These can be
+re-added in `src/data/news.py: GENERAL_FEEDS` if they come back to life.
 
 ## Cost model (per paper order)
 

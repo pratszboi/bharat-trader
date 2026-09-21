@@ -66,3 +66,74 @@ def latest_date_str(df: pd.DataFrame) -> str | None:
         return pd.to_datetime(df.index[-1]).strftime("%Y-%m-%d")
     except Exception:
         return None
+
+
+def _extract_batch_ticker(batch: pd.DataFrame, ticker: str) -> pd.DataFrame:
+    """Pull one ticker's OHLC out of a yfinance batch-download frame.
+
+    Handles the layouts yfinance emits across versions:
+      MultiIndex (ticker, field)  — group_by='ticker'
+      MultiIndex (field, ticker)  — group_by='column' (recent default)
+      flat columns               — single-ticker batch
+    Returns an empty DataFrame when the ticker has no data.
+    """
+    try:
+        if batch is None or batch.empty:
+            return pd.DataFrame()
+        cols = batch.columns
+        if isinstance(cols, pd.MultiIndex):
+            lvl0 = [str(c) for c in cols.get_level_values(0)]
+            lvl1 = [str(c) for c in cols.get_level_values(1)]
+            if ticker in lvl0:                      # (ticker, field)
+                sub = batch[ticker]
+            elif ticker in lvl1:                    # (field, ticker)
+                sub = batch.xs(ticker, level=1, axis=1)
+            else:
+                return pd.DataFrame()
+        else:
+            sub = batch
+        norm = _flat_ohlc(sub)
+        return norm if norm is not None else pd.DataFrame()
+    except Exception:
+        return pd.DataFrame()
+
+
+def fetch_batch(tickers: list[str], period: str = "10y",
+                fallback_period: str = "5y") -> tuple[dict, dict]:
+    """ONE yfinance download for many tickers (threads enabled).
+
+    Tickers that come back empty on the long period are retried once with
+    ``fallback_period`` (newer listings sometimes fail on long periods even
+    though their shorter history exists). Returns ``(data, meta)`` where
+    data is {ticker: normalized OHLC DataFrame} and meta carries
+    {"fallback_used": [tickers]}. Tickers with no usable data map to an
+    empty DataFrame — never raises.
+    """
+    meta: dict = {"fallback_used": []}
+    out: dict[str, pd.DataFrame] = {}
+    try:
+        tickers = [t for t in dict.fromkeys(tickers or []) if t]
+        if not tickers:
+            return out, meta
+        batch = yf.download(tickers, period=period,
+                            progress=False, auto_adjust=True, threads=True,
+                            group_by="column")
+        for t in tickers:
+            out[t] = _extract_batch_ticker(batch, t)
+        missing = [t for t in tickers
+                   if out[t] is None or getattr(out[t], "empty", True)]
+        if missing and fallback_period and fallback_period != period:
+            try:
+                fb = yf.download(missing, period=fallback_period,
+                                 progress=False, auto_adjust=True,
+                                 threads=True, group_by="column")
+                for t in missing:
+                    alt = _extract_batch_ticker(fb, t)
+                    if alt is not None and not getattr(alt, "empty", True):
+                        out[t] = alt
+                        meta["fallback_used"].append(t)
+            except Exception:
+                pass
+        return out, meta
+    except Exception:
+        return {t: pd.DataFrame() for t in (tickers or [])}, meta

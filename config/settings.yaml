@@ -2,23 +2,110 @@
 capital: 100000.0          # starting virtual capital (INR)
 currency: INR
 
-# NIFTY-50 large-cap watchlist. Add/remove tickers freely (must be .NS or .BO).
+# NIFTY-100 watchlist (best knowledge of constituents, 2026). Each entry
+# carries a sector tag used by the sector-aware layer (src/agents/sector.py).
+# Tickers must be .NS or .BO. Dead tickers are skipped gracefully at runtime.
 universe:
-  - RELIANCE.NS
-  - HDFCBANK.NS
-  - ICICIBANK.NS
-  - INFY.NS
-  - TCS.NS
-  - SBIN.NS
-  - BHARTIARTL.NS
-  - ITC.NS
-  - LT.NS
-  - KOTAKBANK.NS
-  - AXISBANK.NS
-  - TITAN.NS
-  - SUNPHARMA.NS
-  - MARUTI.NS
-  - BEL.NS
+  - {ticker: RELIANCE.NS, sector: Energy}
+  - {ticker: HDFCBANK.NS, sector: Banking}
+  - {ticker: ICICIBANK.NS, sector: Banking}
+  - {ticker: INFY.NS, sector: IT}
+  - {ticker: TCS.NS, sector: IT}
+  - {ticker: SBIN.NS, sector: Banking}
+  - {ticker: BHARTIARTL.NS, sector: Telecom}
+  - {ticker: ITC.NS, sector: FMCG}
+  - {ticker: LT.NS, sector: Industrials}
+  - {ticker: KOTAKBANK.NS, sector: Banking}
+  - {ticker: AXISBANK.NS, sector: Banking}
+  - {ticker: TITAN.NS, sector: Consumer Durables}
+  - {ticker: SUNPHARMA.NS, sector: Pharma}
+  - {ticker: MARUTI.NS, sector: Auto}
+  - {ticker: BEL.NS, sector: Industrials}
+  - {ticker: HCLTECH.NS, sector: IT}
+  - {ticker: NTPC.NS, sector: Energy}
+  - {ticker: TATAPOWER.NS, sector: Energy}
+  - {ticker: POWERGRID.NS, sector: Energy}
+  - {ticker: ONGC.NS, sector: Energy}
+  - {ticker: COALINDIA.NS, sector: Energy}
+  - {ticker: TATASTEEL.NS, sector: Metals}
+  - {ticker: JSWSTEEL.NS, sector: Metals}
+  - {ticker: HINDALCO.NS, sector: Metals}
+  - {ticker: VEDL.NS, sector: Metals}
+  - {ticker: NMDC.NS, sector: Metals}
+  - {ticker: ULTRACEMCO.NS, sector: Cement}
+  - {ticker: SHREECEM.NS, sector: Cement}
+  - {ticker: AMBUJACEM.NS, sector: Cement}
+  - {ticker: GRASIM.NS, sector: Cement}
+  - {ticker: HINDUNILVR.NS, sector: FMCG}
+  - {ticker: NESTLEIND.NS, sector: FMCG}
+  - {ticker: BRITANNIA.NS, sector: FMCG}
+  - {ticker: DABUR.NS, sector: FMCG}
+  - {ticker: GODREJCP.NS, sector: FMCG}
+  - {ticker: MARICO.NS, sector: FMCG}
+  - {ticker: TATACONSUM.NS, sector: FMCG}
+  - {ticker: VBL.NS, sector: FMCG}
+  - {ticker: DRREDDY.NS, sector: Pharma}
+  - {ticker: CIPLA.NS, sector: Pharma}
+  - {ticker: DIVISLAB.NS, sector: Pharma}
+  - {ticker: LUPIN.NS, sector: Pharma}
+  - {ticker: TORNTPHARM.NS, sector: Pharma}
+  - {ticker: ZYDUSLIFE.NS, sector: Pharma}
+  - {ticker: AUROPHARMA.NS, sector: Pharma}
+  - {ticker: WIPRO.NS, sector: IT}
+  - {ticker: TECHM.NS, sector: IT}
+  - {ticker: LTM.NS, sector: IT}
+  - {ticker: PERSISTENT.NS, sector: IT}
+  - {ticker: COFORGE.NS, sector: IT}
+  - {ticker: MPHASIS.NS, sector: IT}
+  - {ticker: M&M.NS, sector: Auto}
+  - {ticker: EICHERMOT.NS, sector: Auto}
+  - {ticker: TVSMOTOR.NS, sector: Auto}
+  - {ticker: HEROMOTOCO.NS, sector: Auto}
+  - {ticker: BAJAJ-AUTO.NS, sector: Auto}
+  - {ticker: ASHOKLEY.NS, sector: Auto}
+  - {ticker: BOSCHLTD.NS, sector: Auto}
+  - {ticker: BAJFINANCE.NS, sector: Financials}
+  - {ticker: BAJAJFINSV.NS, sector: Financials}
+  - {ticker: CHOLAFIN.NS, sector: Financials}
+  - {ticker: MUTHOOTFIN.NS, sector: Financials}
+  - {ticker: SHRIRAMFIN.NS, sector: Financials}
+  - {ticker: RECLTD.NS, sector: Financials}
+  - {ticker: PFC.NS, sector: Financials}
+  - {ticker: SBILIFE.NS, sector: Insurance}
+  - {ticker: HDFCLIFE.NS, sector: Insurance}
+  - {ticker: ICICIPRULI.NS, sector: Insurance}
+  - {ticker: ICICIGI.NS, sector: Insurance}
+  - {ticker: INDUSINDBK.NS, sector: Banking}
+  - {ticker: BANKBARODA.NS, sector: Banking}
+  - {ticker: PNB.NS, sector: Banking}
+  - {ticker: CANBK.NS, sector: Banking}
+  - {ticker: IDFCFIRSTB.NS, sector: Banking}
+  - {ticker: FEDERALBNK.NS, sector: Banking}
+  - {ticker: AUBANK.NS, sector: Banking}
+  - {ticker: BPCL.NS, sector: Energy}
+  - {ticker: IOC.NS, sector: Energy}
+  - {ticker: GAIL.NS, sector: Energy}
+  - {ticker: ADANIGREEN.NS, sector: Energy}
+  - {ticker: DLF.NS, sector: Realty}
+  - {ticker: GODREJPROP.NS, sector: Realty}
+  - {ticker: OBEROIRLTY.NS, sector: Realty}
+  - {ticker: SRF.NS, sector: Chemicals}
+  - {ticker: PIIND.NS, sector: Chemicals}
+  - {ticker: UPL.NS, sector: Chemicals}
+  - {ticker: COROMANDEL.NS, sector: Chemicals}
+  - {ticker: DIXON.NS, sector: Consumer Durables}
+  - {ticker: VOLTAS.NS, sector: Consumer Durables}
+  - {ticker: HAVELLS.NS, sector: Consumer Durables}
+  - {ticker: SIEMENS.NS, sector: Industrials}
+  - {ticker: ABB.NS, sector: Industrials}
+  - {ticker: HAL.NS, sector: Industrials}
+  - {ticker: CUMMINSIND.NS, sector: Industrials}
+  - {ticker: ADANIENT.NS, sector: Conglomerate}
+  - {ticker: ADANIPORTS.NS, sector: Infrastructure}
+  - {ticker: INDUSTOWER.NS, sector: Telecom}
+  - {ticker: INDIGO.NS, sector: Services}
+  - {ticker: DMART.NS, sector: Retail}
+  - {ticker: TRENT.NS, sector: Retail}
 
 # ── Risk ──────────────────────────────────────────────────────────────
 risk:
@@ -30,15 +117,29 @@ risk:
   vix_threshold: 20.0       # ^INDIAVIX above this → CAUTIOUS (half size)
   vix_hard_threshold: 28.0  # ^INDIAVIX above this → NO_NEW_BUYS
 
+# ── Data ──────────────────────────────────────────────────────────────
+data:
+  long_period: "10y"        # batch price history for stage-1 + longterm memory
+  fallback_period: "5y"     # used if the long download returns too little data
+  min_batch_coverage: 0.5   # need ≥50% of tickers with data, else try fallback
+  stage2_top_n: 15          # stage-1 shortlist size for the expensive stage 2
+  info_sleep_s: 0.5         # politeness delay between yfinance .info calls
+
 # ── Scoring (fixed, documented weights — deterministic core) ──────────
+# Composite scale: [-100, +100]. Agent sub-scores:
+#   technical, fundamental, news, event → already ±100
+#   longterm, sector → 0–100 scales, converted via (x − 50) × 2
+# The sector score tilts the fundamental part by ±20 max ("sector lens"):
+#   fundamental_part = clamp(fundamental ± sector_tilt).
 scoring:
   weights:
-    technical: 0.35
-    fundamental: 0.30
-    news: 0.20
-    event: 0.15            # event-study "last time X happened" bias
+    technical: 0.30
+    longterm: 0.15      # 10-year statistical memory (CAGR, drawdown, ATH…)
+    fundamental: 0.20   # sector-adjusted via SECTOR_LENS inside the agent
+    news: 0.15
+    event: 0.20         # event-study "last time X happened" bias
   buy_threshold: 30.0       # score >= this → BUY candidate
-  sell_threshold: -25.0     # score <= this → SELL existing position
+  sell_threshold: -25.0      # score <= this → SELL existing position
 
 # ── LLM advisory (never in the order path) ────────────────────────────
 llm:
@@ -60,6 +161,112 @@ outlets:
   secondary:                # allowed but weighted lower in news agent
     - reuters.com
     - bloomberg.com
+
+# Company name keywords for matching general RSS feeds (Livemint markets)
+# against tickers. Matching is whole-word on the headline, so "itc" will
+# NOT match "critical". Used for the once-per-run general feeds; the
+# per-ticker Google News queries (stage-2 top 15) don't need these.
+company_keywords:
+  RELIANCE.NS: ["reliance", "ril"]
+  HDFCBANK.NS: ["hdfc bank"]
+  ICICIBANK.NS: ["icici bank"]
+  INFY.NS: ["infosys"]
+  TCS.NS: ["tcs", "tata consultancy"]
+  SBIN.NS: ["sbi", "state bank"]
+  BHARTIARTL.NS: ["bharti airtel", "airtel"]
+  ITC.NS: ["itc"]
+  LT.NS: ["larsen", "l&t"]
+  KOTAKBANK.NS: ["kotak"]
+  AXISBANK.NS: ["axis bank"]
+  TITAN.NS: ["titan"]
+  SUNPHARMA.NS: ["sun pharma"]
+  MARUTI.NS: ["maruti"]
+  BEL.NS: ["bel", "bharat electronics"]
+  HCLTECH.NS: ["hcltech", "hcl tech"]
+  NTPC.NS: ["ntpc"]
+  TATAPOWER.NS: ["tata power"]
+  POWERGRID.NS: ["powergrid", "power grid"]
+  ONGC.NS: ["ongc"]
+  COALINDIA.NS: ["coal india"]
+  TATASTEEL.NS: ["tata steel"]
+  JSWSTEEL.NS: ["jsw steel"]
+  HINDALCO.NS: ["hindalco"]
+  VEDL.NS: ["vedanta"]
+  NMDC.NS: ["nmdc"]
+  ULTRACEMCO.NS: ["ultratech"]
+  SHREECEM.NS: ["shree cement"]
+  AMBUJACEM.NS: ["ambuja cement", "ambuja"]
+  GRASIM.NS: ["grasim"]
+  HINDUNILVR.NS: ["hul", "hindustan unilever"]
+  NESTLEIND.NS: ["nestle"]
+  BRITANNIA.NS: ["britannia"]
+  DABUR.NS: ["dabur"]
+  GODREJCP.NS: ["godrej consumer"]
+  MARICO.NS: ["marico"]
+  TATACONSUM.NS: ["tata consumer"]
+  VBL.NS: ["varun beverages"]
+  DRREDDY.NS: ["dr reddy", "reddy laboratories"]
+  CIPLA.NS: ["cipla"]
+  DIVISLAB.NS: ["divis laboratories", "divis"]
+  LUPIN.NS: ["lupin"]
+  TORNTPHARM.NS: ["torrent pharma", "torrent"]
+  ZYDUSLIFE.NS: ["zydus"]
+  AUROPHARMA.NS: ["aurobindo"]
+  WIPRO.NS: ["wipro"]
+  TECHM.NS: ["tech mahindra"]
+  LTM.NS: ["ltimindtree", "lti mindtree"]
+  PERSISTENT.NS: ["persistent systems"]
+  COFORGE.NS: ["coforge"]
+  MPHASIS.NS: ["mphasis"]
+  M&M.NS: ["mahindra"]
+  EICHERMOT.NS: ["eicher"]
+  TVSMOTOR.NS: ["tvs motor"]
+  HEROMOTOCO.NS: ["hero motocorp"]
+  BAJAJ-AUTO.NS: ["bajaj auto"]
+  ASHOKLEY.NS: ["ashok leyland"]
+  BOSCHLTD.NS: ["bosch"]
+  BAJFINANCE.NS: ["bajaj finance"]
+  BAJAJFINSV.NS: ["bajaj finserv"]
+  CHOLAFIN.NS: ["cholamandalam", "chola"]
+  MUTHOOTFIN.NS: ["muthoot"]
+  SHRIRAMFIN.NS: ["shriram finance"]
+  RECLTD.NS: ["rural electrification", "rec limited"]
+  PFC.NS: ["power finance", "pfc"]
+  SBILIFE.NS: ["sbi life"]
+  HDFCLIFE.NS: ["hdfc life"]
+  ICICIPRULI.NS: ["icici prudential", "icici pru"]
+  ICICIGI.NS: ["icici lombard"]
+  INDUSINDBK.NS: ["indusind"]
+  BANKBARODA.NS: ["bank of baroda"]
+  PNB.NS: ["pnb", "punjab national"]
+  CANBK.NS: ["canara"]
+  IDFCFIRSTB.NS: ["idfc first"]
+  FEDERALBNK.NS: ["federal bank"]
+  AUBANK.NS: ["au small finance", "au bank"]
+  BPCL.NS: ["bharat petroleum", "bpcl"]
+  IOC.NS: ["indian oil", "ioc"]
+  GAIL.NS: ["gail"]
+  ADANIGREEN.NS: ["adani green"]
+  DLF.NS: ["dlf"]
+  GODREJPROP.NS: ["godrej properties"]
+  OBEROIRLTY.NS: ["oberoi realty"]
+  SRF.NS: ["srf"]
+  PIIND.NS: ["pi industries"]
+  UPL.NS: ["upl"]
+  COROMANDEL.NS: ["coromandel"]
+  DIXON.NS: ["dixon"]
+  VOLTAS.NS: ["voltas"]
+  HAVELLS.NS: ["havells"]
+  SIEMENS.NS: ["siemens"]
+  ABB.NS: ["abb"]
+  HAL.NS: ["hindustan aeronautics", "hal"]
+  CUMMINSIND.NS: ["cummins"]
+  ADANIENT.NS: ["adani enterprises"]
+  ADANIPORTS.NS: ["adani ports", "apsez"]
+  INDUSTOWER.NS: ["indus towers"]
+  INDIGO.NS: ["indigo", "interglobe"]
+  DMART.NS: ["dmart", "avenue supermarts"]
+  TRENT.NS: ["trent"]
 
 # ── Schedule ──────────────────────────────────────────────────────────
 schedule:

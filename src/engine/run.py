@@ -1,14 +1,18 @@
-"""Bharat Trader — daily paper-trading engine.
+"""Bharat Trader — daily paper-trading engine (v2).
 
-Pipeline:
-  load config + state → regime check → fetch market data → multi-agent
-  fan-out (technical/fundamental/news) → event-study bias → deterministic
-  weighted score → rank → LLM second opinion (advisory only, top-N) →
-  risk gates → execute rebalances → event-study update → save state →
-  build + send daily report.
+Two-stage pipeline over a ~100-ticker NIFTY-100 universe:
+  Stage 0: ONE batch yfinance download (10y, threads) reused for everything.
+  Stage 1 (cheap, all tickers): technical + 10y-statistical-memory screen → rank.
+  Stage 2 (top 15 + current holdings): news sentiment, fundamentals
+           (sector-lens adjusted), sector-relative score, event-study bias →
+           final deterministic score.
+  Then: LLM second opinion (advisory only, top-3, ≤15 calls) → risk gates →
+  rebalance → event-study update → save state → research files → report →
+  notify.
 
 The deterministic score is the ONLY thing the order path uses. The LLM
 may add commentary; if it fails or no keys are set, everything still runs.
+Every external call is failure-safe and recorded in the health tracker.
 
 Usage:
   python -m src.engine.run            # full run (saves state, notifies)
@@ -17,17 +21,21 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
 import yaml
 
-from src.agents import advisor, event_study, fundamental, news_agent, scorer, technical
+from src.agents import (advisor, event_study, fundamental, longterm,
+                        news_agent, scorer, sector, technical)
 from src.broker.paper import PaperBroker
 from src.data import market, news
+from src.data.health import HealthTracker
 from src.llm.client import LLMClient, LLMBudget
 from src.notify import email as email_notify
 from src.notify import report as report_mod
+from src.notify import research as research_mod
 from src.notify import telegram as tg
 from src.risk import guards
 from src.store import state as store
@@ -49,6 +57,39 @@ def _today() -> str:
     return datetime.now(IST).date().isoformat()
 
 
+def _parse_universe(raw: list) -> tuple[list[str], dict[str, str]]:
+    """Accept [{ticker, sector}] or legacy [ticker-str]."""
+    tickers, sectors = [], {}
+    for u in raw or []:
+        try:
+            if isinstance(u, dict):
+                t = str(u.get("ticker", "")).strip()
+                s = str(u.get("sector", "") or "unknown").strip() or "unknown"
+            else:
+                t, s = str(u).strip(), "unknown"
+            if t and t not in tickers:
+                tickers.append(t)
+                sectors[t] = s
+        except Exception:
+            continue
+    return tickers, sectors
+
+
+def _llm_fallback_notes(llm: LLMClient) -> list[str]:
+    notes, seen = [], set()
+    for a in getattr(llm, "attempts", []) or []:
+        p = a.get("provider", "?")
+        key = (p, a.get("ok"))
+        if key in seen:
+            continue
+        seen.add(key)
+        if a.get("ok"):
+            notes.append(f"{p}: ok")
+        else:
+            notes.append(f"{p}: failed ({a.get('reason', '?')})")
+    return notes
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true",
@@ -57,16 +98,27 @@ def main(argv=None) -> int:
 
     cfg = load_config()
     capital = float(cfg.get("capital", 100000.0))
-    universe = cfg.get("universe", []) or []
+    tickers, sectors = _parse_universe(cfg.get("universe", []))
     scoring_cfg = cfg.get("scoring", {})
     weights = scoring_cfg.get("weights")
     buy_th = float(scoring_cfg.get("buy_threshold", 30.0))
     sell_th = float(scoring_cfg.get("sell_threshold", -25.0))
     outlets = cfg.get("outlets", {})
     primary, secondary = outlets.get("primary", []), outlets.get("secondary", [])
+    company_kw = cfg.get("company_keywords", {}) or {}
+    data_cfg = cfg.get("data", {}) or {}
+    long_period = str(data_cfg.get("long_period", "10y"))
+    fallback_period = str(data_cfg.get("fallback_period", "5y"))
+    min_cov = float(data_cfg.get("min_batch_coverage", 0.5))
+    stage2_n = int(data_cfg.get("stage2_top_n", 15))
+    info_sleep = float(data_cfg.get("info_sleep_s", 0.5))
 
     today = _today()
-    print(f"[run] date(IST)={today} dry_run={args.dry_run}", flush=True)
+    print(f"[run] date(IST)={today} dry_run={args.dry_run} "
+          f"universe={len(tickers)}", flush=True)
+
+    health = HealthTracker()
+    errors: list[str] = []
 
     state = store.load(capital)
     broker = PaperBroker(state.get("cash", capital),
@@ -85,65 +137,179 @@ def main(argv=None) -> int:
     print(f"[run] LLM available={llm.available()} budget={budget.max_calls}",
           flush=True)
 
+    # ── Stage 0: ONE batch download for the whole universe ──────────
+    batch: dict = {}
+    period_used = long_period
+    fb_used: set = set()
+    try:
+        batch, meta = market.fetch_batch(tickers + ["^NSEI"],
+                                         period=long_period,
+                                         fallback_period=fallback_period)
+        fb_used = set(meta.get("fallback_used", []))
+        have = sum(1 for t in tickers
+                   if not batch.get(t, {}).empty
+                   if hasattr(batch.get(t, {}), "empty"))
+        cov = have / max(1, len(tickers))
+        print(f"[data] batch {long_period}: {have}/{len(tickers)} tickers "
+              f"({cov:.0%} coverage)", flush=True)
+        if fb_used:
+            print(f"[data] 5y fallback rescued: {sorted(fb_used)}", flush=True)
+        if cov < min_cov:
+            print(f"[data] coverage {cov:.0%} < {min_cov:.0%} — "
+                  f"retrying with {fallback_period}", flush=True)
+            batch, meta = market.fetch_batch(
+                tickers + ["^NSEI"], period=fallback_period,
+                fallback_period="")
+            period_used = fallback_period
+    except Exception as e:
+        errors.append(f"batch download failed: {e}")
+        batch = {}
+    for t in tickers:
+        df = batch.get(t)
+        ok = df is not None and hasattr(df, "empty") and not df.empty
+        reason = ""
+        if not ok:
+            reason = f"no price data ({period_used})"
+        elif t in fb_used:
+            reason = "10y empty — 5y fallback used"
+        health.record("yfinance", ok, item=t, reason=reason)
+
+    prices = {t: df for t, df in batch.items()
+              if t != "^NSEI" and df is not None
+              and hasattr(df, "empty") and not df.empty}
+    nifty_df = batch.get("^NSEI")
+    nifty_now = market.latest_close(nifty_df)
+    if (nifty_df is None or nifty_df.empty) and prices:
+        health.record("yfinance", False, item="^NSEI",
+                      reason="no index data")
+        errors.append("^NSEI missing from batch — regime will be cautious")
+
     # ── Regime ───────────────────────────────────────────────────────
-    nifty = market.fetch_daily("^NSEI", period="6mo")
     vix_df = market.fetch_daily("^INDIAVIX", period="5d")
     vix = market.latest_close(vix_df)
-    reg = guards.regime(nifty["Close"] if not nifty.empty else None,
-                        vix, cfg)
+    health.record("yfinance", vix is not None, item="^INDIAVIX",
+                  reason="" if vix is not None else "no VIX data")
+    nifty_close = (nifty_df["Close"] if nifty_df is not None
+                   and not nifty_df.empty else None)
+    reg = guards.regime(nifty_close, vix, cfg)
     print(f"[run] regime={reg['regime']} ({reg['reason']})", flush=True)
 
-    # ── Per-ticker pipeline ──────────────────────────────────────────
-    results, prices, price_cache = [], {}, {}
-    for ticker in universe:
+    # ── Stage 1: cheap screen (technical + longterm) on ALL tickers ──
+    stage1 = []
+    for t in tickers:
+        df = prices.get(t)
+        if df is None or df.empty or len(df) < 60:
+            health.record("yfinance", False, item=t,
+                          reason="insufficient history for stage 1")
+            continue
         try:
-            df = market.fetch_daily(ticker, period="1y")
-            if df.empty or len(df) < 60:
-                print(f"[skip] {ticker}: no usable price data", flush=True)
-                continue
-            price = market.latest_close(df)
-            prices[ticker] = price
-            price_cache[ticker] = df
-
             tech = technical.analyze(df)
-            info = market.fetch_info(ticker)
-            fund = fundamental.analyze(info)
-            qname = (fund.get("name") or ticker.split(".")[0]).strip()
-            heads = news.fetch_headlines(f"{qname} stock NSE",
-                                         primary, secondary)
+            lt = longterm.analyze(df)
+            lt_signed = (float(lt.get("score", 50.0)) - 50.0) * 2.0
+            s1 = 0.65 * float(tech.get("score", 0.0)) + 0.35 * lt_signed
+            stage1.append({"ticker": t, "sector": sectors.get(t, "unknown"),
+                           "price": market.latest_close(df),
+                           "tech": tech, "longterm": lt,
+                           "stage1": round(s1, 1)})
+        except Exception as e:
+            errors.append(f"stage1 {t}: {e}")
+    stage1.sort(key=lambda r: r["stage1"], reverse=True)
+    print(f"[run] stage 1 screened {len(stage1)} tickers", flush=True)
+
+    # Stage-2 shortlist: top-N of stage 1 + anything currently held
+    shortlist, seen = [], set()
+    for r in stage1[:stage2_n]:
+        shortlist.append(r); seen.add(r["ticker"])
+    for t in broker.positions:
+        if t not in seen and t in prices:
+            base = next((r for r in stage1 if r["ticker"] == t), None)
+            if base:
+                shortlist.append(base); seen.add(t)
+    print(f"[run] stage 2 shortlist: {len(shortlist)} tickers", flush=True)
+
+    # ── Stage 2: expensive per-ticker analysis ──────────────────────
+    # General Indian market feeds: fetched ONCE per run, then filtered
+    # per ticker by company keywords (Google News queries stay per-ticker).
+    print("[news] fetching general market feeds (once per run)…", flush=True)
+    general_heads = news.fetch_general_feeds(health)
+    print(f"[news] {len(general_heads)} general headlines", flush=True)
+
+    results = []
+    for r in shortlist:
+        t = r["ticker"]
+        stag = sectors.get(t, "unknown")
+        df = prices[t]
+        try:
+            sec = sector.analyze(t, stag, prices, sectors)
+
+            info: dict = {}
+            for attempt in (1, 2):
+                info = market.fetch_info(t)
+                if info:
+                    break
+                time.sleep(0.5)
+            health.record("yfinance", bool(info), item=t,
+                          reason="" if info else "info empty after retry")
+            if info_sleep:
+                time.sleep(info_sleep)
+            fund = fundamental.analyze(info, stag)
+
+            qname = (fund.get("name") or t.split(".")[0]).strip()
+            terms = sector.sector_news_terms(stag)[:2]
+            query = f"{qname} stock NSE" + \
+                (" " + " ".join(terms) if terms else "")
+            heads_gn = news.fetch_headlines(query, primary, secondary)
+            health.record("news", bool(heads_gn), item=t,
+                          reason="" if heads_gn else "no Google News headlines")
+            heads_gen = news.filter_by_keywords(
+                general_heads, company_kw.get(t, []))
+            heads = news.dedup(heads_gn + heads_gen)
             nws = news_agent.analyze(heads)
-            ev = event_study.bias_for(ticker, nws.get("material", []),
+
+            ev = event_study.bias_for(t, nws.get("material", []),
                                       state.get("events", []))
-            score = scorer.combine(tech, fund, nws, ev, weights)
-            results.append({"ticker": ticker, "price": price, "tech": tech,
+            score = scorer.combine(r["tech"], r["longterm"], fund, nws,
+                                   ev, sec, weights)
+            results.append({"ticker": t, "sector": stag,
+                            "price": r["price"], "tech": r["tech"],
+                            "longterm": r["longterm"],
+                            "sector_analysis": sec,
                             "fund": fund, "news": nws, "event": ev,
                             "score": score,
                             "label": scorer.label(score["score"],
                                                   buy_th, sell_th)})
-            print(f"[sig] {ticker}: {score['score']:+.0f} "
+            print(f"[sig] {t} [{stag}]: {score['score']:+.0f} "
                   f"({score['parts']})", flush=True)
         except Exception as e:
-            print(f"[skip] {ticker}: {e}", flush=True)
+            errors.append(f"stage2 {t}: {e}")
+            print(f"[skip] {t}: {e}", flush=True)
     if not results:
         print("[run] no tickers produced signals — writing empty run",
               flush=True)
-
-    results.sort(key=lambda r: r["score"]["score"], reverse=True)
+    results.sort(key=lambda x: x["score"]["score"], reverse=True)
 
     # ── LLM second opinions (top-N only, advisory) ───────────────────
-    for r in results[:advise_n]:
+    for x in results[:advise_n]:
         try:
-            r["advice"] = advisor.advise(
-                r["ticker"], r["fund"].get("name", ""), r["score"],
+            x["advice"] = advisor.advise(
+                x["ticker"], x["fund"].get("name", ""), x["score"],
                 llm if llm.available() else None, buy_th, sell_th)
         except Exception:
-            r["advice"] = {"action": "HOLD", "confidence": 0.5,
+            x["advice"] = {"action": "HOLD", "confidence": 0.5,
                            "rationale": "advisor failed", "source": "rule"}
     print(f"[run] LLM calls used: {budget.calls}/{budget.max_calls}",
           flush=True)
+    for a in llm.attempts:
+        health.record("llm_" + str(a.get("provider", "?")),
+                      bool(a.get("ok")), item="advisory",
+                      reason=str(a.get("reason", "")))
+    fb_notes = _llm_fallback_notes(llm)
 
     # ── Valuation & risk gates ───────────────────────────────────────
-    pv_before = broker.value(prices)
+    price_map = {r["ticker"]: r["price"] for r in results}
+    price_map.update({t: market.latest_close(df)
+                      for t, df in prices.items()})
+    pv_before = broker.value(price_map)
     prev = (state.get("run_history") or [{}])[-1].get("portfolio_value")
     day_pnl_pct = ((pv_before / prev - 1.0)
                    if prev and prev > 0 else 0.0)
@@ -153,7 +319,7 @@ def main(argv=None) -> int:
     if guards.kill_switch(day_pnl_pct, cfg) and not args.dry_run:
         for t in list(broker.positions):
             tr = broker.sell(t, broker.positions[t]["qty"],
-                             prices.get(t) or 0, today)
+                             price_map.get(t) or 0, today)
             if tr:
                 tr["reason"] = (f"kill switch: day P&L {day_pnl_pct:.2%} "
                                 f"breached limit")
@@ -163,20 +329,18 @@ def main(argv=None) -> int:
         notes.append(f"Daily loss limit hit ({day_pnl_pct:.2%}) — "
                      "flattened all positions, no new buys today.")
 
-    # sells: holdings scoring at/below sell threshold
     held_scores = {r["ticker"]: r["score"]["score"] for r in results}
     if not args.dry_run and not locked_today:
         for t in list(broker.positions):
             s = held_scores.get(t)
             if s is not None and s <= sell_th:
                 tr = broker.sell(t, broker.positions[t]["qty"],
-                                 prices.get(t) or 0, today)
+                                 price_map.get(t) or 0, today)
                 if tr:
                     tr["reason"] = (f"score {s:+.0f} ≤ sell threshold "
                                     f"{sell_th:+.0f}")
                     trades.append(tr)
 
-    # buys: top BUY labels within risk limits
     if not args.dry_run and not locked_today and \
             reg["regime"] != "NO_NEW_BUYS":
         max_pos = int(cfg.get("risk", {}).get("max_positions", 5))
@@ -193,7 +357,7 @@ def main(argv=None) -> int:
                 skipped.append({"ticker": t, "score": r["score"]["score"],
                                 "why": f"max {max_pos} positions reached"})
                 continue
-            pv_now = broker.value(prices)
+            pv_now = broker.value(price_map)
             qty = guards.size_position(broker.cash, r["price"],
                                        r["tech"].get("atr", 0) or r["price"] * 0.02,
                                        pv_now, cfg, half=half)
@@ -225,15 +389,16 @@ def main(argv=None) -> int:
                 if event_study.record_event(state["events"], r["ticker"],
                                             today, h):
                     new_events += 1
-        done = event_study.update_completed(state["events"], price_cache,
-                                            nifty)
+        done = event_study.update_completed(state["events"], prices,
+                                            nifty_df)
         print(f"[run] events: +{new_events} new, {done} matured", flush=True)
     except Exception as e:
+        errors.append(f"event-study update failed: {e}")
         print(f"[warn] event-study update failed: {e}", flush=True)
 
     # ── Persist ──────────────────────────────────────────────────────
     bd = broker.to_dict()
-    pv_after = broker.value(prices)
+    pv_after = broker.value(price_map)
     lu = state.get("llm_usage", {})
     lu["calls"] = lu.get("calls", 0) + budget.calls
     lu["prompt_tokens"] = lu.get("prompt_tokens", 0) + budget.prompt_tokens
@@ -241,33 +406,78 @@ def main(argv=None) -> int:
                                + budget.completion_tokens)
     lu["runs"] = lu.get("runs", 0) + 1
     state.update({"cash": bd["cash"], "positions": bd["positions"],
-                  "llm_usage": lu})
+                  "llm_usage": lu, "health": health.summary()})
+    if "inception_nifty" not in state and nifty_now:
+        state["inception_nifty"] = round(nifty_now, 2)
     state["trades"].extend(trades)
     state["run_history"].append({
         "date": today, "portfolio_value": pv_after, "cash": bd["cash"],
         "n_positions": len(bd["positions"]), "regime": reg["regime"],
         "trades": len(trades), "llm_calls": budget.calls,
-        "day_pnl_pct": round(day_pnl_pct * 100, 2), "dry_run": args.dry_run})
+        "day_pnl_pct": round(day_pnl_pct * 100, 2),
+        "nifty": round(nifty_now, 2) if nifty_now else None,
+        "universe": len(tickers), "stage1": len(stage1),
+        "dry_run": args.dry_run})
+
+    # ── Research files (real runs only) ──────────────────────────────
+    research_status = {}
     if not args.dry_run:
         ok = store.save(state)
         print(f"[run] state saved: {ok}", flush=True)
+        ranked_ctx = [{"ticker": r["ticker"], "sector": r["sector"],
+                       "score": r["score"]["score"], "label": r["label"],
+                       "parts": r["score"]["parts"]}
+                      for r in results]
+        positions_rpt = []
+        for t, pos in bd["positions"].items():
+            mp = price_map.get(t, pos["avg_price"])
+            up = (mp / pos["avg_price"] - 1.0) * 100 if pos["avg_price"] else 0
+            positions_rpt.append({"ticker": t, "qty": pos["qty"],
+                                  "avg_price": pos["avg_price"],
+                                  "mkt_price": mp, "unreal_pct": up})
+        bsum = budget.summary()
+        bsum["provider"] = llm.provider_used or "none"
+        bsum["fallbacks"] = fb_notes
+        rctx = {"date": today, "regime": reg, "ranked": ranked_ctx,
+                "trades": trades, "positions": positions_rpt,
+                "portfolio_value": pv_after,
+                "day_pnl_pct": round(day_pnl_pct * 100, 2),
+                "cash": bd["cash"], "health": health.summary(),
+                "llm": bsum, "notes": notes, "errors": errors,
+                "jsonl": {"date": today, "regime": reg["regime"],
+                          "n_tickers": len(tickers), "stage1": len(stage1),
+                          "scores": {r["ticker"]: r["score"]["score"]
+                                     for r in results},
+                          "trades": trades, "portfolio_value": pv_after,
+                          "day_pnl_pct": round(day_pnl_pct * 100, 2),
+                          "health": health.summary(), "llm": bsum,
+                          "errors": errors}}
+        research_status = research_mod.write_all(store.repo_root(), rctx,
+                                                 state, nifty_now)
+        print(f"[run] research files: {research_status}", flush=True)
     else:
-        print("[run] dry-run: state NOT saved", flush=True)
+        print("[run] dry-run: state NOT saved, research NOT written",
+              flush=True)
 
     # ── Report + notify ──────────────────────────────────────────────
     positions_rpt = []
     for t, pos in bd["positions"].items():
-        mp = prices.get(t, pos["avg_price"])
+        mp = price_map.get(t, pos["avg_price"])
         up = (mp / pos["avg_price"] - 1.0) * 100 if pos["avg_price"] else 0
         positions_rpt.append({"ticker": t, "qty": pos["qty"],
                               "avg_price": pos["avg_price"],
                               "mkt_price": mp, "unreal_pct": up})
     bsum = budget.summary()
     bsum["provider"] = llm.provider_used or "none"
+    bsum["fallbacks"] = fb_notes
+    ranked_rpt = [{"ticker": r["ticker"], "sector": r["sector"],
+                   "score": r["score"]["score"], "label": r["label"]}
+                  for r in results]
     ctx = {"date": today, "regime": reg, "portfolio_value": pv_after,
            "day_pnl_pct": round(day_pnl_pct * 100, 2), "cash": bd["cash"],
            "positions": positions_rpt, "trades": trades,
-           "skipped": skipped, "llm": bsum, "notes": notes}
+           "skipped": skipped, "ranked": ranked_rpt,
+           "health": health.summary(), "llm": bsum, "notes": notes}
     text = report_mod.build(ctx)
     print("\n" + text + "\n", flush=True)
 
@@ -278,17 +488,26 @@ def main(argv=None) -> int:
                 sent = tg.send(text)
                 print(f"[notify] telegram: {sent}", flush=True)
         except Exception as e:
+            errors.append(f"telegram exception: {e}")
             print(f"[warn] telegram failed: {e}", flush=True)
+        health.record("telegram", sent, item="daily report",
+                      reason="" if sent else "send returned False")
         try:
             if email_notify.configured() and not sent:
                 sent = email_notify.send(
                     f"Bharat Trader daily report ({today})", text)
                 print(f"[notify] email: {sent}", flush=True)
         except Exception as e:
+            errors.append(f"email exception: {e}")
             print(f"[warn] email failed: {e}", flush=True)
+        health.record("email", sent, item="daily report",
+                      reason="" if sent else "not configured/failed")
         if not sent:
             print("[notify] no channel configured/succeeded — "
                   "see README to set up Telegram.", flush=True)
+        # re-save so the notify outcome lands in state too
+        state["health"] = health.summary()
+        store.save(state)
     return 0
 
 
