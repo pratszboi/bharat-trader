@@ -146,6 +146,12 @@ llm:
   max_calls_per_run: 15     # HARD cap; run works fully deterministic at 0
   temperature: 0
   groq_model: openai/gpt-oss-20b
+  # gpt-oss is a reasoning model — these are Groq's documented controls.
+  # reasoning_effort stays at full "medium" (not degraded); the trace is
+  # stripped from responses. max_tokens must leave headroom: the model
+  # spends reasoning tokens FIRST, and a small budget returns empty text.
+  groq_reasoning_effort: medium   # low|medium|high (gpt-oss only)
+  groq_max_tokens: 1500           # per-call ceiling incl. reasoning tokens
   gemini_model: gemini-2.5-flash-lite
   advise_top_n: 3           # only top-N ranked candidates get an LLM verdict
 

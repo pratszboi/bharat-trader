@@ -131,6 +131,9 @@ def main(argv=None) -> int:
     llm = LLMClient(budget,
                     groq_model=llm_cfg.get("groq_model",
                                            "openai/gpt-oss-20b"),
+                    groq_reasoning_effort=llm_cfg.get("groq_reasoning_effort",
+                                                      "medium"),
+                    groq_max_tokens=int(llm_cfg.get("groq_max_tokens", 1500)),
                     gemini_model=llm_cfg.get("gemini_model",
                                              "gemini-2.5-flash-lite"),
                     temperature=float(llm_cfg.get("temperature", 0.0)))
