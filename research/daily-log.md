@@ -1,0 +1,50 @@
+# Bharat Trader — daily research log
+
+One entry per run. Source of truth for later analysis and strategy tuning. Generated automatically; do not hand-edit.
+
+## 2026-09-22
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — downtrend
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | AUROPHARMA.NS | Pharma | +55 | BUY | +75 | +82 | +27 | +100 | +0 |
+| 2 | DIVISLAB.NS | Pharma | +52 | BUY | +45 | +100 | +42 | +100 | +0 |
+| 3 | SIEMENS.NS | Industrials | +47 | BUY | +45 | +100 | +18 | +100 | +0 |
+| 4 | TVSMOTOR.NS | Auto | +44 | BUY | +45 | +100 | +1 | +100 | +0 |
+| 5 | BOSCHLTD.NS | Auto | +43 | BUY | +45 | +82 | +13 | +100 | +0 |
+| 6 | ZYDUSLIFE.NS | Pharma | +41 | BUY | +25 | +96 | +22 | +100 | +0 |
+| 7 | ADANIPORTS.NS | Infrastructure | +40 | BUY | +75 | +100 | +12 | +0 | +0 |
+| 8 | TATAPOWER.NS | Energy | +39 | BUY | +55 | +56 | -4 | +100 | +0 |
+| 9 | GAIL.NS | Energy | +39 | BUY | +25 | +76 | +26 | +100 | +0 |
+| 10 | DRREDDY.NS | Pharma | +39 | BUY | +55 | +42 | +6 | +100 | +0 |
+| 11 | HAL.NS | Industrials | +38 | BUY | +45 | +100 | +48 | +0 | +0 |
+| 12 | COFORGE.NS | IT | +35 | BUY | +45 | +100 | +33 | +0 | +0 |
+| 13 | IDFCFIRSTB.NS | Banking | +32 | BUY | +45 | +46 | +27 | +43 | +0 |
+| 14 | KOTAKBANK.NS | Banking | +25 | HOLD | +45 | +100 | +58 | -100 | +0 |
+| 15 | HDFCLIFE.NS | Insurance | +23 | HOLD | +55 | +22 | -22 | +50 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✓ yfinance: ok=116 failed=0
+  ✗ news: ok=14 failed=1 — failed: COFORGE.NS (no Google News headlines)
+  ✗ llm_groq: ok=0 failed=4 — failed: connectivity probe (unexpected reply ''), advisory (BadRequestError)
+  ✗ llm_gemini: ok=0 failed=3 — failed: advisory (NotFound)
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+
+**LLM:** 1/15 calls, ~6 tokens, provider=none
+Fallbacks/failures: groq: failed (probe: unexpected reply ''); gemini: failed (NotFound)
+
+> ⚠️ No new buys: NIFTY below SMA50 — downtrend
+
+---
