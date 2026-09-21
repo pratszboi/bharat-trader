@@ -1,6 +1,6 @@
 """LLM client with a hard per-run call budget and provider failover.
 
-Chain: Groq (llama-3.3-70b-versatile) → Gemini (gemini-2.5-flash-lite) →
+Chain: Groq (openai/gpt-oss-20b) → Gemini (gemini-2.5-flash-lite) →
 deterministic-only (complete_json returns None).
 
 - complete_json() returns a dict on success, None on ANY failure.
@@ -56,7 +56,7 @@ def _extract_json(text: str) -> dict | None:
 
 class LLMClient:
     def __init__(self, budget: LLMBudget | None = None,
-                 groq_model: str = "llama-3.3-70b-versatile",
+                 groq_model: str = "openai/gpt-oss-20b",
                  gemini_model: str = "gemini-2.5-flash-lite",
                  temperature: float = 0.0):
         self.budget = budget or LLMBudget()
@@ -119,6 +119,39 @@ class LLMClient:
         except Exception as e:
             self._log_attempt("gemini", False, f"{type(e).__name__}")
             return None
+
+    def probe_groq(self) -> bool:
+        """One tiny Groq-only connectivity check ("Reply OK").
+
+        Counts against the run budget so the 15-call cap stays hard.
+        Attempt is logged with a "probe: " reason prefix. Never raises.
+        """
+        try:
+            if not self.budget.allow():
+                self._log_attempt("groq", False, "probe: budget exhausted")
+                return False
+            key = os.environ.get("GROQ_API_KEY")
+            if not key:
+                self._log_attempt("groq", False, "probe: no API key set")
+                return False
+            from groq import Groq
+            client = Groq(api_key=key)
+            resp = client.chat.completions.create(
+                model=self.groq_model,
+                messages=[{"role": "user", "content": "Reply with exactly: OK"}],
+                temperature=0.0,
+                max_tokens=5,
+            )
+            text = (resp.choices[0].message.content or "").strip()
+            ok = "OK" in text.upper()
+            self._log_attempt(
+                "groq", ok,
+                "probe: ok" if ok else f"probe: unexpected reply {text[:40]!r}")
+            self.budget.record("groq connectivity probe", text)
+            return ok
+        except Exception as e:
+            self._log_attempt("groq", False, f"probe: {type(e).__name__}")
+            return False
 
     def complete_json(self, prompt: str) -> dict | None:
         """JSON-mode completion. Returns dict or None. Never raises."""

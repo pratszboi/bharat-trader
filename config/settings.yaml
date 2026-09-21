@@ -145,7 +145,7 @@ scoring:
 llm:
   max_calls_per_run: 15     # HARD cap; run works fully deterministic at 0
   temperature: 0
-  groq_model: llama-3.3-70b-versatile
+  groq_model: openai/gpt-oss-20b
   gemini_model: gemini-2.5-flash-lite
   advise_top_n: 3           # only top-N ranked candidates get an LLM verdict
 

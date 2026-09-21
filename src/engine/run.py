@@ -21,6 +21,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import os
 import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -129,13 +130,34 @@ def main(argv=None) -> int:
     budget = LLMBudget(llm_cfg.get("max_calls_per_run", 15))
     llm = LLMClient(budget,
                     groq_model=llm_cfg.get("groq_model",
-                                           "llama-3.3-70b-versatile"),
+                                           "openai/gpt-oss-20b"),
                     gemini_model=llm_cfg.get("gemini_model",
                                              "gemini-2.5-flash-lite"),
                     temperature=float(llm_cfg.get("temperature", 0.0)))
     advise_n = int(llm_cfg.get("advise_top_n", 3))
     print(f"[run] LLM available={llm.available()} budget={budget.max_calls}",
           flush=True)
+
+    # ── Groq connectivity probe (1 budgeted call) ─────────────────────
+    # Definitive groq ✓/✗ in the health report even on days the advisor
+    # makes zero calls (e.g. regime gate blocks all buys). Skipped for
+    # dry runs so local testing never spends API calls.
+    if not args.dry_run and os.environ.get("GROQ_API_KEY"):
+        try:
+            groq_ok = llm.probe_groq()
+        except Exception:
+            groq_ok = False
+        probe_reason = ""
+        for a in reversed(llm.attempts):
+            if (a.get("provider") == "groq"
+                    and str(a.get("reason", "")).startswith("probe:")):
+                probe_reason = str(a.get("reason", ""))[len("probe:"):].strip()
+                break
+        health.record("llm_groq", bool(groq_ok),
+                      item="connectivity probe", reason=probe_reason)
+        print(f"[run] groq probe: {'OK' if groq_ok else 'FAILED'}"
+              + (f" ({probe_reason})" if probe_reason and not groq_ok else ""),
+              flush=True)
 
     # ── Stage 0: ONE batch download for the whole universe ──────────
     batch: dict = {}
@@ -300,6 +322,8 @@ def main(argv=None) -> int:
     print(f"[run] LLM calls used: {budget.calls}/{budget.max_calls}",
           flush=True)
     for a in llm.attempts:
+        if str(a.get("reason", "")).startswith("probe:"):
+            continue  # connectivity probe already recorded at startup
         health.record("llm_" + str(a.get("provider", "?")),
                       bool(a.get("ok")), item="advisory",
                       reason=str(a.get("reason", "")))
