@@ -1,12 +1,13 @@
 # Bharat Trader — cumulative performance
 
-_Updated 2026-09-22 00:15 IST. Paper trading for research — not financial advice._
+_Updated 2026-09-22 00:24 IST. Paper trading for research — not financial advice._
 
 ## Equity curve
 
 | Date | Portfolio | Day P&L | Cum. return | Regime | Trades |
 |------|-----------|---------|-------------|--------|--------|
 | 2026-09-21 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
+| 2026-09-22 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
 | 2026-09-22 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
 
 ## vs NIFTY buy-and-hold (since inception)
@@ -15,4 +16,4 @@ _Updated 2026-09-22 00:15 IST. Paper trading for research — not financial advi
 ## Trade stats
 - Closed trades: 0
 - Open positions: 0
-- Cumulative LLM tokens: ~6 (1 calls over 2 runs)
+- Cumulative LLM tokens: ~782 (5 calls over 3 runs)

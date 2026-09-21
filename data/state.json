@@ -959,13 +959,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-09-22",
+      "ticker": "HAL.NS",
+      "title": "HAL, BDL, Data Patterns rally up to 5%; why defence stocks in focus today? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-22",
+      "ticker": "HAL.NS",
+      "title": "Buy, Sell Or Hold: L&T, Infosys, HAL, Bajaj Housing And Laurus Labs— Ask Profit",
+      "category": "general",
+      "source": "ndtvprofit.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-22",
+      "ticker": "TVSMOTOR.NS",
+      "title": "TVS Motor Share Price Zooms 5%, Nears 52-Week High — Key Numbers Here - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-22",
+      "ticker": "IDFCFIRSTB.NS",
+      "title": "NCLT approves merger of IDFC-IDFC First Bank - financialexpress.com",
+      "category": "corporate_action",
+      "source": "financialexpress.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 1,
-    "prompt_tokens": 5,
-    "completion_tokens": 1,
-    "runs": 2
+    "calls": 5,
+    "prompt_tokens": 590,
+    "completion_tokens": 192,
+    "runs": 3
   },
   "run_history": [
     {
@@ -992,6 +1036,20 @@
       "universe": 100,
       "stage1": 100,
       "dry_run": false
+    },
+    {
+      "date": "2026-09-22",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23346.4,
+      "universe": 100,
+      "stage1": 100,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -1009,19 +1067,14 @@
       ]
     },
     "llm_groq": {
-      "ok": 0,
-      "failed": 4,
-      "items": [
-        "connectivity probe (unexpected reply '')",
-        "advisory (BadRequestError)"
-      ]
+      "ok": 4,
+      "failed": 0,
+      "items": []
     },
     "llm_gemini": {
       "ok": 0,
-      "failed": 3,
-      "items": [
-        "advisory (NotFound)"
-      ]
+      "failed": 0,
+      "items": []
     },
     "telegram": {
       "ok": 1,
@@ -1034,6 +1087,16 @@
       "items": []
     },
     "news_livemint_markets": {
+      "ok": 1,
+      "failed": 0,
+      "items": []
+    },
+    "news_businessline_markets": {
+      "ok": 1,
+      "failed": 0,
+      "items": []
+    },
+    "news_ndtvprofit_latest": {
       "ok": 1,
       "failed": 0,
       "items": []

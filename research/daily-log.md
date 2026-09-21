@@ -48,3 +48,51 @@ Fallbacks/failures: groq: failed (probe: unexpected reply ''); gemini: failed (N
 > ⚠️ No new buys: NIFTY below SMA50 — downtrend
 
 ---
+## 2026-09-22
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — downtrend
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | AUROPHARMA.NS | Pharma | +55 | BUY | +75 | +82 | +27 | +100 | +0 |
+| 2 | HAL.NS | Industrials | +53 | BUY | +45 | +100 | +48 | +100 | +0 |
+| 3 | DIVISLAB.NS | Pharma | +52 | BUY | +45 | +100 | +42 | +100 | +0 |
+| 4 | SIEMENS.NS | Industrials | +47 | BUY | +45 | +100 | +18 | +100 | +0 |
+| 5 | TVSMOTOR.NS | Auto | +44 | BUY | +45 | +100 | +1 | +100 | +0 |
+| 6 | BOSCHLTD.NS | Auto | +43 | BUY | +45 | +82 | +13 | +100 | +0 |
+| 7 | ZYDUSLIFE.NS | Pharma | +41 | BUY | +25 | +96 | +22 | +100 | +0 |
+| 8 | ADANIPORTS.NS | Infrastructure | +40 | BUY | +75 | +100 | +12 | +0 | +0 |
+| 9 | KOTAKBANK.NS | Banking | +40 | BUY | +45 | +100 | +58 | +0 | +0 |
+| 10 | TATAPOWER.NS | Energy | +39 | BUY | +55 | +56 | -4 | +100 | +0 |
+| 11 | GAIL.NS | Energy | +39 | BUY | +25 | +76 | +26 | +100 | +0 |
+| 12 | DRREDDY.NS | Pharma | +39 | BUY | +55 | +42 | +6 | +100 | +0 |
+| 13 | COFORGE.NS | IT | +35 | BUY | +45 | +100 | +33 | +0 | +0 |
+| 14 | IDFCFIRSTB.NS | Banking | +33 | BUY | +45 | +46 | +27 | +50 | +0 |
+| 15 | HDFCLIFE.NS | Insurance | +23 | HOLD | +55 | +22 | -22 | +50 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✓ yfinance: ok=116 failed=0
+  ✗ news: ok=14 failed=1 — failed: COFORGE.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~776 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — downtrend
+
+---
