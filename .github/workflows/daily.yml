@@ -1,0 +1,45 @@
+name: daily-paper-trade
+
+# Runs once daily, Mon–Fri at 10:30 UTC = 16:00 IST — about 30 minutes
+# after NSE close (15:30 IST), so the full trading day's data is in.
+on:
+  schedule:
+    - cron: '30 10 * * 1-5'
+  workflow_dispatch:  # manual "Run workflow" button in the Actions tab
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # needed to commit data/state.json back
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily paper-trading engine
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+        run: python -m src.engine.run
+
+      - name: Commit updated state
+        run: |
+          git config user.name "bharat-trader-bot"
+          git config user.email "bharat-trader-bot@users.noreply.github.com"
+          git add data/state.json
+          git diff --cached --quiet || git commit -m "daily state $(date -u +%F)"
+          git push
