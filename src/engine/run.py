@@ -1,6 +1,6 @@
 """Bharat Trader — daily paper-trading engine (v2).
 
-Two-stage pipeline over a ~100-ticker NIFTY-100 universe:
+Two-stage pipeline over a 500-ticker Nifty 500 universe:
   Stage 0: ONE batch yfinance download (10y, threads) reused for everything.
   Stage 1 (cheap, all tickers): technical + 10y-statistical-memory screen → rank.
   Stage 2 (top 15 + current holdings): news sentiment, fundamentals
@@ -258,12 +258,21 @@ def main(argv=None) -> int:
     print(f"[run] RS-vs-NIFTY ranked for {len(rs_rank)} tickers", flush=True)
 
     stage1 = []
+    skipped_illiquid: list[str] = []
+    min_turnover = float(cfg.get("risk", {}).get("min_avg_turnover_inr", 0) or 0)
     for t in tickers:
         df = prices.get(t)
         if df is None or df.empty or len(df) < 60:
             health.record("yfinance", False, item=t,
                           reason="insufficient history for stage 1")
             continue
+        if min_turnover > 0:
+            # Liquidity filter for new buys: 20-day avg daily turnover.
+            # Held positions are always allowed to exit (checked in the
+            # sell path, not here), so this never traps the book.
+            if guards.avg_turnover(df) < min_turnover:
+                skipped_illiquid.append(t)
+                continue
         try:
             tech = technical.analyze(df)
             lt = longterm.analyze(df)
@@ -277,7 +286,9 @@ def main(argv=None) -> int:
         except Exception as e:
             errors.append(f"stage1 {t}: {e}")
     stage1.sort(key=lambda r: r["stage1"], reverse=True)
-    print(f"[run] stage 1 screened {len(stage1)} tickers", flush=True)
+    print(f"[run] stage 1 screened {len(stage1)} tickers "
+          f"({len(skipped_illiquid)} skipped: turnover < "
+          f"₹{min_turnover:,.0f})", flush=True)
 
     # Stage-2 shortlist: top-N of stage 1 + anything currently held
     shortlist, seen = [], set()

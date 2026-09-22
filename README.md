@@ -97,9 +97,15 @@ If you prefer email (or as backup), add: `SMTP_HOST`, `SMTP_PORT` (587),
 
 ### 6. Done — it runs itself
 
-- **Automatic:** the workflow runs Mon–Fri at 10:30 UTC (16:00 IST), ~30 min
-  after NSE close. Your laptop can stay off — GitHub's cloud runs it.
-- **Manual:** repo → **Actions** → **daily-paper-trade** → **Run workflow**.
+- **Automatic:** the daily workflow runs Mon–Fri at 10:30 UTC (16:00 IST),
+  ~30 min after NSE close. Your laptop can stay off — GitHub's cloud runs it.
+- **Intraday guardian:** a lightweight watchdog runs every 30 min during
+  market hours (8:30–15:30 IST). It re-checks held positions against their
+  Chandelier trailing stops and technical scores, and exits automatically
+  in the paper portfolio if a stop is hit or the score collapses. Exit-only —
+  it never opens positions and makes zero LLM calls. Quiet unless it acts.
+- **Manual:** repo → **Actions** → **daily-paper-trade** (or
+  **guardian-intraday-watch**) → **Run workflow**.
 - **State:** after each run the workflow commits `data/state.json` back, so
   your virtual portfolio persists day to day. Watch it evolve in the repo.
 

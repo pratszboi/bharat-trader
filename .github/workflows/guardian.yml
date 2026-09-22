@@ -1,0 +1,40 @@
+name: guardian-intraday-watch
+
+# Lightweight position watchdog, Mon–Fri every 30 min during NSE hours.
+# 3:00–10:00 UTC = 8:30–15:30 IST. Exit-only: sells positions whose
+# Chandelier stop was hit or whose technical score collapsed. Never opens
+# positions and makes zero LLM calls. Quiet unless it exits something.
+on:
+  schedule:
+    - cron: '*/30 3-10 * * 1-5'
+  workflow_dispatch:  # manual "Run workflow" button in the Actions tab
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # needed to commit data/state.json back
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run intraday guardian
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m src.engine.guardian
+
+      - name: Commit updated state
+        run: |
+          git config user.name "bharat-trader-bot"
+          git config user.email "bharat-trader-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "guardian state $(date -u +%FT%TZ)"
+          git pull --rebase --autostash origin main || true
+          git push

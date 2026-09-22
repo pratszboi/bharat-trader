@@ -101,3 +101,18 @@ def kill_switch(day_pnl_pct: float | None, cfg: dict) -> bool:
                                      .get("daily_loss_limit_pct", 0.03))
     except Exception:
         return False
+
+
+def avg_turnover(df, n: int = 20) -> float:
+    """Mean daily turnover (close × volume) over the last `n` bars.
+
+    Used as the liquidity filter for NEW buys: paper fills ignore
+    slippage, so names with tiny turnover look deceptively tradable.
+    Returns 0.0 on any data problem (fails closed → ticker is skipped).
+    """
+    try:
+        c = df["Close"].astype(float).iloc[-n:]
+        v = df["Volume"].astype(float).iloc[-n:]
+        return float((c * v).mean())
+    except Exception:
+        return 0.0
