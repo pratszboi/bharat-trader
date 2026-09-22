@@ -216,10 +216,47 @@ def main(argv=None) -> int:
                   reason="" if vix is not None else "no VIX data")
     nifty_close = (nifty_df["Close"] if nifty_df is not None
                    and not nifty_df.empty else None)
-    reg = guards.regime(nifty_close, vix, cfg)
+    # NIFTY trend-strength for the graduated regime filter (v3)
+    nifty_adx = nifty_pdi = nifty_mdi = None
+    try:
+        if nifty_df is not None and not nifty_df.empty and len(nifty_df) >= 60:
+            _adx, _pdi, _mdi = technical.adx_dmi(nifty_df)
+            nifty_adx = float(_adx.iloc[-1])
+            nifty_pdi = float(_pdi.iloc[-1])
+            nifty_mdi = float(_mdi.iloc[-1])
+    except Exception:
+        pass
+    reg = guards.regime(nifty_close, vix, cfg, nifty_adx, nifty_pdi, nifty_mdi)
     print(f"[run] regime={reg['regime']} ({reg['reason']})", flush=True)
+    # CAUTIOUS regime demands a higher buy bar (stricter label threshold)
+    cautious_bar = float(scoring_cfg.get("cautious_extra_bar", 15.0))
+    eff_buy_th = buy_th + (cautious_bar if reg["regime"] == "CAUTIOUS" else 0.0)
 
     # ── Stage 1: cheap screen (technical + longterm) on ALL tickers ──
+    # Relative strength vs NIFTY (126d ROC ratio), ranked cross-sectionally.
+    rs_raw: dict[str, float] = {}
+    try:
+        if nifty_close is not None and len(nifty_close) >= 130:
+            nroc = float(nifty_close.iloc[-1] / nifty_close.iloc[-127] - 1.0)
+            for t in tickers:
+                df = prices.get(t)
+                try:
+                    if df is None or df.empty or len(df) < 130:
+                        continue
+                    c = df["Close"].astype(float)
+                    sroc = float(c.iloc[-1] / c.iloc[-127] - 1.0)
+                    rs_raw[t] = sroc - nroc  # excess ROC vs index
+                except Exception:
+                    continue
+    except Exception:
+        rs_raw = {}
+    if rs_raw:
+        order = sorted(rs_raw, key=rs_raw.get)
+        rs_rank = {t: (i + 1) / len(order) for i, t in enumerate(order)}
+    else:
+        rs_rank = {}
+    print(f"[run] RS-vs-NIFTY ranked for {len(rs_rank)} tickers", flush=True)
+
     stage1 = []
     for t in tickers:
         df = prices.get(t)
@@ -235,6 +272,7 @@ def main(argv=None) -> int:
             stage1.append({"ticker": t, "sector": sectors.get(t, "unknown"),
                            "price": market.latest_close(df),
                            "tech": tech, "longterm": lt,
+                           "rs_pct": round(rs_rank.get(t, 0.5), 3),
                            "stage1": round(s1, 1)})
         except Exception as e:
             errors.append(f"stage1 {t}: {e}")
@@ -302,7 +340,7 @@ def main(argv=None) -> int:
                             "fund": fund, "news": nws, "event": ev,
                             "score": score,
                             "label": scorer.label(score["score"],
-                                                  buy_th, sell_th)})
+                                                  eff_buy_th, sell_th)})
             print(f"[sig] {t} [{stag}]: {score['score']:+.0f} "
                   f"({score['parts']})", flush=True)
         except Exception as e:
@@ -318,7 +356,7 @@ def main(argv=None) -> int:
         try:
             x["advice"] = advisor.advise(
                 x["ticker"], x["fund"].get("name", ""), x["score"],
-                llm if llm.available() else None, buy_th, sell_th)
+                llm if llm.available() else None, eff_buy_th, sell_th)
         except Exception:
             x["advice"] = {"action": "HOLD", "confidence": 0.5,
                            "rationale": "advisor failed", "source": "rule"}
@@ -357,14 +395,22 @@ def main(argv=None) -> int:
                      "flattened all positions, no new buys today.")
 
     held_scores = {r["ticker"]: r["score"]["score"] for r in results}
+    held_tech = {r["ticker"]: r["tech"] for r in results}
     if not args.dry_run and not locked_today:
         for t in list(broker.positions):
             s = held_scores.get(t)
-            if s is not None and s <= sell_th:
+            tech_h = held_tech.get(t) or {}
+            ch_stop = tech_h.get("chandelier_stop")
+            px_now = price_map.get(t) or 0
+            ch_hit = (ch_stop is not None and px_now > 0
+                      and px_now < ch_stop)
+            if (s is not None and s <= sell_th) or ch_hit:
                 tr = broker.sell(t, broker.positions[t]["qty"],
-                                 price_map.get(t) or 0, today)
+                                 px_now, today)
                 if tr:
-                    tr["reason"] = (f"score {s:+.0f} ≤ sell threshold "
+                    tr["reason"] = (f"Chandelier stop {ch_stop:.0f} hit"
+                                    if ch_hit else
+                                    f"score {s:+.0f} ≤ sell threshold "
                                     f"{sell_th:+.0f}")
                     trades.append(tr)
 
@@ -384,6 +430,16 @@ def main(argv=None) -> int:
                 skipped.append({"ticker": t, "score": r["score"]["score"],
                                 "why": f"max {max_pos} positions reached"})
                 continue
+            if half:
+                # Cautious regime: only names beating the index get capital
+                rs_pct = next((x.get("rs_pct", 0.5) for x in stage1
+                               if x["ticker"] == t), 0.5)
+                if rs_pct < 0.5:
+                    skipped.append(
+                        {"ticker": t, "score": r["score"]["score"],
+                         "why": f"cautious regime: RS-vs-NIFTY "
+                                f"pctile {rs_pct:.2f} < 0.50"})
+                    continue
             pv_now = broker.value(price_map)
             qty = guards.size_position(broker.cash, r["price"],
                                        r["tech"].get("atr", 0) or r["price"] * 0.02,

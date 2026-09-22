@@ -24,7 +24,7 @@ GitHub Actions (Mon–Fri 10:30 UTC = 16:00 IST)
 src/engine/run.py
   ├─ src/data/market.py      yfinance: NSE prices, fundamentals, ^NSEI, ^INDIAVIX
   ├─ src/data/news.py        Google News RSS (India edition) → Indian outlet allowlist
-  ├─ src/agents/technical.py SMA/EMA/RSI/MACD/ATR in pure pandas → score ±100
+  ├─ src/agents/technical.py SMA/EMA/RSI/MACD/ATR + Supertrend/ADX/CMF/Bollinger/Stoch/rVol/Chandelier in pure pandas → score ±100
   ├─ src/agents/fundamental.py  yfinance info (P/E, ROE, margins, D/E) → score ±100
   ├─ src/agents/news_agent.py   deterministic lexicon sentiment → score ±100
   ├─ src/agents/event_study.py  news→price attribution vs NIFTY → bias ±100

@@ -34,9 +34,31 @@ def test_regime_blocked_on_extreme_vix():
     assert r["regime"] == "NO_NEW_BUYS"
 
 
-def test_regime_blocked_in_downtrend():
-    r = guards.regime(_downtrend(), 14.0, CFG)
+def test_regime_cautious_in_soft_downtrend():
+    # NIFTY below SMA50, calm VIX, weak trend → graduated to CAUTIOUS
+    r = guards.regime(_downtrend(), 14.0, CFG,
+                      nifty_adx=15.0, nifty_plus_di=20.0, nifty_minus_di=22.0)
+    assert r["regime"] == "CAUTIOUS"
+    assert "half size" in r["reason"]
+
+
+def test_regime_blocked_in_confirmed_downtrend():
+    # NIFTY below SMA50 with strong -DI trend → still blocked
+    r = guards.regime(_downtrend(), 14.0, CFG,
+                      nifty_adx=32.0, nifty_plus_di=15.0, nifty_minus_di=30.0)
     assert r["regime"] == "NO_NEW_BUYS"
+
+
+def test_regime_blocked_in_downtrend_with_high_vix():
+    r = guards.regime(_downtrend(), 22.0, CFG,
+                      nifty_adx=15.0, nifty_plus_di=20.0, nifty_minus_di=22.0)
+    assert r["regime"] == "NO_NEW_BUYS"
+
+
+def test_regime_backward_compatible_without_adx():
+    # old call signature keeps old behavior
+    r = guards.regime(_uptrend(), 14.0, CFG)
+    assert r["regime"] == "NORMAL"
 
 
 def test_regime_missing_data_is_cautious():

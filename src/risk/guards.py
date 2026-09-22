@@ -1,6 +1,7 @@
 """Risk guards — pure deterministic functions.
 
-- regime(): NIFTY vs SMA50 + India VIX → NORMAL / CAUTIOUS / NO_NEW_BUYS
+- regime(): NIFTY vs SMA50 + India VIX + NIFTY ADX/DI
+  → NORMAL / CAUTIOUS / NO_NEW_BUYS (graduated, not binary)
 - size_position(): ATR-based sizing, capped at max_position_pct & cash
 - kill_switch(): day P&L <= -daily_loss_limit_pct → flatten + lock
 """
@@ -10,14 +11,24 @@ import pandas as pd
 
 
 def regime(nifty_close: pd.Series | None, vix: float | None,
-           cfg: dict) -> dict:
-    """Market regime for new buys. Never raises."""
+           cfg: dict, nifty_adx: float | None = None,
+           nifty_plus_di: float | None = None,
+           nifty_minus_di: float | None = None) -> dict:
+    """Market regime for new buys. Never raises.
+
+    Graduated (v3): NIFTY below SMA50 no longer hard-blocks everything.
+    A *confirmed* downtrend (weak breadth of trend: ADX>=25 with -DI>+DI,
+    or stressed VIX) still blocks; a soft/indecisive dip below SMA50 only
+    demands caution (half size + higher buy bar, enforced by the caller).
+    """
     out = {"regime": "NORMAL", "vix": vix, "nifty_above_sma50": None,
+           "nifty_adx": nifty_adx,
            "reason": "no data — defaulting to CAUTIOUS"}
     try:
         r = cfg.get("risk", {})
         vix_th = float(r.get("vix_threshold", 20.0))
         vix_hard = float(r.get("vix_hard_threshold", 28.0))
+        adx_trend = float(r.get("adx_trend_threshold", 25.0))
         above = None
         if nifty_close is not None and len(nifty_close) >= 50:
             s50 = float(nifty_close.rolling(50).mean().iloc[-1])
@@ -25,12 +36,27 @@ def regime(nifty_close: pd.Series | None, vix: float | None,
             above = last > s50
         out["nifty_above_sma50"] = above
 
+        strong_down = (
+            nifty_adx is not None and nifty_plus_di is not None
+            and nifty_minus_di is not None
+            and nifty_adx >= adx_trend
+            and nifty_minus_di > nifty_plus_di
+        )
+
         if vix is not None and vix >= vix_hard:
             out.update(regime="NO_NEW_BUYS",
                        reason=f"India VIX {vix:.1f} ≥ {vix_hard} — extreme fear")
         elif above is False:
-            out.update(regime="NO_NEW_BUYS",
-                       reason="NIFTY below SMA50 — downtrend")
+            if (vix is not None and vix >= vix_th) or strong_down:
+                out.update(
+                    regime="NO_NEW_BUYS",
+                    reason=("NIFTY below SMA50 — confirmed downtrend "
+                            f"(VIX {vix}, ADX {nifty_adx})"))
+            else:
+                out.update(
+                    regime="CAUTIOUS",
+                    reason=("NIFTY below SMA50 but downtrend weak — "
+                            "half size, higher buy bar"))
         elif vix is not None and vix >= vix_th:
             out.update(regime="CAUTIOUS",
                        reason=f"India VIX {vix:.1f} ≥ {vix_th} — half size")

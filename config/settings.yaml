@@ -116,6 +116,9 @@ risk:
   risk_per_trade_pct: 0.01
   vix_threshold: 20.0       # ^INDIAVIX above this → CAUTIOUS (half size)
   vix_hard_threshold: 28.0  # ^INDIAVIX above this → NO_NEW_BUYS
+  adx_trend_threshold: 25.0 # NIFTY ADX at/above this = strong trend (for the
+                            # graduated regime: below-SMA50 + ADX>=25 with
+                            # -DI>+DI → NO_NEW_BUYS, else CAUTIOUS)
 
 # ── Data ──────────────────────────────────────────────────────────────
 data:
@@ -140,6 +143,7 @@ scoring:
     event: 0.20         # event-study "last time X happened" bias
   buy_threshold: 30.0       # score >= this → BUY candidate
   sell_threshold: -25.0      # score <= this → SELL existing position
+  cautious_extra_bar: 15.0  # CAUTIOUS regime: buy bar becomes 45.0 (30+15)
 
 # ── LLM advisory (never in the order path) ────────────────────────────
 llm:
