@@ -96,3 +96,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — downtrend
 
 ---
+## 2026-09-22
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — downtrend
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ZYDUSLIFE.NS | Pharma | +56 | BUY | +75 | +96 | +22 | +100 | +0 |
+| 2 | AUROPHARMA.NS | Pharma | +55 | BUY | +75 | +82 | +27 | +100 | +0 |
+| 3 | OBEROIRLTY.NS | Realty | +53 | BUY | +55 | +100 | +32 | +100 | +0 |
+| 4 | DIVISLAB.NS | Pharma | +52 | BUY | +45 | +100 | +42 | +100 | +0 |
+| 5 | INDUSTOWER.NS | Telecom | +48 | BUY | +75 | +6 | +48 | +100 | +0 |
+| 6 | BOSCHLTD.NS | Auto | +42 | BUY | +45 | +82 | +7 | +100 | +0 |
+| 7 | ADANIPORTS.NS | Infrastructure | +40 | BUY | +75 | +100 | +12 | +0 | +0 |
+| 8 | KOTAKBANK.NS | Banking | +40 | BUY | +45 | +100 | +56 | +0 | +0 |
+| 9 | COALINDIA.NS | Energy | +40 | BUY | +75 | +96 | +38 | -33 | +0 |
+| 10 | DRREDDY.NS | Pharma | +39 | BUY | +55 | +42 | +6 | +100 | +0 |
+| 11 | HAL.NS | Industrials | +38 | BUY | +45 | +100 | +48 | +0 | +0 |
+| 12 | COFORGE.NS | IT | +34 | BUY | +45 | +90 | +33 | +0 | +0 |
+| 13 | IDFCFIRSTB.NS | Banking | +32 | BUY | +45 | +46 | +27 | +43 | +0 |
+| 14 | HDFCBANK.NS | Banking | +32 | BUY | +55 | +36 | +60 | -14 | +0 |
+| 15 | HDFCLIFE.NS | Insurance | +31 | BUY | +55 | +22 | -20 | +100 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✓ yfinance: ok=116 failed=0
+  ✗ news: ok=14 failed=1 — failed: COFORGE.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~757 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — downtrend
+
+---
