@@ -1201,13 +1201,211 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "CAPLIPOINT.NS",
+      "title": "Caplin Point shares up 2% after USFDA approval for Methylprednisolone Acetate injection - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "CAPLIPOINT.NS",
+      "title": "Heranba Industries gains 3% as Q1 profit rises; Aurobindo Pharma, Caplin Point Labs fall on USFDA... - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Stocks To Watch Today: Hudco, Waaree Energies, Zydus Lifesciences, Laurus Labs - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "ADANIPORTS.NS",
+      "title": "Sensex up 300 pts, Nifty above 26,300: High GDP growth among key factors behind market scaling fresh... - Moneycontrol.com",
+      "category": "macro",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "AEGISLOG.NS",
+      "title": "Gas stocks rally on US-Iran de-escalation hopes; analysts see limited gains - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "AEGISLOG.NS",
+      "title": "Buzzing stock: Aegis Logistics soars 14% in weak market on heavy volume - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "MEDANTA.NS",
+      "title": "Wockhardt Shares Zoom 14% On US FDA Approval For Breakthrough Antibiotic Zaynich - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "JSL.NS",
+      "title": "Jindal Stainless Q1 Results Today: Time, Dividend, What To Watch, Earnings Call Details, Share Price Performance - NDTV Profit",
+      "category": "earnings",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "JSL.NS",
+      "title": "Tata Steel, JSW Steel, and more: Why are steel stocks at record highs today? - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "JSL.NS",
+      "title": "Tata Steel shares jump 2% to fresh record high: What's driving the gains? - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "JSL.NS",
+      "title": "Hindalco, SAIL, NMDC, Tata Steel Shares In Focus Ahead Of Q4 Results; Check Target Price And More By PL Capital - NDTV Profit",
+      "category": "earnings",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "JSL.NS",
+      "title": "Metals Stocks Surge In Trade; JSW Steel And JSPL Reach 52-Week High — Here's Why - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "ABDL.NS",
+      "title": "India Inc's revenue growth to hit 2-year high of 11-11.5% in Q1 despite Iran war: Crisil - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "ABDL.NS",
+      "title": "Liquor stocks: Radico, Globus, ABDL, Tilaknagar, USL, UBL rally up to 7% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "ACMESOLAR.NS",
+      "title": "ACME Solar secures 25-year PPA with SJVN for renewable energy, expands battery storage in Rajasthan - financialexpress.com",
+      "category": "general",
+      "source": "financialexpress.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "ACMESOLAR.NS",
+      "title": "Not just Nifty Bank: 5 major sector losers as Sensex, Nifty plunge 2%, small and midcaps crack - financialexpress.com",
+      "category": "regulatory",
+      "source": "financialexpress.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "AEGISVOPAK.NS",
+      "title": "RVNL, Ashok Leyland among 10 midcap stocks to record sharpest fall since Middle East war. Check full list - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-23",
+      "ticker": "AEGISVOPAK.NS",
+      "title": "83% of BSE 500 stocks plunge up to 35% amid Mideast war. Do you own any? - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 9,
-    "prompt_tokens": 1166,
-    "completion_tokens": 373,
-    "runs": 4
+    "calls": 13,
+    "prompt_tokens": 1760,
+    "completion_tokens": 549,
+    "runs": 5
   },
   "run_history": [
     {
@@ -1262,20 +1460,39 @@
       "universe": 100,
       "stage1": 100,
       "dry_run": false
+    },
+    {
+      "date": "2026-09-23",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23446.8,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 116,
-      "failed": 0,
-      "items": []
+      "ok": 515,
+      "failed": 2,
+      "items": [
+        "DUMMYHEG.NS (no price data (10y))",
+        "DUMMYHEG.NS (insufficient history for stage 1)"
+      ]
     },
     "news": {
-      "ok": 14,
-      "failed": 1,
+      "ok": 12,
+      "failed": 3,
       "items": [
-        "COFORGE.NS (no Google News headlines)"
+        "PFOCUS.NS (no Google News headlines)",
+        "GRAPHITE.NS (no Google News headlines)",
+        "REDINGTON.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
