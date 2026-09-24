@@ -1399,13 +1399,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "ENGINERSIN.NS",
+      "title": "Highway Infrastructure jumps 7% as ₹328-crore order win boosts portfolio - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "ENGINERSIN.NS",
+      "title": "Vikran Engineering shares zoom 15% on Rs 2,035 crore solar EPC order win - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Nifty Pharma jumps nearly 2%; Dr Reddy's, Sun Pharma and Cipla lead gains, dominate Nifty gainers list - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "ADANIPORTS.NS",
+      "title": "Adani Enterprises to Adani Ports, Adani Power: PL Capital lists 3 Adani Group stocks to buy now for long term growth - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "MEDANTA.NS",
+      "title": "Wockhardt Shares Jump More Than 11% After Landmark Acceptance — Here's What You Need To Know - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "JSWINFRA.NS",
+      "title": "Indigo-SpiceJet: Why India’s Airlines Are Flying More Empty Seats Overseas - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "BELRISE.NS",
+      "title": "Belrise Industries Has Multiple Growth Bets. Is The Market Pricing In Too Much? - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-24",
+      "ticker": "BELRISE.NS",
+      "title": "Stock Picks Today: Colgate, Milky Mist, Radico Khaitan, BSE, Belrise, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 13,
-    "prompt_tokens": 1760,
-    "completion_tokens": 549,
-    "runs": 5
+    "calls": 17,
+    "prompt_tokens": 2348,
+    "completion_tokens": 740,
+    "runs": 6
   },
   "run_history": [
     {
@@ -1474,25 +1562,41 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-09-24",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23063.1,
+      "universe": 500,
+      "stage1": 495,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
       "ok": 515,
-      "failed": 2,
+      "failed": 3,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
-        "DUMMYHEG.NS (insufficient history for stage 1)"
+        "DUMMYHEG.NS (insufficient history for stage 1)",
+        "HEGAM.NS (insufficient history for stage 1)"
       ]
     },
     "news": {
-      "ok": 12,
-      "failed": 3,
+      "ok": 11,
+      "failed": 4,
       "items": [
-        "PFOCUS.NS (no Google News headlines)",
         "GRAPHITE.NS (no Google News headlines)",
-        "REDINGTON.NS (no Google News headlines)"
+        "REDINGTON.NS (no Google News headlines)",
+        "ETERNAL.NS (no Google News headlines)",
+        "GESHIP.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {

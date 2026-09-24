@@ -192,3 +192,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 10.345000267028809, ADX 30.50662752465122)
 
 ---
+## 2026-09-24
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 12.6875, ADX 31.20375913185913)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ENGINERSIN.NS | Infrastructure | +68 | BUY | +90 | +96 | +56 | +100 | +0 |
+| 2 | CAPLIPOINT.NS | Pharma | +67 | BUY | +80 | +96 | +68 | +100 | +0 |
+| 3 | LAURUSLABS.NS | Pharma | +59 | BUY | +80 | +100 | +24 | +100 | +0 |
+| 4 | ADANIPORTS.NS | Services | +57 | BUY | +74 | +100 | +22 | +100 | +0 |
+| 5 | MEDANTA.NS | Pharma | +54 | BUY | +83 | +100 | -2 | +100 | +0 |
+| 6 | JSWINFRA.NS | Services | +53 | BUY | +76 | +100 | +2 | +100 | +0 |
+| 7 | FINCABLES.NS | Industrials | +51 | BUY | +88 | +96 | +52 | +0 | +0 |
+| 8 | BELRISE.NS | Auto | +48 | BUY | +73 | +100 | -20 | +100 | +0 |
+| 9 | GESHIP.NS | Services | +44 | BUY | +76 | +96 | +38 | +0 | +0 |
+| 10 | REDINGTON.NS | Services | +44 | BUY | +80 | +100 | +25 | +0 | +0 |
+| 11 | ACMESOLAR.NS | Energy | +44 | BUY | +90 | +100 | +9 | +0 | +0 |
+| 12 | SHYAMMETL.NS | Industrials | +40 | BUY | +74 | +100 | +15 | +0 | +0 |
+| 13 | GRAPHITE.NS | Industrials | +39 | BUY | +84 | +100 | -5 | +0 | +0 |
+| 14 | SYRMA.NS | Industrials | +38 | BUY | +80 | +100 | -5 | +0 | +0 |
+| 15 | ETERNAL.NS | Services | +36 | BUY | +80 | +96 | -10 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=3 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1), HEGAM.NS (insufficient history for stage 1)
+  ✗ news: ok=11 failed=4 — failed: GRAPHITE.NS (no Google News headlines), REDINGTON.NS (no Google News headlines), ETERNAL.NS (no Google News headlines), GESHIP.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~779 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 12.6875, ADX 31.20375913185913)
+
+---
