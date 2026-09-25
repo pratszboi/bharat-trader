@@ -1487,13 +1487,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Laurus Labs rises nearly 6% post USFDA approval for diabetes drug - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "LALPATHLAB.NS",
+      "title": "Stock Market Today: All You Need To Know Before Going Into Trade On July 20 - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "SONACOMS.NS",
+      "title": "Sona BLW share jumps 2.9% after robust Q1; brokerage flags EV transition, valuation concerns - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "SONACOMS.NS",
+      "title": "Auto Sales August 2026: SUVs, EVs And Trucks Keep The Engine Humming; M&M Among Top Picks - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "SONACOMS.NS",
+      "title": "Samvardhana Motherson shares surge over 2% on strong European car sales data - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-09-25",
+      "ticker": "SONACOMS.NS",
+      "title": "EV poster boy Ola’s 64% crash is worst among peers - stock now half its IPO price. Is the selloff over yet - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 17,
-    "prompt_tokens": 2348,
-    "completion_tokens": 740,
-    "runs": 6
+    "calls": 21,
+    "prompt_tokens": 2938,
+    "completion_tokens": 938,
+    "runs": 7
   },
   "run_history": [
     {
@@ -1576,25 +1642,36 @@
       "universe": 500,
       "stage1": 495,
       "dry_run": false
+    },
+    {
+      "date": "2026-09-25",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23140.5,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
       "ok": 515,
-      "failed": 3,
+      "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
-        "DUMMYHEG.NS (insufficient history for stage 1)",
-        "HEGAM.NS (insufficient history for stage 1)"
+        "DUMMYHEG.NS (insufficient history for stage 1)"
       ]
     },
     "news": {
-      "ok": 11,
-      "failed": 4,
+      "ok": 13,
+      "failed": 2,
       "items": [
-        "GRAPHITE.NS (no Google News headlines)",
-        "REDINGTON.NS (no Google News headlines)",
         "ETERNAL.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)"
       ]
