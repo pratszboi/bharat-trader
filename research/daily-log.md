@@ -336,3 +336,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 13.637499809265137, ADX 33.571689383025195)
 
 ---
+## 2026-09-29
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 13.412500381469727, ADX 35.468356199063635)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ADANIPORTS.NS | Services | +58 | BUY | +80 | +100 | +22 | +100 | +0 |
+| 2 | LLOYDSME.NS | Metals | +58 | BUY | +66 | +100 | +42 | +100 | +0 |
+| 3 | ACMESOLAR.NS | Energy | +58 | BUY | +88 | +100 | +9 | +100 | +0 |
+| 4 | LALPATHLAB.NS | Pharma | +56 | BUY | +75 | +100 | +18 | +100 | +0 |
+| 5 | HBLENGINE.NS | Industrials | +54 | BUY | +85 | +70 | +15 | +100 | +0 |
+| 6 | KIRLOSENG.NS | Industrials | +48 | BUY | +75 | +96 | -20 | +100 | +0 |
+| 7 | WOCKPHARMA.NS | Pharma | +48 | BUY | +80 | +76 | +2 | +80 | +0 |
+| 8 | SPLPETRO.NS | Chemicals | +46 | BUY | +90 | +100 | +21 | +0 | +0 |
+| 9 | ACE.NS | Industrials | +46 | BUY | +80 | +76 | +52 | +0 | +0 |
+| 10 | ABBOTINDIA.NS | Pharma | +44 | BUY | +69 | +100 | +18 | +33 | +0 |
+| 11 | WELCORP.NS | Industrials | +41 | BUY | +68 | +100 | +27 | +0 | +0 |
+| 12 | REDINGTON.NS | Services | +40 | BUY | +65 | +100 | +25 | +0 | +0 |
+| 13 | TEGA.NS | Industrials | +40 | BUY | +90 | +100 | -13 | +0 | +0 |
+| 14 | SYRMA.NS | Industrials | +38 | BUY | +80 | +100 | -5 | +0 | +0 |
+| 15 | COALINDIA.NS | Energy | +27 | HOLD | +77 | +96 | +21 | -100 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=12 failed=3 — failed: SPLPETRO.NS (no Google News headlines), TEGA.NS (no Google News headlines), REDINGTON.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~789 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 13.412500381469727, ADX 35.468356199063635)
+
+---
