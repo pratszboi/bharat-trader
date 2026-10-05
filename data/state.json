@@ -1982,13 +1982,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "CASTROLIND.NS",
+      "title": "Castrol India's profit rises to Rs 2.33 bn on strong engine oil demand - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "CASTROLIND.NS",
+      "title": "Vedanta among top 10 stocks with dividend yield up to 10% in FY25. Check full list - The Economic Times",
+      "category": "corporate_action",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "CASTROLIND.NS",
+      "title": "Hindustan Zinc Ltd. - Top 10 high dividend-yield stocks in 2025, offering returns of up to 10%. Do you own any? - The Economic Times",
+      "category": "corporate_action",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "ACMESOLAR.NS",
+      "title": "ACME Solar Holdings soars 6%, hits all-time high; stock up 103% in 8 months | Markets News - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 41,
-    "prompt_tokens": 5872,
-    "completion_tokens": 1893,
-    "runs": 12
+    "calls": 45,
+    "prompt_tokens": 6452,
+    "completion_tokens": 2077,
+    "runs": 13
   },
   "run_history": [
     {
@@ -2155,6 +2199,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-06",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22421.95,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2168,14 +2226,13 @@
       ]
     },
     "news": {
-      "ok": 9,
-      "failed": 6,
+      "ok": 10,
+      "failed": 5,
       "items": [
         "TEGA.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
         "CARBORUNIV.NS (no Google News headlines)",
-        "BELRISE.NS (no Google News headlines)",
         "REDINGTON.NS (no Google News headlines)"
       ]
     },
