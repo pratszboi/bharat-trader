@@ -576,3 +576,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 14.460000038146973, ADX 38.730084308782)
 
 ---
+## 2026-10-06
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 13.607500076293945, ADX 40.964262417795204)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ENGINERSIN.NS | Infrastructure | +68 | BUY | +90 | +96 | +56 | +100 | +0 |
+| 2 | KOTAKBANK.NS | Financials | +61 | BUY | +70 | +100 | +52 | +100 | +0 |
+| 3 | LALPATHLAB.NS | Pharma | +57 | BUY | +78 | +100 | +18 | +100 | +0 |
+| 4 | JSWINFRA.NS | Services | +54 | BUY | +78 | +100 | +2 | +100 | +0 |
+| 5 | ACMESOLAR.NS | Energy | +52 | BUY | +69 | +100 | +9 | +100 | +0 |
+| 6 | GESHIP.NS | Services | +51 | BUY | +82 | +100 | +58 | +0 | +0 |
+| 7 | CPPLUS.NS | Industrials | +51 | BUY | +64 | +100 | +7 | +100 | +0 |
+| 8 | MANKIND.NS | Pharma | +50 | BUY | +80 | +80 | -4 | +100 | +0 |
+| 9 | ABDL.NS | FMCG | +50 | BUY | +85 | +100 | -26 | +100 | +0 |
+| 10 | KIRLOSENG.NS | Industrials | +46 | BUY | +80 | +76 | -20 | +100 | +0 |
+| 11 | FINCABLES.NS | Industrials | +46 | BUY | +70 | +96 | +52 | +0 | +0 |
+| 12 | THELEELA.NS | Services | +44 | BUY | +75 | +100 | +32 | +0 | +0 |
+| 13 | TEGA.NS | Industrials | +41 | BUY | +90 | +100 | -5 | +0 | +0 |
+| 14 | BHEL.NS | Industrials | +36 | BUY | +74 | +96 | -5 | +0 | +0 |
+| 15 | RRKABEL.NS | Industrials | +35 | BUY | +70 | +100 | -5 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=11 failed=4 — failed: TEGA.NS (no Google News headlines), GESHIP.NS (no Google News headlines), THELEELA.NS (no Google News headlines), RRKABEL.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~749 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 13.607500076293945, ADX 40.964262417795204)
+
+---

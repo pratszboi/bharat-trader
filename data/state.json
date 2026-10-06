@@ -2026,13 +2026,112 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Pvt banks to outperform PSBs post H1FY27: PL Capital; bets on SBI, ICICI Bk - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Reliance, Kotak Mahindra Bank, Welspun shares: Build model stock portfolio! Why Jefferies India is bullish on large-caps",
+      "category": "regulatory",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "ACMESOLAR.NS",
+      "title": "ACME Solar secures 25-year PPA with SJVN for renewable energy, expands battery storage in Rajasthan - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "CPPLUS.NS",
+      "title": "Vodafone Idea soars 6%, hits 20-month high; stock zooms 75% in 2 months - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "BHEL.NS",
+      "title": "BHEL share price rallies 5% on huge volume; nears record high - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "BHEL.NS",
+      "title": "BHEL Shares Rise Over 2% After Securing Rs 21,000 Crore Thermal Power Order - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-06",
+      "ticker": "BHEL.NS",
+      "title": "BHEL tumbles 5% as Q1 loss widens, but analysts retain 'Buy'; here's why - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 45,
-    "prompt_tokens": 6452,
-    "completion_tokens": 2077,
-    "runs": 13
+    "calls": 49,
+    "prompt_tokens": 7037,
+    "completion_tokens": 2241,
+    "runs": 14
   },
   "run_history": [
     {
@@ -2213,6 +2312,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-06",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22776.1,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2226,14 +2339,13 @@
       ]
     },
     "news": {
-      "ok": 10,
-      "failed": 5,
+      "ok": 11,
+      "failed": 4,
       "items": [
         "TEGA.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
-        "CARBORUNIV.NS (no Google News headlines)",
-        "REDINGTON.NS (no Google News headlines)"
+        "RRKABEL.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
