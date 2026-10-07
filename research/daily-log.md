@@ -624,3 +624,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 13.607500076293945, ADX 40.964262417795204)
 
 ---
+## 2026-10-07
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 13.885000228881836, ADX 41.4720487204866)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ENGINERSIN.NS | Infrastructure | +68 | BUY | +90 | +96 | +56 | +100 | +0 |
+| 2 | BSE.NS | Financials | +57 | BUY | +75 | +90 | +28 | +100 | +0 |
+| 3 | KPIL.NS | Infrastructure | +55 | BUY | +70 | +100 | +19 | +100 | +0 |
+| 4 | ACMESOLAR.NS | Energy | +52 | BUY | +69 | +100 | +9 | +100 | +0 |
+| 5 | AEGISLOG.NS | Energy | +52 | BUY | +76 | +96 | -2 | +100 | +0 |
+| 6 | MANKIND.NS | Pharma | +51 | BUY | +80 | +80 | +2 | +100 | +0 |
+| 7 | GESHIP.NS | Services | +51 | BUY | +83 | +100 | +57 | +0 | +0 |
+| 8 | WELSPUNLIV.NS | Textiles | +51 | BUY | +83 | +96 | -16 | +100 | +0 |
+| 9 | ABDL.NS | FMCG | +50 | BUY | +84 | +100 | -26 | +100 | +0 |
+| 10 | THELEELA.NS | Services | +45 | BUY | +78 | +100 | +32 | +0 | +0 |
+| 11 | USHAMART.NS | Industrials | +44 | BUY | +80 | +100 | +27 | +0 | +0 |
+| 12 | PTCIL.NS | Industrials | +41 | BUY | +80 | +100 | +12 | +0 | +0 |
+| 13 | TEGA.NS | Industrials | +41 | BUY | +90 | +100 | -5 | +0 | +0 |
+| 14 | RRKABEL.NS | Industrials | +35 | BUY | +69 | +100 | -5 | +0 | +0 |
+| 15 | BALRAMCHIN.NS | FMCG | +34 | BUY | +70 | +96 | -6 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=10 failed=5 — failed: TEGA.NS (no Google News headlines), GESHIP.NS (no Google News headlines), USHAMART.NS (no Google News headlines), THELEELA.NS (no Google News headlines), RRKABEL.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~775 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 13.885000228881836, ADX 41.4720487204866)
+
+---

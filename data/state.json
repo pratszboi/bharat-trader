@@ -2125,13 +2125,123 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "ENGINERSIN.NS",
+      "title": "RVNL, Texmaco Rail Share Price Rally Upto 4% On New Order Wins - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "BSE.NS",
+      "title": "BSE 'The Challenger': Macquarie Initiates Coverage With 'Outperform' Amid NSE Listing — Here's Why - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "BSE.NS",
+      "title": "BSE Hit By Triple Whammy Of STT, RBI Norms And CAS — Jefferies Sees 16% Downside - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "BSE.NS",
+      "title": "Kanohar Electricals soars 20%; stock up 79% from IPO price in three weeks - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "KPIL.NS",
+      "title": "Highway Infrastructure jumps 7% as ₹328-crore order win boosts portfolio - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Welspun Living Share Price Jumps Nearly 4%. Here's Why - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Kitex Garments, Trident, Welspun Living surge up to 6% today as textile stocks gain on Trump's tariff... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "50% Return In One Year: This Stock Surged Over 8% In Trade Today. Here's Why - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "BALRAMCHIN.NS",
+      "title": "Sugar stocks soar: Balrampur Chini up 18% despite tighter stockholding limits as prices hit record highs - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-07",
+      "ticker": "BALRAMCHIN.NS",
+      "title": "Sugar stocks crash up to 5% as India allows duty-free imports for first time in nearly a decade - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 49,
-    "prompt_tokens": 7037,
-    "completion_tokens": 2241,
-    "runs": 14
+    "calls": 53,
+    "prompt_tokens": 7617,
+    "completion_tokens": 2436,
+    "runs": 15
   },
   "run_history": [
     {
@@ -2326,6 +2436,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-07",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22603.05,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2339,11 +2463,12 @@
       ]
     },
     "news": {
-      "ok": 11,
-      "failed": 4,
+      "ok": 10,
+      "failed": 5,
       "items": [
         "TEGA.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)",
+        "USHAMART.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
         "RRKABEL.NS (no Google News headlines)"
       ]
