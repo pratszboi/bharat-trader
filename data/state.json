@@ -2235,13 +2235,134 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Kotak Mahindra Bank Q4FY26 consolidated net profit rises 10% Y-o-Y - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Nifty Bank index tanks 2%; HDFC Bank, Axis Bank plunge 5% post Q1 results - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "AEGISLOG.NS",
+      "title": "Aegis Logistics Ltd soars 2.66%, up for third straight session - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "AEGISLOG.NS",
+      "title": "Aegis Logistics - LTM among 5 stocks flashing bullish signals, indicating possible uptrend - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "AEGISLOG.NS",
+      "title": "Sensex, Nifty trade with minor gains; oil &gas shares rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "KPIL.NS",
+      "title": "Transrail Lighting shares in focus on massive order win. Check details - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "NUVAMA.NS",
+      "title": "Mobikwik share price skyrockets 16% after RBI approval for NBFC application - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "NUVAMA.NS",
+      "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "NUVAMA.NS",
+      "title": "Google Trends: Why HDFC Bank Is trending — Chairman exits, stock falls, SEBI review - The Financial Express",
+      "category": "regulatory",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "NUVAMA.NS",
+      "title": "Muthoot Finance Q3 net doubles, lifts FY26 loan growth guidance to 45% - The Financial Express",
+      "category": "earnings",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-08",
+      "ticker": "BHEL.NS",
+      "title": "Jefferies bullish on defence, power infra stocks: Top picks include HAL, BEL, L&T and more - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 53,
-    "prompt_tokens": 7617,
-    "completion_tokens": 2436,
-    "runs": 15
+    "calls": 57,
+    "prompt_tokens": 8193,
+    "completion_tokens": 2617,
+    "runs": 16
   },
   "run_history": [
     {
@@ -2450,6 +2571,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-08",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22231.8,
+      "universe": 500,
+      "stage1": 497,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2463,14 +2598,13 @@
       ]
     },
     "news": {
-      "ok": 10,
-      "failed": 5,
+      "ok": 11,
+      "failed": 4,
       "items": [
-        "TEGA.NS (no Google News headlines)",
-        "GESHIP.NS (no Google News headlines)",
-        "USHAMART.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
-        "RRKABEL.NS (no Google News headlines)"
+        "GESHIP.NS (no Google News headlines)",
+        "RRKABEL.NS (no Google News headlines)",
+        "TEGA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
