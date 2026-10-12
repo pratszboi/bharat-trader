@@ -2433,13 +2433,68 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-13",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Kotak Mahindra Bank stock loss erodes Rs 4,281 crore from mutual funds - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-13",
+      "ticker": "NUVAMA.NS",
+      "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-13",
+      "ticker": "VBL.NS",
+      "title": "Brokerages cut Dabur targets post muted Q2; recovery hopes on winter demand - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-13",
+      "ticker": "VBL.NS",
+      "title": "Varun Beverages shares soar 9% to hit new high on bonus issue plan, healthy quarterly results; should you buy? - The Financial Express",
+      "category": "earnings",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-13",
+      "ticker": "BHEL.NS",
+      "title": "Capital Goods Sector Set For Steady Growth On Capex Revival, Says Macquarie; Prefers BEL, Cummins, L&T - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 61,
-    "prompt_tokens": 8778,
-    "completion_tokens": 2788,
-    "runs": 17
+    "calls": 65,
+    "prompt_tokens": 9363,
+    "completion_tokens": 2983,
+    "runs": 18
   },
   "run_history": [
     {
@@ -2676,6 +2731,20 @@
       "universe": 500,
       "stage1": 497,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-13",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22520.45,
+      "universe": 500,
+      "stage1": 497,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2689,12 +2758,13 @@
       ]
     },
     "news": {
-      "ok": 11,
-      "failed": 4,
+      "ok": 10,
+      "failed": 5,
       "items": [
         "THELEELA.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)",
         "RRKABEL.NS (no Google News headlines)",
+        "BHARTIHEXA.NS (no Google News headlines)",
         "TEGA.NS (no Google News headlines)"
       ]
     },
