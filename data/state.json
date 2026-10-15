@@ -2675,13 +2675,134 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "Axis Bank, Paytm: Bearish gap on charts to weigh on sentiment, says analyst - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "Commercial realty, gold loans propelled NBFC credit growth to 14.2% in May - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "Bajaj Housing Finance slumps 9% after large trades; check all details here - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "AXISBANK.NS",
+      "title": "Bank shares rally as RBI keeps policy rate unchanged; AU SFB, Axis, HDFC Bank rise up to 8% - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "ANGELONE.NS",
+      "title": "Zaggle Prepaid shares rally 16% on robust FY27 revenue guidance, Fanuc deal - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "ANGELONE.NS",
+      "title": "Groww shares flat despite strong Q4 results; profit jumps 122%, margins up - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Nykaa, Tata Consumer, Blue Star shares: Top stocks to buy | What Kotak Neo suggests - Target price, stop loss",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "PERSISTENT.NS",
+      "title": "Persistent Systems Q2: Net Profit Falls 27% Even As Revenue Sees A Rise",
+      "category": "earnings",
+      "source": "ndtvprofit.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-15",
+      "ticker": "PETRONET.NS",
+      "title": "Qatar declares force majeure, gas supplies to Indian industry cut - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 73,
-    "prompt_tokens": 10535,
-    "completion_tokens": 3337,
-    "runs": 20
+    "calls": 77,
+    "prompt_tokens": 11113,
+    "completion_tokens": 3501,
+    "runs": 21
   },
   "run_history": [
     {
@@ -2960,6 +3081,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-15",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22997.35,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -2973,14 +3108,13 @@
       ]
     },
     "news": {
-      "ok": 10,
-      "failed": 5,
+      "ok": 11,
+      "failed": 4,
       "items": [
         "THELEELA.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)",
         "PERSISTENT.NS (no Google News headlines)",
-        "CARTRADE.NS (no Google News headlines)",
-        "BHARTIHEXA.NS (no Google News headlines)",
-        "TEGA.NS (no Google News headlines)"
+        "CYIENT.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
@@ -2994,14 +3128,18 @@
       "items": []
     },
     "telegram": {
-      "ok": 1,
-      "failed": 0,
-      "items": []
+      "ok": 0,
+      "failed": 1,
+      "items": [
+        "daily report (send returned False)"
+      ]
     },
     "email": {
-      "ok": 1,
-      "failed": 0,
-      "items": []
+      "ok": 0,
+      "failed": 1,
+      "items": [
+        "daily report (not configured/failed)"
+      ]
     },
     "news_livemint_markets": {
       "ok": 1,
