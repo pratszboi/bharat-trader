@@ -2796,13 +2796,112 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "KARURVYSYA.NS",
+      "title": "Cupid shares extends record rally to 15th session; time to book profit? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "KARURVYSYA.NS",
+      "title": "Karur Vysya Bank Q3 results: Net profit grows 20.39% to Rs 496 crore - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "KARURVYSYA.NS",
+      "title": "Small-, mid-cap banks shine: Jana Small, South Indian Bank surge up to 7% - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "KARURVYSYA.NS",
+      "title": "SBI Mutual Funds get RBI approval to acquire 9.99% stake in Karur Vysya Bank, increasing its presence in banking sector - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "AXISBANK.NS",
+      "title": "Margin squeeze triggers selloff in pvt bank stocks; benchmarks end lower - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "GABRIEL.NS",
+      "title": "Adani Total Gas soars 18% on heavy volumes in weak market; here's why - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "GABRIEL.NS",
+      "title": "Gabriel India soars 13% on heavy volumes; up 45% in 1 year, outruns market - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "GABRIEL.NS",
+      "title": "Brokerages upgrade these 15 stocks to buy, expect 11-75% returns in a year - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-16",
+      "ticker": "PERSISTENT.NS",
+      "title": "Persistent Systems share price tumbles 5% after Q2 results 2026 | What should investors do? Check target price, rating",
+      "category": "earnings",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 77,
-    "prompt_tokens": 11113,
-    "completion_tokens": 3501,
-    "runs": 21
+    "calls": 81,
+    "prompt_tokens": 11695,
+    "completion_tokens": 3683,
+    "runs": 22
   },
   "run_history": [
     {
@@ -3095,6 +3194,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-16",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23146.15,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3111,9 +3224,9 @@
       "ok": 11,
       "failed": 4,
       "items": [
+        "PERSISTENT.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
         "COFORGE.NS (no Google News headlines)",
-        "PERSISTENT.NS (no Google News headlines)",
         "CYIENT.NS (no Google News headlines)"
       ]
     },
@@ -3128,18 +3241,14 @@
       "items": []
     },
     "telegram": {
-      "ok": 0,
-      "failed": 1,
-      "items": [
-        "daily report (send returned False)"
-      ]
+      "ok": 1,
+      "failed": 0,
+      "items": []
     },
     "email": {
-      "ok": 0,
-      "failed": 1,
-      "items": [
-        "daily report (not configured/failed)"
-      ]
+      "ok": 1,
+      "failed": 0,
+      "items": []
     },
     "news_livemint_markets": {
       "ok": 1,

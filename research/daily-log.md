@@ -960,3 +960,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 14.024999618530273, ADX 42.246013135577606)
 
 ---
+## 2026-10-16
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 14.024999618530273, ADX 39.931658784762504)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | KARURVYSYA.NS | Financials | +69 | BUY | +65 | +100 | +99 | +100 | +0 |
+| 2 | PTCIL.NS | Industrials | +59 | BUY | +87 | +100 | +14 | +100 | +0 |
+| 3 | AXISBANK.NS | Financials | +53 | BUY | +77 | +96 | +77 | +0 | +0 |
+| 4 | ABDL.NS | FMCG | +49 | BUY | +80 | +100 | -26 | +100 | +0 |
+| 5 | GABRIEL.NS | Auto | +48 | BUY | +65 | +96 | -5 | +100 | +0 |
+| 6 | KOTAKBANK.NS | Financials | +44 | BUY | +80 | +100 | +52 | -33 | +0 |
+| 7 | AIIL.NS | Financials | +43 | BUY | +75 | +96 | +32 | +0 | +0 |
+| 8 | COFORGE.NS | IT | +43 | BUY | +70 | +100 | +33 | +0 | +0 |
+| 9 | THELEELA.NS | Services | +42 | BUY | +73 | +100 | +22 | +0 | +0 |
+| 10 | INDHOTEL.NS | Services | +37 | BUY | +65 | +96 | +18 | +0 | +0 |
+| 11 | BHARTIHEXA.NS | Telecom | +37 | BUY | +65 | +100 | +12 | +0 | +0 |
+| 12 | CYIENT.NS | IT | +37 | BUY | +90 | +56 | +6 | +0 | +0 |
+| 13 | BHEL.NS | Industrials | +34 | BUY | +67 | +96 | -4 | +0 | +0 |
+| 14 | PERSISTENT.NS | IT | +30 | BUY | +77 | +100 | +36 | -100 | +0 |
+| 15 | BALRAMCHIN.NS | FMCG | +22 | HOLD | +80 | +96 | -6 | -100 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=11 failed=4 — failed: PERSISTENT.NS (no Google News headlines), THELEELA.NS (no Google News headlines), COFORGE.NS (no Google News headlines), CYIENT.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~764 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 14.024999618530273, ADX 39.931658784762504)
+
+---
