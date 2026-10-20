@@ -2909,10 +2909,10 @@
     }
   ],
   "llm_usage": {
-    "calls": 85,
-    "prompt_tokens": 12280,
-    "completion_tokens": 3873,
-    "runs": 23
+    "calls": 89,
+    "prompt_tokens": 12863,
+    "completion_tokens": 4045,
+    "runs": 24
   },
   "run_history": [
     {
@@ -3222,6 +3222,20 @@
     },
     {
       "date": "2026-10-19",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22888.95,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
+    },
+    {
+      "date": "2026-10-20",
       "portfolio_value": 100000.0,
       "cash": 100000.0,
       "n_positions": 0,
