@@ -581,10 +581,10 @@
       "title": "Aurobindo Pharma nears all-time high, up 30% in 4 months; more upside left? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.76,
+      "car_5d": 2.49,
+      "car_20d": -2.49
     },
     {
       "date": "2026-09-22",
@@ -592,10 +592,10 @@
       "title": "Buzzing Stocks: CG Power hits record high after plant commissioning; Aurobindo Pharma rises on USFDA nod - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.76,
+      "car_5d": 2.49,
+      "car_20d": -2.49
     },
     {
       "date": "2026-09-22",
@@ -603,10 +603,10 @@
       "title": "Aurobindo Pharma shares gain on USFDA approval for Tofacitinib tablets - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.76,
+      "car_5d": 2.49,
+      "car_20d": -2.49
     },
     {
       "date": "2026-09-22",
@@ -614,10 +614,10 @@
       "title": "Aurobindo Pharma shares hit 52-week high on USFDA approval for cough medication - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.76,
+      "car_5d": 2.49,
+      "car_20d": -2.49
     },
     {
       "date": "2026-09-22",
@@ -625,10 +625,10 @@
       "title": "Divi's Labs shares jump 5% as US court stays FDA approval for Entresto drug - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.4,
+      "car_5d": 3.47,
+      "car_20d": 0.72
     },
     {
       "date": "2026-09-22",
@@ -636,10 +636,10 @@
       "title": "Diwali Muhurat trading today: Timings, track record, trading strategy and which stocks to buy - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.4,
+      "car_5d": 3.47,
+      "car_20d": 0.72
     },
     {
       "date": "2026-09-22",
@@ -647,10 +647,10 @@
       "title": "Jefferies initiates coverage on GE Vernova, bullish on 2 other power transmission stocks - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": -1.21,
+      "car_20d": -9.61
     },
     {
       "date": "2026-09-22",
@@ -658,10 +658,10 @@
       "title": "Siemens Q2 Results Review: Execution Challenges Despite Strong Order Inflows, Says BofA - NDTV Profit",
       "category": "earnings",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": -1.21,
+      "car_20d": -9.61
     },
     {
       "date": "2026-09-22",
@@ -669,10 +669,10 @@
       "title": "TVS Motor shares gain 4% as June sales jump 47%; Q1 volumes hit record - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -680,10 +680,10 @@
       "title": "TVS Motor Company reports 7% YoY growth in April 2026 sales - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -691,10 +691,10 @@
       "title": "TVS Motor Q1 results: Net profit rises 51% to Rs 1,174 crore, shares surge 5.5% - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -702,10 +702,10 @@
       "title": "TVS Motor Q4 Results: Cons PAT grows 19% YoY to Rs 772 crore as revenue jumps 30% - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -713,10 +713,10 @@
       "title": "TVS Motor Company registers sales growth of 9% to 330,609 units in May 2023 - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -724,10 +724,10 @@
       "title": "Auto stocks rebound up to 1% from early losses as bullish brokerage calls lift sentiment; Maruti Suzuki,... - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.2,
+      "car_5d": -2.74,
+      "car_20d": -5.99
     },
     {
       "date": "2026-09-22",
@@ -735,10 +735,10 @@
       "title": "Stocks To Watch Today: Maruti Suzuki, Varun Beverages, Hero MotoCorp, Indian Oil, Bosch, HCC - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.2,
+      "car_5d": -2.74,
+      "car_20d": -5.99
     },
     {
       "date": "2026-09-22",
@@ -746,10 +746,10 @@
       "title": "Nifty Auto index up 3%; Bajaj, TaMo gain up to 5%; what's behind the rally? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.2,
+      "car_5d": -2.74,
+      "car_20d": -5.99
     },
     {
       "date": "2026-09-22",
@@ -757,10 +757,10 @@
       "title": "Zydus Lifesciences Shares Tick Higher On USFDA Nod For Ascorbic Aid Injection - NDTV Profit",
       "category": "regulatory",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -768,10 +768,10 @@
       "title": "Zydus Lifesciences gets US FDA approval for generic diabetes drug - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -779,10 +779,10 @@
       "title": "Zydus Lifesciences up 2% to 52-wk high on USFDA review nod, buyback tweak - Business Standard",
       "category": "corporate_action",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -790,10 +790,10 @@
       "title": "Zydus Lifesciences net profit rises 2% as labour-code provision, taxes weigh on earnings - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -801,10 +801,10 @@
       "title": "Zydus Lifesciences gains on USFDA’s final approval for skin-care topical - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -812,10 +812,10 @@
       "title": "With 50% rally in 2026, Adani Power now most valued power company in India: What's working in its favour - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.04,
+      "car_5d": 0.45,
+      "car_20d": -0.93
     },
     {
       "date": "2026-09-22",
@@ -823,10 +823,10 @@
       "title": "India's seafood exports hit record ₹72,325 cr in FY26 despite US tariffs - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.14,
+      "car_5d": 1.58,
+      "car_20d": 0.8
     },
     {
       "date": "2026-09-22",
@@ -834,10 +834,10 @@
       "title": "Dr Reddy's shares rise over 1.5% after Rituximab approval; Nomura retains 'Buy' - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": 6.0,
+      "car_20d": 5.06
     },
     {
       "date": "2026-09-22",
@@ -845,10 +845,10 @@
       "title": "Dr Reddy's Labs Q4 Results: Net profit rises 22% to Rs 1,594 crore on strong generics, NRT boost, beats... - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": 6.0,
+      "car_20d": 5.06
     },
     {
       "date": "2026-09-22",
@@ -856,10 +856,10 @@
       "title": "'No systemic issue here': RBI Governor Sanjay Malhotra reacts to IDFC First Bank's Rs 590-crore fraud - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -867,10 +867,10 @@
       "title": "IDFC First Bank Share Price Climbs 9% On Healthy Q1 Results — Check Record Date - NDTV Profit",
       "category": "earnings",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -878,10 +878,10 @@
       "title": "IDFC First Bank slips 8% after posting Q3 nos; net profit declines 53% YoY - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -889,10 +889,10 @@
       "title": "AU Small Finance Bank gets RBI approval to become a universal bank - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -900,10 +900,10 @@
       "title": "IDFC First Bank vs Federal Bank: One stock is near 5-year valuation lows despite a 20% loan surge - financialexpress.com",
       "category": "regulatory",
       "source": "financialexpress.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -911,10 +911,10 @@
       "title": "Kotak Bank Q1 net tumbles as NPAs, provisions rise - financialexpress.com",
       "category": "earnings",
       "source": "financialexpress.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.36,
+      "car_5d": 1.02,
+      "car_20d": 8.65
     },
     {
       "date": "2026-09-22",
@@ -922,10 +922,10 @@
       "title": "SBI Life Vs ICICI Prudential Vs HDFC Life — What's HSBC's Preferred Stock Pick? - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.09,
+      "car_5d": -3.75,
+      "car_20d": -2.77
     },
     {
       "date": "2026-09-22",
@@ -933,10 +933,10 @@
       "title": "GST rejig helps life insurers' new business premium surge 40% in December - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.09,
+      "car_5d": -3.75,
+      "car_20d": -2.77
     },
     {
       "date": "2026-09-22",
@@ -944,10 +944,10 @@
       "title": "Irdai's move to limit banca biz may stifle insurance sector growth: Emkay - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.09,
+      "car_5d": -3.75,
+      "car_20d": -2.77
     },
     {
       "date": "2026-09-22",
@@ -955,10 +955,10 @@
       "title": "Top stocks to buy for short term: Jigar Patel recommends Castrol, HDFC Life, Gabriel - Check target price, stop loss",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.09,
+      "car_5d": -3.75,
+      "car_20d": -2.77
     },
     {
       "date": "2026-09-22",
@@ -966,10 +966,10 @@
       "title": "HAL, BDL, Data Patterns rally up to 5%; why defence stocks in focus today? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.25,
+      "car_5d": -2.6,
+      "car_20d": 4.31
     },
     {
       "date": "2026-09-22",
@@ -977,10 +977,10 @@
       "title": "Buy, Sell Or Hold: L&T, Infosys, HAL, Bajaj Housing And Laurus Labs— Ask Profit",
       "category": "general",
       "source": "ndtvprofit.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.25,
+      "car_5d": -2.6,
+      "car_20d": 4.31
     },
     {
       "date": "2026-09-22",
@@ -988,10 +988,10 @@
       "title": "TVS Motor Share Price Zooms 5%, Nears 52-Week High — Key Numbers Here - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": 1.45,
+      "car_20d": -1.26
     },
     {
       "date": "2026-09-22",
@@ -999,10 +999,10 @@
       "title": "NCLT approves merger of IDFC-IDFC First Bank - financialexpress.com",
       "category": "corporate_action",
       "source": "financialexpress.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -1010,10 +1010,10 @@
       "title": "Caplin Steriles receives USFDA approval for Foscarnet Sodium Injection - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -1021,10 +1021,10 @@
       "title": "Zydus, Sun Pharma, Dr Reddy's In Focus: US Cancer Drug Shortage Puts India's Pharma Stocks In Focus - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.17,
+      "car_5d": 5.91,
+      "car_20d": 0.4
     },
     {
       "date": "2026-09-22",
@@ -1032,10 +1032,10 @@
       "title": "Stocks To Watch Today: Ola Electric, IndiGo, Groww, Aurobindo Pharma, and ICIC Prudential Life Insurance - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.76,
+      "car_5d": 2.49,
+      "car_20d": -2.49
     },
     {
       "date": "2026-09-22",
@@ -1043,10 +1043,10 @@
       "title": "Oberoi Realty's Q2 FY26 profit grows 29% to Rs 760 cr; dividend declared - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.27,
+      "car_5d": -1.85,
+      "car_20d": -9.19
     },
     {
       "date": "2026-09-22",
@@ -1054,10 +1054,10 @@
       "title": "Oberoi Realty Q1 results: Brokerages stay bullish after earnings; PL Capital retains Accumulate, Elara... - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.27,
+      "car_5d": -1.85,
+      "car_20d": -9.19
     },
     {
       "date": "2026-09-22",
@@ -1065,10 +1065,10 @@
       "title": "Oberoi Realty’s NCR debut spurs growth visibility with solid bookings - Livemint",
       "category": "general",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.27,
+      "car_5d": -1.85,
+      "car_20d": -9.19
     },
     {
       "date": "2026-09-22",
@@ -1076,10 +1076,10 @@
       "title": "Brokerages Positive On Bharti Airtel On Rising ARPU, Capex Moderation, Bajaj Finance Tie-Up - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.2,
+      "car_5d": -1.18,
+      "car_20d": 2.68
     },
     {
       "date": "2026-09-22",
@@ -1087,10 +1087,10 @@
       "title": "GIFT Nifty soars 800 points on announcement of India-US trade deal - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.31,
+      "car_5d": 1.93,
+      "car_20d": -3.2
     },
     {
       "date": "2026-09-22",
@@ -1098,10 +1098,10 @@
       "title": "Indian stock market crash coming? Trump’s 25% tariff explained - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.31,
+      "car_5d": 1.93,
+      "car_20d": -3.2
     },
     {
       "date": "2026-09-22",
@@ -1109,10 +1109,10 @@
       "title": "Sensex tumbles 1,600 points in 4 days, Rs 9 lakh crore erased: Trump tariffs, 5 other reasons behind marke - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.31,
+      "car_5d": 1.93,
+      "car_20d": -3.2
     },
     {
       "date": "2026-09-22",
@@ -1120,10 +1120,10 @@
       "title": "Zydus, Sun Pharma, Dr Reddy's In Focus: US Cancer Drug Shortage Puts India's Pharma Stocks In Focus - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": 6.0,
+      "car_20d": 5.06
     },
     {
       "date": "2026-09-22",
@@ -1131,10 +1131,10 @@
       "title": "Private banking stocks witnessing fresh momentum; should you bet or book profit? - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": -4.3,
+      "car_20d": -9.53
     },
     {
       "date": "2026-09-22",
@@ -1142,10 +1142,10 @@
       "title": "City Union Bank share price tumbles after RBI finds divergence of Rs 259 crore gross NPAs - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.69,
+      "car_5d": 0.47,
+      "car_20d": -3.28
     },
     {
       "date": "2026-09-22",
@@ -1153,10 +1153,10 @@
       "title": "IIFL Finance share price zooms 13% as RBI lifts ban on gold finance biz - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.69,
+      "car_5d": 0.47,
+      "car_20d": -3.28
     },
     {
       "date": "2026-09-22",
@@ -1164,10 +1164,10 @@
       "title": "'No systemic issue here': RBI Governor Sanjay Malhotra reacts to IDFC First Bank's Rs 590-crore fraud - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.69,
+      "car_5d": 0.47,
+      "car_20d": -3.28
     },
     {
       "date": "2026-09-22",
@@ -1175,10 +1175,10 @@
       "title": "HDFC Bank-HDFC Merger: An Inside Account On Why This Time Was Different - NDTV Profit",
       "category": "corporate_action",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.69,
+      "car_5d": 0.47,
+      "car_20d": -3.28
     },
     {
       "date": "2026-09-22",
@@ -1186,10 +1186,10 @@
       "title": "HDFC Bank Shares In Focus: Macquarie Bullish With Rs 1,150 Target Amid CEO Succession",
       "category": "regulatory",
       "source": "ndtvprofit.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.69,
+      "car_5d": 0.47,
+      "car_20d": -3.28
     },
     {
       "date": "2026-09-22",
@@ -1197,10 +1197,10 @@
       "title": "Star Health & Allied Insurance eyes 18% GWP growth this financial year - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.09,
+      "car_5d": -3.75,
+      "car_20d": -2.77
     },
     {
       "date": "2026-09-23",
@@ -3027,13 +3027,35 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-22",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "These large- and mid-cap stocks with ‘Strong Buy’ & ‘Buy’ recos can rally over 23%, according to analysts - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-22",
+      "ticker": "FEDERALBNK.NS",
+      "title": "Top 2 stocks to buy tomorrow: Federal Bank, Indian Hotel by market expert; check stop-loss, target price for Fri, 23 Oct",
+      "category": "regulatory",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 93,
-    "prompt_tokens": 13450,
-    "completion_tokens": 4203,
-    "runs": 25
+    "calls": 97,
+    "prompt_tokens": 14037,
+    "completion_tokens": 4393,
+    "runs": 26
   },
   "run_history": [
     {
@@ -3382,6 +3404,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-22",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22687.65,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3395,13 +3431,16 @@
       ]
     },
     "news": {
-      "ok": 11,
-      "failed": 4,
+      "ok": 8,
+      "failed": 7,
       "items": [
-        "PERSISTENT.NS (no Google News headlines)",
+        "MPHASIS.NS (no Google News headlines)",
+        "SHYAMMETL.NS (no Google News headlines)",
+        "THELEELA.NS (no Google News headlines)",
         "INDHOTEL.NS (no Google News headlines)",
+        "PERSISTENT.NS (no Google News headlines)",
         "COFORGE.NS (no Google News headlines)",
-        "CYIENT.NS (no Google News headlines)"
+        "HCLTECH.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
