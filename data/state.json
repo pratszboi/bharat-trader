@@ -1208,10 +1208,10 @@
       "title": "Caplin Point shares up 2% after USFDA approval for Methylprednisolone Acetate injection - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 4.27,
+      "car_5d": 0.75,
+      "car_20d": -16.86
     },
     {
       "date": "2026-09-23",
@@ -1219,10 +1219,10 @@
       "title": "Heranba Industries gains 3% as Q1 profit rises; Aurobindo Pharma, Caplin Point Labs fall on USFDA... - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 4.27,
+      "car_5d": 0.75,
+      "car_20d": -16.86
     },
     {
       "date": "2026-09-23",
@@ -1230,10 +1230,10 @@
       "title": "Stocks To Watch Today: Hudco, Waaree Energies, Zydus Lifesciences, Laurus Labs - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.25,
+      "car_5d": 0.87,
+      "car_20d": 0.47
     },
     {
       "date": "2026-09-23",
@@ -1241,10 +1241,10 @@
       "title": "Sensex up 300 pts, Nifty above 26,300: High GDP growth among key factors behind market scaling fresh... - Moneycontrol.com",
       "category": "macro",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.42,
+      "car_5d": 3.03,
+      "car_20d": -2.18
     },
     {
       "date": "2026-09-23",
@@ -1252,10 +1252,10 @@
       "title": "Gas stocks rally on US-Iran de-escalation hopes; analysts see limited gains - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.84,
+      "car_5d": 1.79,
+      "car_20d": -7.59
     },
     {
       "date": "2026-09-23",
@@ -1263,10 +1263,10 @@
       "title": "Buzzing stock: Aegis Logistics soars 14% in weak market on heavy volume - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.84,
+      "car_5d": 1.79,
+      "car_20d": -7.59
     },
     {
       "date": "2026-09-23",
@@ -1274,10 +1274,10 @@
       "title": "Wockhardt Shares Zoom 14% On US FDA Approval For Breakthrough Antibiotic Zaynich - NDTV Profit",
       "category": "regulatory",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.31,
+      "car_5d": -5.24,
+      "car_20d": -17.18
     },
     {
       "date": "2026-09-23",
@@ -1285,10 +1285,10 @@
       "title": "Jindal Stainless Q1 Results Today: Time, Dividend, What To Watch, Earnings Call Details, Share Price Performance - NDTV Profit",
       "category": "earnings",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.95,
+      "car_5d": 2.05,
+      "car_20d": -5.77
     },
     {
       "date": "2026-09-23",
@@ -1296,10 +1296,10 @@
       "title": "Tata Steel, JSW Steel, and more: Why are steel stocks at record highs today? - Livemint",
       "category": "general",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.95,
+      "car_5d": 2.05,
+      "car_20d": -5.77
     },
     {
       "date": "2026-09-23",
@@ -1307,10 +1307,10 @@
       "title": "Tata Steel shares jump 2% to fresh record high: What's driving the gains? - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.95,
+      "car_5d": 2.05,
+      "car_20d": -5.77
     },
     {
       "date": "2026-09-23",
@@ -1318,10 +1318,10 @@
       "title": "Hindalco, SAIL, NMDC, Tata Steel Shares In Focus Ahead Of Q4 Results; Check Target Price And More By PL Capital - NDTV Profit",
       "category": "earnings",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.95,
+      "car_5d": 2.05,
+      "car_20d": -5.77
     },
     {
       "date": "2026-09-23",
@@ -1329,10 +1329,10 @@
       "title": "Metals Stocks Surge In Trade; JSW Steel And JSPL Reach 52-Week High — Here's Why - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.95,
+      "car_5d": 2.05,
+      "car_20d": -5.77
     },
     {
       "date": "2026-09-23",
@@ -1340,10 +1340,10 @@
       "title": "India Inc's revenue growth to hit 2-year high of 11-11.5% in Q1 despite Iran war: Crisil - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 10.13,
+      "car_5d": 13.05,
+      "car_20d": 6.09
     },
     {
       "date": "2026-09-23",
@@ -1351,10 +1351,10 @@
       "title": "Liquor stocks: Radico, Globus, ABDL, Tilaknagar, USL, UBL rally up to 7% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 10.13,
+      "car_5d": 13.05,
+      "car_20d": 6.09
     },
     {
       "date": "2026-09-23",
@@ -1362,10 +1362,10 @@
       "title": "ACME Solar secures 25-year PPA with SJVN for renewable energy, expands battery storage in Rajasthan - financialexpress.com",
       "category": "general",
       "source": "financialexpress.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.39,
+      "car_5d": 0.58,
+      "car_20d": -14.18
     },
     {
       "date": "2026-09-23",
@@ -1373,10 +1373,10 @@
       "title": "Not just Nifty Bank: 5 major sector losers as Sensex, Nifty plunge 2%, small and midcaps crack - financialexpress.com",
       "category": "regulatory",
       "source": "financialexpress.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.39,
+      "car_5d": 0.58,
+      "car_20d": -14.18
     },
     {
       "date": "2026-09-23",
@@ -1384,10 +1384,10 @@
       "title": "RVNL, Ashok Leyland among 10 midcap stocks to record sharpest fall since Middle East war. Check full list - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.89,
+      "car_5d": 1.54,
+      "car_20d": -16.24
     },
     {
       "date": "2026-09-23",
@@ -1395,10 +1395,10 @@
       "title": "83% of BSE 500 stocks plunge up to 35% amid Mideast war. Do you own any? - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.89,
+      "car_5d": 1.54,
+      "car_20d": -16.24
     },
     {
       "date": "2026-09-24",
@@ -3049,13 +3049,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ICICIBANK.NS",
+      "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ICICIBANK.NS",
+      "title": "HDFC Bank Share Price Gains 2% As RBI Considers Anup Bagchi Among Front Runners For Top Job - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ICICIBANK.NS",
+      "title": "ICICI Bank soars 3%, nears record high; brokerages upbeat on stock - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ICICIBANK.NS",
+      "title": "Nifty Bank jumps 1% as solid FX inflows spur liquidity, credit growth hopes - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "TECHM.NS",
+      "title": "Twinstar Industries Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "HCLTECH.NS",
+      "title": "Top stocks to buy: IT stocks soar! TCS, Infosys, HCL Tech, Wipro - Nifty IT up over 3% today, jumps 22% from July low",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ANANDRATHI.NS",
+      "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-23",
+      "ticker": "ANANDRATHI.NS",
+      "title": "Asia’s richest banker Uday Kotak gets richer; wealth jumps to $11.4 billion amid 5-year tussle with RBI - The Financial Express",
+      "category": "regulatory",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 97,
-    "prompt_tokens": 14037,
-    "completion_tokens": 4393,
-    "runs": 26
+    "calls": 101,
+    "prompt_tokens": 14615,
+    "completion_tokens": 4574,
+    "runs": 27
   },
   "run_history": [
     {
@@ -3418,6 +3506,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-23",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22600.0,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3431,15 +3533,14 @@
       ]
     },
     "news": {
-      "ok": 8,
-      "failed": 7,
+      "ok": 9,
+      "failed": 6,
       "items": [
+        "LTTS.NS (no Google News headlines)",
         "MPHASIS.NS (no Google News headlines)",
-        "SHYAMMETL.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
         "INDHOTEL.NS (no Google News headlines)",
         "PERSISTENT.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)",
+        "CYIENT.NS (no Google News headlines)",
         "HCLTECH.NS (no Google News headlines)"
       ]
     },
