@@ -1,6 +1,6 @@
 # Bharat Trader — cumulative performance
 
-_Updated 2026-10-23 20:51 IST. Paper trading for research — not financial advice._
+_Updated 2026-10-26 22:22 IST. Paper trading for research — not financial advice._
 
 ## Equity curve
 
@@ -33,11 +33,12 @@ _Updated 2026-10-23 20:51 IST. Paper trading for research — not financial advi
 | 2026-10-21 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
 | 2026-10-22 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
 | 2026-10-23 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
+| 2026-10-26 | ₹100,000 | +0.00% | +0.00% | NO_NEW_BUYS | 0 |
 
 ## vs NIFTY buy-and-hold (since inception)
-- NIFTY: -3.20% | Bharat Trader: +0.00% | Excess: +3.20%
+- NIFTY: -2.54% | Bharat Trader: +0.00% | Excess: +2.54%
 
 ## Trade stats
 - Closed trades: 0
 - Open positions: 0
-- Cumulative LLM tokens: ~19,189 (101 calls over 27 runs)
+- Cumulative LLM tokens: ~19,974 (105 calls over 28 runs)

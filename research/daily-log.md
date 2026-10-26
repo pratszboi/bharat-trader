@@ -1248,3 +1248,51 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 16.860000610351562, ADX 36.333812456825086)
 
 ---
+## 2026-10-26
+
+**Regime:** NO_NEW_BUYS — NIFTY below SMA50 — confirmed downtrend (VIX 17.15999984741211, ADX 36.28453544395624)
+**Portfolio:** ₹100,000 | Day P&L: +0.00% | Cash: ₹100,000
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | KARURVYSYA.NS | Financials | +71 | BUY | +70 | +100 | +99 | +100 | +0 |
+| 2 | FEDERALBNK.NS | Financials | +66 | BUY | +69 | +100 | +74 | +100 | +0 |
+| 3 | TECHM.NS | IT | +61 | BUY | +60 | +100 | +64 | +100 | +0 |
+| 4 | ANANDRATHI.NS | Financials | +59 | BUY | +75 | +100 | +34 | +100 | +0 |
+| 5 | BSE.NS | Financials | +56 | BUY | +70 | +90 | +32 | +100 | +0 |
+| 6 | MPHASIS.NS | IT | +47 | BUY | +85 | +96 | +34 | +0 | +0 |
+| 7 | CRISIL.NS | Financials | +47 | BUY | +75 | +76 | +64 | +0 | +0 |
+| 8 | COFORGE.NS | IT | +45 | BUY | +67 | +100 | +50 | +0 | +0 |
+| 9 | KOTAKBANK.NS | Financials | +45 | BUY | +60 | +100 | +59 | +0 | +0 |
+| 10 | GESHIP.NS | Services | +44 | BUY | +60 | +100 | +58 | +0 | +0 |
+| 11 | INDHOTEL.NS | Services | +44 | BUY | +71 | +100 | +40 | +0 | +0 |
+| 12 | PERSISTENT.NS | IT | +43 | BUY | +74 | +100 | +30 | +0 | +0 |
+| 13 | BHARTIHEXA.NS | Telecom | +41 | BUY | +80 | +100 | +12 | +0 | +0 |
+| 14 | SHYAMMETL.NS | Industrials | +40 | BUY | +76 | +100 | +9 | +0 | +0 |
+| 15 | BHARTIARTL.NS | Telecom | +23 | HOLD | +59 | +100 | +26 | -100 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+(none)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=10 failed=5 — failed: MPHASIS.NS (no Google News headlines), PERSISTENT.NS (no Google News headlines), INDHOTEL.NS (no Google News headlines), COFORGE.NS (no Google News headlines), GESHIP.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~785 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+> ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 17.15999984741211, ADX 36.28453544395624)
+
+---

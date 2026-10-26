@@ -1406,10 +1406,10 @@
       "title": "Highway Infrastructure jumps 7% as ₹328-crore order win boosts portfolio - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 6.07,
+      "car_5d": 8.21,
+      "car_20d": -16.34
     },
     {
       "date": "2026-09-24",
@@ -1417,10 +1417,10 @@
       "title": "Vikran Engineering shares zoom 15% on Rs 2,035 crore solar EPC order win - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 6.07,
+      "car_5d": 8.21,
+      "car_20d": -16.34
     },
     {
       "date": "2026-09-24",
@@ -1428,10 +1428,10 @@
       "title": "Nifty Pharma jumps nearly 2%; Dr Reddy's, Sun Pharma and Cipla lead gains, dominate Nifty gainers list - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.28,
+      "car_5d": 0.7,
+      "car_20d": 2.96
     },
     {
       "date": "2026-09-24",
@@ -1439,10 +1439,10 @@
       "title": "Adani Enterprises to Adani Ports, Adani Power: PL Capital lists 3 Adani Group stocks to buy now for long term growth - Livemint",
       "category": "general",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.18,
+      "car_5d": 0.12,
+      "car_20d": -0.49
     },
     {
       "date": "2026-09-24",
@@ -1450,10 +1450,10 @@
       "title": "Wockhardt Shares Jump More Than 11% After Landmark Acceptance — Here's What You Need To Know - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.05,
+      "car_5d": -7.11,
+      "car_20d": -18.19
     },
     {
       "date": "2026-09-24",
@@ -1461,10 +1461,10 @@
       "title": "Indigo-SpiceJet: Why India’s Airlines Are Flying More Empty Seats Overseas - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.04,
+      "car_5d": 1.88,
+      "car_20d": -10.65
     },
     {
       "date": "2026-09-24",
@@ -1472,10 +1472,10 @@
       "title": "Belrise Industries Has Multiple Growth Bets. Is The Market Pricing In Too Much? - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.43,
+      "car_5d": 0.26,
+      "car_20d": -15.56
     },
     {
       "date": "2026-09-24",
@@ -1483,10 +1483,10 @@
       "title": "Stock Picks Today: Colgate, Milky Mist, Radico Khaitan, BSE, Belrise, And More On Brokerages' Radar - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.43,
+      "car_5d": 0.26,
+      "car_20d": -15.56
     },
     {
       "date": "2026-09-25",
@@ -3137,13 +3137,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "KARURVYSYA.NS",
+      "title": "Karur Vysya Bank shares hit record high, jump 4% after Q3 update - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "ANANDRATHI.NS",
+      "title": "Experts pick 10 rate sensitive stocks as RBI slashes repo rate, revises FY26 GDP growth forecast upward - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "BSE.NS",
+      "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "COFORGE.NS",
+      "title": "Top 3 stocks to buy tomorrow: Laurus Labs, MCX, Coforge by market expert; check stop-loss, target price for Tue, 27 Oct",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "COFORGE.NS",
+      "title": "Coforge shares surge post Q2 results; analysts divided on valuation",
+      "category": "earnings",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-26",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Kotak Mahindra Bank shares rise 2% as top Nifty gainer | Is it right time to book profits or wait? Target, stop loss",
+      "category": "regulatory",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 101,
-    "prompt_tokens": 14615,
-    "completion_tokens": 4574,
-    "runs": 27
+    "calls": 105,
+    "prompt_tokens": 15198,
+    "completion_tokens": 4776,
+    "runs": 28
   },
   "run_history": [
     {
@@ -3520,6 +3586,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-26",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22753.2,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3533,15 +3613,14 @@
       ]
     },
     "news": {
-      "ok": 9,
-      "failed": 6,
+      "ok": 10,
+      "failed": 5,
       "items": [
-        "LTTS.NS (no Google News headlines)",
         "MPHASIS.NS (no Google News headlines)",
-        "INDHOTEL.NS (no Google News headlines)",
         "PERSISTENT.NS (no Google News headlines)",
-        "CYIENT.NS (no Google News headlines)",
-        "HCLTECH.NS (no Google News headlines)"
+        "INDHOTEL.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)",
+        "GESHIP.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
