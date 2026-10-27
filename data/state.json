@@ -1494,10 +1494,10 @@
       "title": "Laurus Labs rises nearly 6% post USFDA approval for diabetes drug - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.74,
+      "car_5d": 0.75,
+      "car_20d": 8.42
     },
     {
       "date": "2026-09-25",
@@ -1505,10 +1505,10 @@
       "title": "Stock Market Today: All You Need To Know Before Going Into Trade On July 20 - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.03,
+      "car_5d": 3.5,
+      "car_20d": -0.9
     },
     {
       "date": "2026-09-25",
@@ -1516,10 +1516,10 @@
       "title": "Sona BLW share jumps 2.9% after robust Q1; brokerage flags EV transition, valuation concerns - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -0.81,
+      "car_20d": 5.01
     },
     {
       "date": "2026-09-25",
@@ -1527,10 +1527,10 @@
       "title": "Auto Sales August 2026: SUVs, EVs And Trucks Keep The Engine Humming; M&M Among Top Picks - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -0.81,
+      "car_20d": 5.01
     },
     {
       "date": "2026-09-25",
@@ -1538,10 +1538,10 @@
       "title": "Samvardhana Motherson shares surge over 2% on strong European car sales data - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -0.81,
+      "car_20d": 5.01
     },
     {
       "date": "2026-09-25",
@@ -1549,10 +1549,10 @@
       "title": "EV poster boy Ola’s 64% crash is worst among peers - stock now half its IPO price. Is the selloff over yet - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -0.81,
+      "car_20d": 5.01
     },
     {
       "date": "2026-09-28",
@@ -3203,13 +3203,68 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-27",
+      "ticker": "KARURVYSYA.NS",
+      "title": "Foseco India shares soar 15% on Q3 show, board recommends 250% dividend - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-27",
+      "ticker": "KARURVYSYA.NS",
+      "title": "PNB sees robust growth in deposits in Q3FY25; CSB Bank logs over 20% growth - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-27",
+      "ticker": "TCS.NS",
+      "title": "A $46 Billion Rally Shows India Tech Woes Easing - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-27",
+      "ticker": "TCS.NS",
+      "title": "Infosys has beaten TCS 5 times in 9 quarters in revenue growth - Livemint",
+      "category": "earnings",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-27",
+      "ticker": "BHARTIARTL.NS",
+      "title": "Vodafone Idea Q2 loss narrows to ₹5,584 crore, Arpu rises to ₹180 - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 105,
-    "prompt_tokens": 15198,
-    "completion_tokens": 4776,
-    "runs": 28
+    "calls": 109,
+    "prompt_tokens": 15795,
+    "completion_tokens": 4954,
+    "runs": 29
   },
   "run_history": [
     {
@@ -3600,6 +3655,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-27",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 22749.75,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3618,8 +3687,8 @@
       "items": [
         "MPHASIS.NS (no Google News headlines)",
         "PERSISTENT.NS (no Google News headlines)",
-        "INDHOTEL.NS (no Google News headlines)",
         "COFORGE.NS (no Google News headlines)",
+        "FSL.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)"
       ]
     },
