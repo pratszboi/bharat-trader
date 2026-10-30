@@ -1868,10 +1868,10 @@
       "title": "Caplin Steriles receives USFDA approval for Foscarnet Sodium Injection - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.12,
+      "car_5d": -3.23,
+      "car_20d": -2.35
     },
     {
       "date": "2026-09-30",
@@ -1879,10 +1879,10 @@
       "title": "Biocon shares rise 2% after USFDA approval for Yesintek single-dose prefilled autoinjector - The Economic Times",
       "category": "regulatory",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.12,
+      "car_5d": -3.23,
+      "car_20d": -2.35
     },
     {
       "date": "2026-09-30",
@@ -1890,10 +1890,10 @@
       "title": "PTC Industries - HFCL, Acme Solar Holdings among 6 stocks that hit 52-week high; rally up to 64% in a month - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.59,
+      "car_5d": -2.52,
+      "car_20d": -9.7
     },
     {
       "date": "2026-09-30",
@@ -1901,10 +1901,10 @@
       "title": "Kirloskar Oil Engines shares surge 18% to record high after cracking Cummins-dominated data centre market - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.79,
+      "car_5d": -4.41,
+      "car_20d": -23.96
     },
     {
       "date": "2026-10-01",
@@ -3368,13 +3368,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-10-30",
+      "ticker": "DIVISLAB.NS",
+      "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-30",
+      "ticker": "TVSMOTOR.NS",
+      "title": "Stock Picks Today: HUL, TVS Motor, NSE, Meesho, Pidilite, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-30",
+      "ticker": "BSE.NS",
+      "title": "Reliance Power Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-10-30",
+      "ticker": "ATHERENERG.NS",
+      "title": "Ather Energy stock zooms 106% in 5 months, hits record high; here's why - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 117,
-    "prompt_tokens": 16969,
-    "completion_tokens": 5313,
-    "runs": 31
+    "calls": 121,
+    "prompt_tokens": 17614,
+    "completion_tokens": 5490,
+    "runs": 32
   },
   "run_history": [
     {
@@ -3807,6 +3851,20 @@
       "universe": 500,
       "stage1": 497,
       "dry_run": false
+    },
+    {
+      "date": "2026-10-30",
+      "portfolio_value": 100000.0,
+      "cash": 100000.0,
+      "n_positions": 0,
+      "regime": "NO_NEW_BUYS",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23053.1,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3820,17 +3878,16 @@
       ]
     },
     "news": {
-      "ok": 7,
-      "failed": 8,
+      "ok": 8,
+      "failed": 7,
       "items": [
-        "HCLTECH.NS (no Google News headlines)",
-        "INDHOTEL.NS (no Google News headlines)",
+        "ANANDRATHI.NS (no Google News headlines)",
         "TECHM.NS (no Google News headlines)",
+        "INDHOTEL.NS (no Google News headlines)",
         "MPHASIS.NS (no Google News headlines)",
         "GESHIP.NS (no Google News headlines)",
         "PERSISTENT.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)"
+        "THELEELA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
