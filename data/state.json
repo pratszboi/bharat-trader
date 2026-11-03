@@ -1,7 +1,84 @@
 {
-  "cash": 100000.0,
-  "positions": {},
-  "trades": [],
+  "cash": 21230.09,
+  "positions": {
+    "ACUTAAS.NS": {
+      "qty": 2,
+      "avg_price": 3904.0,
+      "buy_date": "2026-11-03"
+    },
+    "ICICIBANK.NS": {
+      "qty": 14,
+      "avg_price": 1424.5,
+      "buy_date": "2026-11-03"
+    },
+    "ADANIPORTS.NS": {
+      "qty": 10,
+      "avg_price": 1866.9000244140625,
+      "buy_date": "2026-11-03"
+    },
+    "LAURUSLABS.NS": {
+      "qty": 6,
+      "avg_price": 2323.0,
+      "buy_date": "2026-11-03"
+    },
+    "ANANDRATHI.NS": {
+      "qty": 8,
+      "avg_price": 2288.0,
+      "buy_date": "2026-11-03"
+    }
+  },
+  "trades": [
+    {
+      "date": "2026-11-03",
+      "ticker": "ACUTAAS.NS",
+      "side": "BUY",
+      "qty": 2,
+      "price": 3904.0,
+      "value": 7808.0,
+      "costs": 10.71,
+      "reason": "score +71 (LLM:HOLD 0.55)"
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "ICICIBANK.NS",
+      "side": "BUY",
+      "qty": 14,
+      "price": 1424.5,
+      "value": 19943.0,
+      "costs": 27.36,
+      "reason": "score +69 (LLM:HOLD 0.62)"
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "ADANIPORTS.NS",
+      "side": "BUY",
+      "qty": 10,
+      "price": 1866.9,
+      "value": 18669.0,
+      "costs": 25.61,
+      "reason": "score +67 (LLM:HOLD 0.55)"
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "LAURUSLABS.NS",
+      "side": "BUY",
+      "qty": 6,
+      "price": 2323.0,
+      "value": 13938.0,
+      "costs": 19.12,
+      "reason": "score +65 (LLM:? 0.00)"
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "ANANDRATHI.NS",
+      "side": "BUY",
+      "qty": 8,
+      "price": 2288.0,
+      "value": 18304.0,
+      "costs": 25.11,
+      "reason": "score +64 (LLM:? 0.00)"
+    }
+  ],
   "events": [
     {
       "date": "2026-09-21",
@@ -1912,10 +1989,10 @@
       "title": "Castrol India share price jumps 30% in FY25, yields 7% dividend. Do you own? - Livemint",
       "category": "corporate_action",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.36,
+      "car_5d": -2.63,
+      "car_20d": -5.83
     },
     {
       "date": "2026-10-01",
@@ -1923,10 +2000,10 @@
       "title": "Castrol India shares surge 9% after BP announces 65% stake sale in parent for $6 billion - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.36,
+      "car_5d": -2.63,
+      "car_20d": -5.83
     },
     {
       "date": "2026-10-01",
@@ -1934,10 +2011,10 @@
       "title": "Aurobindo Pharma nears all-time high, up 30% in 4 months; more upside left? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.25,
+      "car_5d": -5.21,
+      "car_20d": -9.7
     },
     {
       "date": "2026-10-01",
@@ -1945,10 +2022,10 @@
       "title": "Wockhardt shares jump over 4%, extend two-day rally following FDA nod for Zaynich - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.25,
+      "car_5d": -5.21,
+      "car_20d": -9.7
     },
     {
       "date": "2026-10-01",
@@ -1956,10 +2033,10 @@
       "title": "Ajanta Pharma receives final approval for Duloxetine Hydrochloride Delayed Release Capsules - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.25,
+      "car_5d": -5.21,
+      "car_20d": -9.7
     },
     {
       "date": "2026-10-01",
@@ -1967,10 +2044,10 @@
       "title": "Strides Pharma soars 8% on USFDA nod for drug to treat heart diseases - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.81,
+      "car_5d": -7.01,
+      "car_20d": -6.67
     },
     {
       "date": "2026-10-02",
@@ -1978,10 +2055,10 @@
       "title": "Top 10 high dividend-yield stocks in 2025, offering returns of up to 10%. Do you own any? - The Economic Times",
       "category": "corporate_action",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.63,
+      "car_5d": -1.97,
+      "car_20d": -8.32
     },
     {
       "date": "2026-10-06",
@@ -3500,13 +3577,123 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "ACUTAAS.NS",
+      "title": "NSE Indices revises Nifty indices after J.B. Chemicals-Torrent Pharma merger - Business Standard",
+      "category": "corporate_action",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "ICICIBANK.NS",
+      "title": "Buy, Sell Or Hold: Eternal, Bharat Dynamics, MRF, ICICI Bank, Granules | Ask Profit",
+      "category": "regulatory",
+      "source": "ndtvprofit.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Laurus Labs Ltd soars 1.23% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "LAURUSLABS.NS",
+      "title": "NSE Indices launches Nifty500 Growth 50 Index - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "LAURUSLABS.NS",
+      "title": "BSE, NSE impose over ₹59 cr penalty on NTPC, SJVN, REC for non-compliance - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "APOLLOHOSP.NS",
+      "title": "Aurobindo Pharma nears all-time high, up 30% in 4 months; more upside left? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "APOLLOHOSP.NS",
+      "title": "Dhoot share price lists at 38% premium over IPO price, beats expectations - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "APOLLOHOSP.NS",
+      "title": "MTAR Tech share price falls 11% as US client faces project uncertainty - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-03",
+      "ticker": "APOLLOHOSP.NS",
+      "title": "Max Healthcare Q1 results: Profit rises 17% to ₹345 cr on higher revenue - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 125,
-    "prompt_tokens": 18237,
-    "completion_tokens": 5662,
-    "runs": 33
+    "calls": 129,
+    "prompt_tokens": 18839,
+    "completion_tokens": 5842,
+    "runs": 34
   },
   "run_history": [
     {
@@ -3967,6 +4154,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-03",
+      "portfolio_value": 99892.09,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 5,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 23810.85,
+      "universe": 500,
+      "stage1": 497,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -3980,16 +4181,13 @@
       ]
     },
     "news": {
-      "ok": 8,
-      "failed": 7,
+      "ok": 11,
+      "failed": 4,
       "items": [
-        "TECHM.NS (no Google News headlines)",
-        "MPHASIS.NS (no Google News headlines)",
-        "GESHIP.NS (no Google News headlines)",
         "BHARTIHEXA.NS (no Google News headlines)",
-        "PERSISTENT.NS (no Google News headlines)",
+        "MPHASIS.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
-        "BSE.NS (no Google News headlines)"
+        "PERSISTENT.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {

@@ -1536,3 +1536,57 @@ Fallbacks/failures: groq: ok
 > ⚠️ No new buys: NIFTY below SMA50 — confirmed downtrend (VIX 15.300000190734863, ADX 32.807612410446616)
 
 ---
+## 2026-11-03
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹99,892 | Day P&L: +0.00% | Cash: ₹21,230
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ACUTAAS.NS | Pharma | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 2 | ICICIBANK.NS | Financials | +69 | BUY | +80 | +100 | +74 | +100 | +0 |
+| 3 | ADANIPORTS.NS | Services | +67 | BUY | +80 | +100 | +39 | +100 | +24 |
+| 4 | LAURUSLABS.NS | Pharma | +65 | BUY | +90 | +100 | +55 | +60 | +15 |
+| 5 | ANANDRATHI.NS | Financials | +64 | BUY | +90 | +100 | +34 | +100 | +0 |
+| 6 | NUVAMA.NS | Financials | +58 | BUY | +76 | +100 | +26 | +100 | +0 |
+| 7 | TECHM.NS | IT | +55 | BUY | +90 | +100 | +64 | +0 | +0 |
+| 8 | KOTAKBANK.NS | Financials | +51 | BUY | +81 | +100 | +59 | +0 | +0 |
+| 9 | HAL.NS | Industrials | +47 | BUY | +80 | +100 | +42 | +0 | +0 |
+| 10 | MPHASIS.NS | IT | +47 | BUY | +86 | +96 | +34 | +0 | +0 |
+| 11 | PERSISTENT.NS | IT | +45 | BUY | +80 | +100 | +30 | +0 | +0 |
+| 12 | BHARTIHEXA.NS | Telecom | +44 | BUY | +90 | +100 | +12 | +0 | +0 |
+| 13 | SHYAMMETL.NS | Industrials | +44 | BUY | +86 | +100 | +16 | +0 | +0 |
+| 14 | THELEELA.NS | Services | +42 | BUY | +80 | +100 | +16 | +0 | +0 |
+| 15 | APOLLOHOSP.NS | Pharma | +42 | BUY | +75 | +100 | -14 | +50 | +0 |
+
+### Trades executed
+- 2026-11-03: BUY 2 ACUTAAS.NS @ ₹3,904 — score +71 (LLM:HOLD 0.55)
+- 2026-11-03: BUY 14 ICICIBANK.NS @ ₹1,424 — score +69 (LLM:HOLD 0.62)
+- 2026-11-03: BUY 10 ADANIPORTS.NS @ ₹1,867 — score +67 (LLM:HOLD 0.55)
+- 2026-11-03: BUY 6 LAURUSLABS.NS @ ₹2,323 — score +65 (LLM:? 0.00)
+- 2026-11-03: BUY 8 ANANDRATHI.NS @ ₹2,288 — score +64 (LLM:? 0.00)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,904 (+0.0%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,424 (+0.0%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,867 (+0.0%)
+- LAURUSLABS.NS: 6 @ ₹2,323 → ₹2,323 (+0.0%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,288 (+0.0%)
+
+### Data & API health
+  ✗ yfinance: ok=515 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=11 failed=4 — failed: BHARTIHEXA.NS (no Google News headlines), MPHASIS.NS (no Google News headlines), THELEELA.NS (no Google News headlines), PERSISTENT.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~782 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---
