@@ -1590,3 +1590,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-04
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹100,133 | Day P&L: +0.24% | Cash: ₹21,230
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | LAURUSLABS.NS | Pharma | +71 | BUY | +90 | +100 | +55 | +100 | +16 |
+| 2 | ACUTAAS.NS | Pharma | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 3 | TVSMOTOR.NS | Auto | +65 | BUY | +80 | +100 | +26 | +100 | +29 |
+| 4 | ADANIPORTS.NS | Services | +65 | BUY | +75 | +100 | +39 | +100 | +24 |
+| 5 | ANANDRATHI.NS | Financials | +64 | BUY | +90 | +100 | +34 | +100 | +0 |
+| 6 | ULTRACEMCO.NS | Cement | +56 | BUY | +85 | +100 | +4 | +100 | +0 |
+| 7 | ICICIBANK.NS | Financials | +56 | BUY | +88 | +100 | +74 | +0 | +0 |
+| 8 | TECHM.NS | IT | +55 | BUY | +90 | +100 | +64 | +0 | +0 |
+| 9 | HCLTECH.NS | IT | +54 | BUY | +90 | +100 | +60 | +0 | +0 |
+| 10 | LTTS.NS | IT | +53 | BUY | +86 | +96 | +64 | +0 | +0 |
+| 11 | KOTAKBANK.NS | Financials | +52 | BUY | +84 | +100 | +59 | +0 | +0 |
+| 12 | NHPC.NS | Energy | +47 | BUY | +90 | +100 | +27 | +0 | +0 |
+| 13 | PERSISTENT.NS | IT | +45 | BUY | +80 | +100 | +30 | +0 | +0 |
+| 14 | SHYAMMETL.NS | Industrials | +44 | BUY | +85 | +100 | +16 | +0 | +0 |
+| 15 | THELEELA.NS | Services | +42 | BUY | +80 | +100 | +16 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,777 (-3.2%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,424 (-0.0%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,910 (+2.3%)
+- LAURUSLABS.NS: 6 @ ₹2,323 → ₹2,324 (+0.0%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,296 (+0.3%)
+
+### Data & API health
+  ✗ yfinance: ok=516 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=9 failed=7 — failed: HCLTECH.NS (no Google News headlines), NHPC.NS (no Google News headlines), TECHM.NS (no Google News headlines), ICICIBANK.NS (no Google News headlines), LTTS.NS (no Google News headlines) +2 more
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~798 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---
