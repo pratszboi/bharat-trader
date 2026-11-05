@@ -2209,10 +2209,10 @@
       "title": "RVNL, Texmaco Rail Share Price Rally Upto 4% On New Order Wins - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -4.62,
+      "car_5d": -6.07,
+      "car_20d": -11.25
     },
     {
       "date": "2026-10-07",
@@ -2220,10 +2220,10 @@
       "title": "BSE 'The Challenger': Macquarie Initiates Coverage With 'Outperform' Amid NSE Listing — Here's Why - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.01,
+      "car_5d": -0.62,
+      "car_20d": 4.38
     },
     {
       "date": "2026-10-07",
@@ -2231,10 +2231,10 @@
       "title": "BSE Hit By Triple Whammy Of STT, RBI Norms And CAS — Jefferies Sees 16% Downside - NDTV Profit",
       "category": "regulatory",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.01,
+      "car_5d": -0.62,
+      "car_20d": 4.38
     },
     {
       "date": "2026-10-07",
@@ -2242,10 +2242,10 @@
       "title": "Kanohar Electricals soars 20%; stock up 79% from IPO price in three weeks - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.01,
+      "car_5d": -0.62,
+      "car_20d": 4.38
     },
     {
       "date": "2026-10-07",
@@ -2253,10 +2253,10 @@
       "title": "Highway Infrastructure jumps 7% as ₹328-crore order win boosts portfolio - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.26,
+      "car_5d": -4.08,
+      "car_20d": -14.53
     },
     {
       "date": "2026-10-07",
@@ -2264,10 +2264,10 @@
       "title": "Welspun Living Share Price Jumps Nearly 4%. Here's Why - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.93,
+      "car_5d": -2.75,
+      "car_20d": -1.15
     },
     {
       "date": "2026-10-07",
@@ -2275,10 +2275,10 @@
       "title": "Kitex Garments, Trident, Welspun Living surge up to 6% today as textile stocks gain on Trump's tariff... - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.93,
+      "car_5d": -2.75,
+      "car_20d": -1.15
     },
     {
       "date": "2026-10-07",
@@ -2286,10 +2286,10 @@
       "title": "50% Return In One Year: This Stock Surged Over 8% In Trade Today. Here's Why - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.93,
+      "car_5d": -2.75,
+      "car_20d": -1.15
     },
     {
       "date": "2026-10-07",
@@ -2297,10 +2297,10 @@
       "title": "Sugar stocks soar: Balrampur Chini up 18% despite tighter stockholding limits as prices hit record highs - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.78,
+      "car_5d": 0.94,
+      "car_20d": -12.53
     },
     {
       "date": "2026-10-07",
@@ -2308,10 +2308,10 @@
       "title": "Sugar stocks crash up to 5% as India allows duty-free imports for first time in nearly a decade - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.78,
+      "car_5d": 0.94,
+      "car_20d": -12.53
     },
     {
       "date": "2026-10-08",
@@ -3731,13 +3731,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-05",
+      "ticker": "HCLTECH.NS",
+      "title": "Dividend stocks: Coal India, TCS, HUDCO, HCL Tech, GAIL among top 10 dividend paying stocks - Check yield, annual return",
+      "category": "corporate_action",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-05",
+      "ticker": "KOTAKBANK.NS",
+      "title": "Indian exchanges need to diversify revenue beyond trading for next growth phase: Kotak",
+      "category": "general",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-05",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Laurus Labs falls 6% despite strong Q4 results: Here's what brokerages say - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-05",
+      "ticker": "SONACOMS.NS",
+      "title": "Auto stocks: Nomura sees October growth led by EVs, SUVs and scooters; M&M, Ather and TVS outperform - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 133,
-    "prompt_tokens": 19460,
-    "completion_tokens": 6019,
-    "runs": 35
+    "calls": 137,
+    "prompt_tokens": 20063,
+    "completion_tokens": 6205,
+    "runs": 36
   },
   "run_history": [
     {
@@ -4226,12 +4270,26 @@
       "universe": 500,
       "stage1": 499,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-05",
+      "portfolio_value": 101653.69,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 1.52,
+      "nifty": 24536.6,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 516,
+      "ok": 518,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -4239,16 +4297,15 @@
       ]
     },
     "news": {
-      "ok": 9,
-      "failed": 7,
+      "ok": 12,
+      "failed": 6,
       "items": [
         "HCLTECH.NS (no Google News headlines)",
-        "NHPC.NS (no Google News headlines)",
         "TECHM.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)",
         "LTTS.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
-        "PERSISTENT.NS (no Google News headlines)"
+        "PERSISTENT.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)",
+        "ICICIBANK.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
