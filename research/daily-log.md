@@ -1690,3 +1690,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-06
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹103,194 | Day P&L: +1.52% | Cash: ₹21,230
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | ACUTAAS.NS | Pharma | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 2 | ADANIPORTS.NS | Services | +66 | BUY | +75 | +100 | +45 | +100 | +24 |
+| 3 | JSWSTEEL.NS | Metals | +66 | BUY | +80 | +100 | +61 | +100 | +0 |
+| 4 | LAURUSLABS.NS | Pharma | +66 | BUY | +90 | +100 | +55 | +67 | +16 |
+| 5 | CIPLA.NS | Pharma | +58 | BUY | +80 | +96 | +22 | +100 | +0 |
+| 6 | BOSCHLTD.NS | Auto | +57 | BUY | +90 | +96 | +1 | +100 | +0 |
+| 7 | ANANDRATHI.NS | Financials | +55 | BUY | +60 | +100 | +34 | +100 | +0 |
+| 8 | HCLTECH.NS | IT | +54 | BUY | +90 | +100 | +60 | +0 | +0 |
+| 9 | LTTS.NS | IT | +54 | BUY | +86 | +100 | +64 | +0 | +0 |
+| 10 | SONACOMS.NS | Auto | +52 | BUY | +90 | +80 | +8 | +100 | -16 |
+| 11 | NAVINFLUOR.NS | Chemicals | +48 | BUY | +79 | +100 | +49 | +0 | +0 |
+| 12 | HAL.NS | Industrials | +47 | BUY | +80 | +100 | +42 | +0 | +0 |
+| 13 | ICICIBANK.NS | Financials | +46 | BUY | +55 | +100 | +74 | +0 | +0 |
+| 14 | BHARTIHEXA.NS | Telecom | +44 | BUY | +86 | +100 | +18 | +0 | +0 |
+| 15 | PERSISTENT.NS | IT | +44 | BUY | +78 | +100 | +30 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,787 (-3.0%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,571 (+10.3%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,937 (+3.7%)
+- LAURUSLABS.NS: 6 @ ₹2,323 → ₹2,340 (+0.7%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,374 (+3.7%)
+
+### Data & API health
+  ✗ yfinance: ok=518 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=14 failed=4 — failed: HCLTECH.NS (no Google News headlines), BOSCHLTD.NS (no Google News headlines), LTTS.NS (no Google News headlines), PERSISTENT.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~787 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

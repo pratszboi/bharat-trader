@@ -2319,10 +2319,10 @@
       "title": "Kotak Mahindra Bank Q4FY26 consolidated net profit rises 10% Y-o-Y - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.08,
+      "car_5d": -0.47,
+      "car_20d": -2.24
     },
     {
       "date": "2026-10-08",
@@ -2330,10 +2330,10 @@
       "title": "Nifty Bank index tanks 2%; HDFC Bank, Axis Bank plunge 5% post Q1 results - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.08,
+      "car_5d": -0.47,
+      "car_20d": -2.24
     },
     {
       "date": "2026-10-08",
@@ -2341,10 +2341,10 @@
       "title": "Aegis Logistics Ltd soars 2.66%, up for third straight session - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.82,
+      "car_5d": -1.4,
+      "car_20d": -30.04
     },
     {
       "date": "2026-10-08",
@@ -2352,10 +2352,10 @@
       "title": "Aegis Logistics - LTM among 5 stocks flashing bullish signals, indicating possible uptrend - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.82,
+      "car_5d": -1.4,
+      "car_20d": -30.04
     },
     {
       "date": "2026-10-08",
@@ -2363,10 +2363,10 @@
       "title": "Sensex, Nifty trade with minor gains; oil &gas shares rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.82,
+      "car_5d": -1.4,
+      "car_20d": -30.04
     },
     {
       "date": "2026-10-08",
@@ -2374,10 +2374,10 @@
       "title": "Transrail Lighting shares in focus on massive order win. Check details - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.98,
+      "car_5d": -3.86,
+      "car_20d": -14.78
     },
     {
       "date": "2026-10-08",
@@ -2385,10 +2385,10 @@
       "title": "Mobikwik share price skyrockets 16% after RBI approval for NBFC application - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.26,
+      "car_5d": -4.61,
+      "car_20d": -6.22
     },
     {
       "date": "2026-10-08",
@@ -2396,10 +2396,10 @@
       "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.26,
+      "car_5d": -4.61,
+      "car_20d": -6.22
     },
     {
       "date": "2026-10-08",
@@ -2407,10 +2407,10 @@
       "title": "Google Trends: Why HDFC Bank Is trending — Chairman exits, stock falls, SEBI review - The Financial Express",
       "category": "regulatory",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.26,
+      "car_5d": -4.61,
+      "car_20d": -6.22
     },
     {
       "date": "2026-10-08",
@@ -2418,10 +2418,10 @@
       "title": "Muthoot Finance Q3 net doubles, lifts FY26 loan growth guidance to 45% - The Financial Express",
       "category": "earnings",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.26,
+      "car_5d": -4.61,
+      "car_20d": -6.22
     },
     {
       "date": "2026-10-08",
@@ -2429,10 +2429,10 @@
       "title": "Jefferies bullish on defence, power infra stocks: Top picks include HAL, BEL, L&T and more - The Financial Express",
       "category": "general",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.37,
+      "car_5d": -2.36,
+      "car_20d": -15.1
     },
     {
       "date": "2026-10-09",
@@ -3775,13 +3775,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Tata Steel shares jump 2% to fresh record high: What's driving the gains? - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Tata Steel, JSW Steel, Jindal Steel, Lloyds Metals get Nomura's bullish call - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Tata Steel vs JSW Steel vs NMDC: Which metal stock is JP Morgan bullish on? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Nomura remains bullish on steel stocks as HRC hits four-year high; retains 'Buy' on Tata Steel, JSW Steel,... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Metal stocks surge: Jindal Steel, SAIL, JSW Steel, Nalco rally up to 4% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "CIPLA.NS",
+      "title": "Cipla rises 2.7% after USFDA approval for generic Advair; Nomura sees sales upside - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "BOSCHLTD.NS",
+      "title": "Q2 Results Highlights: Hindalco Q2 profit zooms, Voltas up 51%, Aster DM, Gland Pharma surge 58%, Siemens grows 5%; Bosch, Coromandel, Honasa profit down",
+      "category": "earnings",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-06",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Textile, garment stocks in demand; Kitex, Trident, Gokaldas rally up to 18% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 137,
-    "prompt_tokens": 20063,
-    "completion_tokens": 6205,
-    "runs": 36
+    "calls": 141,
+    "prompt_tokens": 20663,
+    "completion_tokens": 6392,
+    "runs": 37
   },
   "run_history": [
     {
@@ -4284,6 +4372,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-06",
+      "portfolio_value": 103194.09,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 1.52,
+      "nifty": 25030.35,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4297,15 +4399,13 @@
       ]
     },
     "news": {
-      "ok": 12,
-      "failed": 6,
+      "ok": 14,
+      "failed": 4,
       "items": [
         "HCLTECH.NS (no Google News headlines)",
-        "TECHM.NS (no Google News headlines)",
+        "BOSCHLTD.NS (no Google News headlines)",
         "LTTS.NS (no Google News headlines)",
-        "PERSISTENT.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)"
+        "PERSISTENT.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
