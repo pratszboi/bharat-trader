@@ -3863,13 +3863,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-10",
+      "ticker": "JSWSTEEL.NS",
+      "title": "India is outpacing China in steel growth. 3 stocks to watch in the boom - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-10",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Laurus Labs Ltd soars 1.75%, Gains for third straight session - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-10",
+      "ticker": "RELIANCE.NS",
+      "title": "Buy, Sell Or Hold: Divi's Labs, Tata Power, Kalyan Jewellers, Reliance Industries, L&T And Shriram Finance — Ask Profit",
+      "category": "general",
+      "source": "ndtvprofit.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-10",
+      "ticker": "BHARTIARTL.NS",
+      "title": "Airtel's subscriber additions plunge as Jio gains, despite ARPU growth",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 141,
-    "prompt_tokens": 20663,
-    "completion_tokens": 6392,
-    "runs": 37
+    "calls": 145,
+    "prompt_tokens": 21271,
+    "completion_tokens": 6571,
+    "runs": 38
   },
   "run_history": [
     {
@@ -4386,6 +4430,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-10",
+      "portfolio_value": 104352.29,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 1.12,
+      "nifty": 25030.35,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4399,13 +4457,12 @@
       ]
     },
     "news": {
-      "ok": 14,
-      "failed": 4,
+      "ok": 15,
+      "failed": 3,
       "items": [
-        "HCLTECH.NS (no Google News headlines)",
         "BOSCHLTD.NS (no Google News headlines)",
         "LTTS.NS (no Google News headlines)",
-        "PERSISTENT.NS (no Google News headlines)"
+        "THELEELA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
