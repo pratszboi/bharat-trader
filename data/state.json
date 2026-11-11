@@ -3918,13 +3918,46 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-11",
+      "ticker": "AUROPHARMA.NS",
+      "title": "Aurobindo Pharma shares hit 52-week high on final USFDA approval for Perampanel tablets - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-11",
+      "ticker": "DLF.NS",
+      "title": "DLF shares: Dahlias' strong pre-sales trigger bullish calls by analysts - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-11",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Welspun Living Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 149,
-    "prompt_tokens": 21879,
-    "completion_tokens": 6763,
-    "runs": 39
+    "calls": 153,
+    "prompt_tokens": 22498,
+    "completion_tokens": 6953,
+    "runs": 40
   },
   "run_history": [
     {
@@ -4469,6 +4502,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-11",
+      "portfolio_value": 103790.29,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.54,
+      "nifty": 25255.05,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4482,12 +4529,14 @@
       ]
     },
     "news": {
-      "ok": 15,
-      "failed": 3,
+      "ok": 13,
+      "failed": 5,
       "items": [
         "BOSCHLTD.NS (no Google News headlines)",
         "LTTS.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)"
+        "THELEELA.NS (no Google News headlines)",
+        "AIIL.NS (no Google News headlines)",
+        "BALKRISIND.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
