@@ -1890,3 +1890,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-12
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹103,790 | Day P&L: +0.00% | Cash: ₹21,230
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | AUROPHARMA.NS | Pharma | +73 | BUY | +90 | +96 | +34 | +100 | +50 |
+| 2 | ADANIPORTS.NS | Services | +71 | BUY | +90 | +100 | +45 | +100 | +24 |
+| 3 | JSWSTEEL.NS | Metals | +69 | BUY | +90 | +100 | +61 | +100 | +0 |
+| 4 | LAURUSLABS.NS | Pharma | +62 | BUY | +60 | +100 | +55 | +100 | +16 |
+| 5 | DLF.NS | Realty | +60 | BUY | +90 | +96 | +16 | +100 | +0 |
+| 6 | AXISBANK.NS | Financials | +59 | BUY | +87 | +100 | +90 | +0 | +0 |
+| 7 | CIPLA.NS | Pharma | +59 | BUY | +80 | +96 | +28 | +100 | +0 |
+| 8 | MCX.NS | Financials | +57 | BUY | +90 | +100 | +75 | +0 | +0 |
+| 9 | ANANDRATHI.NS | Financials | +56 | BUY | +60 | +100 | +40 | +100 | +0 |
+| 10 | ACUTAAS.NS | Pharma | +56 | BUY | +89 | +100 | +70 | +0 | +0 |
+| 11 | LTTS.NS | IT | +53 | BUY | +86 | +100 | +58 | +0 | +0 |
+| 12 | SONACOMS.NS | Auto | +52 | BUY | +90 | +80 | +8 | +100 | -16 |
+| 13 | NHPC.NS | Energy | +50 | BUY | +84 | +100 | +47 | +0 | +0 |
+| 14 | BOSCHLTD.NS | Auto | +49 | BUY | +90 | +96 | +38 | +0 | +0 |
+| 15 | ICICIBANK.NS | Financials | +48 | BUY | +55 | +100 | +80 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,917 (+0.3%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,572 (+10.3%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,907 (+2.1%)
+- LAURUSLABS.NS: 6 @ ₹2,323 → ₹2,429 (+4.6%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,385 (+4.2%)
+
+### Data & API health
+  ✗ yfinance: ok=518 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=11 failed=7 — failed: MCX.NS (no Google News headlines), BOSCHLTD.NS (no Google News headlines), LTTS.NS (no Google News headlines), NHPC.NS (no Google News headlines), THELEELA.NS (no Google News headlines) +2 more
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~794 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

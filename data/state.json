@@ -3951,13 +3951,24 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-12",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Metal index jumps over 4%; Hindalco, JSW, Lloyds,Tata Steel rally up to 7% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 153,
-    "prompt_tokens": 22498,
-    "completion_tokens": 6953,
-    "runs": 40
+    "calls": 157,
+    "prompt_tokens": 23117,
+    "completion_tokens": 7128,
+    "runs": 41
   },
   "run_history": [
     {
@@ -4516,6 +4527,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-12",
+      "portfolio_value": 103790.29,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25255.05,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4529,14 +4554,16 @@
       ]
     },
     "news": {
-      "ok": 13,
-      "failed": 5,
+      "ok": 11,
+      "failed": 7,
       "items": [
+        "MCX.NS (no Google News headlines)",
         "BOSCHLTD.NS (no Google News headlines)",
         "LTTS.NS (no Google News headlines)",
+        "NHPC.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
         "AIIL.NS (no Google News headlines)",
-        "BALKRISIND.NS (no Google News headlines)"
+        "ICICIBANK.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
