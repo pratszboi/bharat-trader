@@ -2517,10 +2517,10 @@
       "title": "Kotak Mahindra Bank stock loss erodes Rs 4,281 crore from mutual funds - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": -0.67,
+      "car_20d": 0.37
     },
     {
       "date": "2026-10-13",
@@ -2528,10 +2528,10 @@
       "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.93,
+      "car_5d": -6.58,
+      "car_20d": -7.0
     },
     {
       "date": "2026-10-13",
@@ -2539,10 +2539,10 @@
       "title": "Brokerages cut Dabur targets post muted Q2; recovery hopes on winter demand - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.58,
+      "car_5d": -8.0,
+      "car_20d": -12.81
     },
     {
       "date": "2026-10-13",
@@ -2550,10 +2550,10 @@
       "title": "Varun Beverages shares soar 9% to hit new high on bonus issue plan, healthy quarterly results; should you buy? - The Financial Express",
       "category": "earnings",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.58,
+      "car_5d": -8.0,
+      "car_20d": -12.81
     },
     {
       "date": "2026-10-13",
@@ -2561,10 +2561,10 @@
       "title": "Capital Goods Sector Set For Steady Growth On Capex Revival, Says Macquarie; Prefers BEL, Cummins, L&T - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 5.33,
+      "car_5d": -7.66,
+      "car_20d": -13.86
     },
     {
       "date": "2026-10-13",
@@ -2572,10 +2572,10 @@
       "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.35,
+      "car_5d": -2.39,
+      "car_20d": -10.76
     },
     {
       "date": "2026-10-13",
@@ -2583,10 +2583,10 @@
       "title": "Orient Green shares jump 17%; up 64% from 52-wk low; what's fuelling rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.35,
+      "car_5d": -2.39,
+      "car_20d": -10.76
     },
     {
       "date": "2026-10-13",
@@ -2594,10 +2594,10 @@
       "title": "City Union Bank jumps 9% on Q2 results; brokerages retain Buy, here's why - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.35,
+      "car_5d": -2.39,
+      "car_20d": -10.76
     },
     {
       "date": "2026-10-13",
@@ -2605,10 +2605,10 @@
       "title": "ICICI Lombard shares crash 15% after Q1 show. What should investors do? - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.69,
+      "car_5d": -3.46,
+      "car_20d": -10.39
     },
     {
       "date": "2026-10-13",
@@ -2616,10 +2616,10 @@
       "title": "ICICI Lombard Q4 profit rises 7% on strong health insurance demand - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.69,
+      "car_5d": -3.46,
+      "car_20d": -10.39
     },
     {
       "date": "2026-10-13",
@@ -2627,10 +2627,10 @@
       "title": "Sensex jumps 196 pts; PSU bank shares advance - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.69,
+      "car_5d": -3.46,
+      "car_20d": -10.39
     },
     {
       "date": "2026-10-13",
@@ -2638,10 +2638,10 @@
       "title": "ICICI Lombard General Q4FY25 results: Profit down 1.9% at Rs 510 crore - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.69,
+      "car_5d": -3.46,
+      "car_20d": -10.39
     },
     {
       "date": "2026-10-13",
@@ -2649,10 +2649,10 @@
       "title": "SBI Q4 results preview: Profit may drop up to 12% on treasury loss - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.93,
+      "car_5d": -6.58,
+      "car_20d": -7.0
     },
     {
       "date": "2026-10-13",
@@ -2660,10 +2660,10 @@
       "title": "Buyback alert! Welspun Living announces Rs 252-crore share buyback at 30% premium. Check details - The Economic Times",
       "category": "corporate_action",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.96,
+      "car_5d": -6.62,
+      "car_20d": -1.84
     },
     {
       "date": "2026-10-14",
@@ -2671,10 +2671,10 @@
       "title": "Margin squeeze triggers selloff in pvt bank stocks; benchmarks end lower - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.6,
+      "car_5d": -0.53,
+      "car_20d": 0.38
     },
     {
       "date": "2026-10-14",
@@ -2682,10 +2682,10 @@
       "title": "ICICI Lombard, United Breweries And Cipla: Three Stocks That Bucked The Trend As Stock Market Crashed - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.91,
+      "car_5d": -4.96,
+      "car_20d": -11.99
     },
     {
       "date": "2026-10-14",
@@ -2693,10 +2693,10 @@
       "title": "ICICI Lombard Q2 Results: Net Profit Up 15%; Dividend Of Rs 7/Share Declared",
       "category": "earnings",
       "source": "ndtvprofit.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.91,
+      "car_5d": -4.96,
+      "car_20d": -11.99
     },
     {
       "date": "2026-10-14",
@@ -2704,10 +2704,10 @@
       "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.61,
+      "car_5d": -4.67,
+      "car_20d": 3.43
     },
     {
       "date": "2026-10-14",
@@ -2715,10 +2715,10 @@
       "title": "RBI's rate cut pre-emptive measure than start of hike cycle: Sujan Hajra - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.61,
+      "car_5d": -4.67,
+      "car_20d": 3.43
     },
     {
       "date": "2026-10-14",
@@ -2726,10 +2726,10 @@
       "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.61,
+      "car_5d": -4.67,
+      "car_20d": 3.43
     },
     {
       "date": "2026-10-14",
@@ -2737,10 +2737,10 @@
       "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.61,
+      "car_5d": -4.67,
+      "car_20d": 3.43
     },
     {
       "date": "2026-10-14",
@@ -2748,10 +2748,10 @@
       "title": "Jewellery stocks ahead of festive season: Can Q2 deliver sustained growth amid rising rates, bond yields? - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -6.93,
+      "car_5d": -12.71,
+      "car_20d": -28.92
     },
     {
       "date": "2026-10-15",
@@ -3962,13 +3962,90 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "TATACAP.NS",
+      "title": "Tata Capital growth outlook stays positive despite near-term headwinds - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "TATACAP.NS",
+      "title": "Tata Capital primed for strong growth, bank-like returns, says IIFL Capital - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "TATACAP.NS",
+      "title": "Tata Capital shares fall even as Emkay sees growth, asset quality on track - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "MARICO.NS",
+      "title": "Marico sees Q1 revenue growth in early 20% range on broad-based demand - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "BHARTIARTL.NS",
+      "title": "Bharti Airtel shares jump 3% after Q2 net profit rises 31% YoY. What are brokerages saying? - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "M&M.NS",
+      "title": "Finance Ministry makes EVs default choice for govt staff car purchases - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-13",
+      "ticker": "M&M.NS",
+      "title": "Mahindra & Mahindra shares gain 3% after Q2 profit jumps 25% to Rs 4,588 crore, revenue grows 25% - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 157,
-    "prompt_tokens": 23117,
-    "completion_tokens": 7128,
-    "runs": 41
+    "calls": 161,
+    "prompt_tokens": 23731,
+    "completion_tokens": 7297,
+    "runs": 42
   },
   "run_history": [
     {
@@ -4541,12 +4618,26 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-13",
+      "portfolio_value": 104105.29,
+      "cash": 21230.09,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.3,
+      "nifty": 25144.3,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 518,
+      "ok": 517,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -4554,15 +4645,10 @@
       ]
     },
     "news": {
-      "ok": 11,
-      "failed": 7,
+      "ok": 15,
+      "failed": 2,
       "items": [
-        "MCX.NS (no Google News headlines)",
-        "BOSCHLTD.NS (no Google News headlines)",
-        "LTTS.NS (no Google News headlines)",
-        "NHPC.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
-        "AIIL.NS (no Google News headlines)",
+        "HDFCAMC.NS (no Google News headlines)",
         "ICICIBANK.NS (no Google News headlines)"
       ]
     },
