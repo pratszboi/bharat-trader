@@ -1990,3 +1990,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-17
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹102,828 | Day P&L: +0.00% | Cash: ₹17,529
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | LAURUSLABS.NS | Pharma | +71 | BUY | +90 | +100 | +55 | +100 | +16 |
+| 2 | EICHERMOT.NS | Auto | +71 | BUY | +90 | +100 | +69 | +100 | +0 |
+| 3 | ADANIPORTS.NS | Services | +63 | BUY | +90 | +100 | +31 | +100 | +0 |
+| 4 | M&M.NS | Auto | +62 | BUY | +90 | +100 | +62 | +50 | +0 |
+| 5 | ULTRACEMCO.NS | Cement | +58 | BUY | +90 | +100 | +4 | +100 | +0 |
+| 6 | ANANDRATHI.NS | Financials | +56 | BUY | +60 | +100 | +40 | +100 | +0 |
+| 7 | PETRONET.NS | Energy | +56 | BUY | +90 | +100 | +70 | +0 | +0 |
+| 8 | ACUTAAS.NS | Pharma | +56 | BUY | +88 | +100 | +70 | +0 | +0 |
+| 9 | HDFCAMC.NS | Financials | +55 | BUY | +90 | +100 | +64 | +0 | +0 |
+| 10 | TATACAP.NS | Financials | +55 | BUY | +89 | +100 | +65 | +0 | +0 |
+| 11 | JSWSTEEL.NS | Metals | +54 | BUY | +90 | +100 | +61 | +0 | +0 |
+| 12 | MARICO.NS | FMCG | +50 | BUY | +90 | +100 | +38 | +0 | +0 |
+| 13 | ICICIBANK.NS | Financials | +49 | BUY | +60 | +100 | +80 | +0 | +0 |
+| 14 | AUROPHARMA.NS | Pharma | +48 | BUY | +90 | +96 | +34 | +0 | +0 |
+| 15 | TVSMOTOR.NS | Auto | +47 | BUY | +90 | +100 | +26 | +0 | +0 |
+
+### Trades executed
+- 2026-11-17: BUY 7 LAURUSLABS.NS @ ₹2,424 — score +71 (LLM:HOLD 0.62)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,039 (+3.5%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,584 (+11.2%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,903 (+1.9%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,381 (+4.1%)
+- LAURUSLABS.NS: 7 @ ₹2,424 → ₹2,424 (+0.0%)
+
+### Data & API health
+  ✗ yfinance: ok=517 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=9 failed=8 — failed: ADANIPORTS.NS (no Google News headlines), HDFCAMC.NS (no Google News headlines), JSWSTEEL.NS (no Google News headlines), MARICO.NS (no Google News headlines), TVSMOTOR.NS (no Google News headlines) +3 more
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~783 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

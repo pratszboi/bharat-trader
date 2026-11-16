@@ -1,5 +1,5 @@
 {
-  "cash": 34520.5,
+  "cash": 17529.22,
   "positions": {
     "ACUTAAS.NS": {
       "qty": 2,
@@ -20,6 +20,11 @@
       "qty": 8,
       "avg_price": 2288.0,
       "buy_date": "2026-11-03"
+    },
+    "LAURUSLABS.NS": {
+      "qty": 7,
+      "avg_price": 2424.0,
+      "buy_date": "2026-11-17"
     }
   },
   "trades": [
@@ -83,6 +88,16 @@
       "costs": 29.59,
       "pnl": -647.59,
       "reason": "guardian: Chandelier stop 2287 hit (px 2220)"
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "LAURUSLABS.NS",
+      "side": "BUY",
+      "qty": 7,
+      "price": 2424.0,
+      "value": 16968.0,
+      "costs": 23.28,
+      "reason": "score +71 (LLM:HOLD 0.62)"
     }
   ],
   "events": [
@@ -4045,13 +4060,68 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "EICHERMOT.NS",
+      "title": "Eicher Motors shares vroom like its Bullet, stock price jumps over 3%; what brokerages say post Q2; Buy or avoid? Target",
+      "category": "earnings",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "ADANIPORTS.NS",
+      "title": "$51 billion capex, 23% earnings growth: Adani Ports, Adani Green to Energy; Jefferies sees up to 44% upside in 6 stocks",
+      "category": "earnings",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "M&M.NS",
+      "title": "M&M shares jump 4%, extend post-Q2 rally as brokerages remain bullish on auto growth despite tractor... - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "M&M.NS",
+      "title": "Tata Motors PV posts Rs 5,531-crore net loss in Q2 as JLR restructuring costs bite - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-17",
+      "ticker": "M&M.NS",
+      "title": "Maruti vs M&M vs Hyundai vs Tata Motors PV: Which stock offers growth at a better price? - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 161,
-    "prompt_tokens": 23731,
-    "completion_tokens": 7297,
-    "runs": 42
+    "calls": 165,
+    "prompt_tokens": 24328,
+    "completion_tokens": 7483,
+    "runs": 43
   },
   "run_history": [
     {
@@ -4645,6 +4715,20 @@
       "time_ist": "2026-11-16 16:23 IST",
       "n_positions": 4,
       "guardian_sells": 1
+    },
+    {
+      "date": "2026-11-17",
+      "portfolio_value": 102828.42,
+      "cash": 17529.22,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 1,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25144.3,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4658,11 +4742,17 @@
       ]
     },
     "news": {
-      "ok": 15,
-      "failed": 2,
+      "ok": 9,
+      "failed": 8,
       "items": [
+        "ADANIPORTS.NS (no Google News headlines)",
         "HDFCAMC.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)"
+        "JSWSTEEL.NS (no Google News headlines)",
+        "MARICO.NS (no Google News headlines)",
+        "TVSMOTOR.NS (no Google News headlines)",
+        "TATACAP.NS (no Google News headlines)",
+        "ACUTAAS.NS (no Google News headlines)",
+        "AUROPHARMA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
