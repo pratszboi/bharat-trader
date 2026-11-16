@@ -1,5 +1,5 @@
 {
-  "cash": 21230.09,
+  "cash": 34520.5,
   "positions": {
     "ACUTAAS.NS": {
       "qty": 2,
@@ -14,11 +14,6 @@
     "ADANIPORTS.NS": {
       "qty": 10,
       "avg_price": 1866.9000244140625,
-      "buy_date": "2026-11-03"
-    },
-    "LAURUSLABS.NS": {
-      "qty": 6,
-      "avg_price": 2323.0,
       "buy_date": "2026-11-03"
     },
     "ANANDRATHI.NS": {
@@ -77,6 +72,17 @@
       "value": 18304.0,
       "costs": 25.11,
       "reason": "score +64 (LLM:? 0.00)"
+    },
+    {
+      "date": "2026-11-16",
+      "ticker": "LAURUSLABS.NS",
+      "side": "SELL",
+      "qty": 6,
+      "price": 2220.0,
+      "value": 13320.0,
+      "costs": 29.59,
+      "pnl": -647.59,
+      "reason": "guardian: Chandelier stop 2287 hit (px 2220)"
     }
   ],
   "events": [
@@ -4632,6 +4638,13 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "guardian",
+      "time_ist": "2026-11-16 16:23 IST",
+      "n_positions": 4,
+      "guardian_sells": 1
     }
   ],
   "locked_date": null,
