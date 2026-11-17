@@ -2040,3 +2040,54 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-18
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹101,132 | Day P&L: -1.60% | Cash: ₹21,939
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +72 | BUY | +90 | +100 | +80 | +60 | +23 |
+| 2 | JSWSTEEL.NS | Metals | +69 | BUY | +90 | +100 | +61 | +100 | +0 |
+| 3 | TVSMOTOR.NS | Auto | +68 | BUY | +90 | +100 | +26 | +100 | +29 |
+| 4 | ADANIPORTS.NS | Services | +68 | BUY | +90 | +100 | +31 | +100 | +24 |
+| 5 | TITAN.NS | Consumer Durables | +64 | BUY | +90 | +100 | +26 | +71 | +31 |
+| 6 | SAILIFE.NS | Pharma | +64 | BUY | +90 | +100 | +35 | +100 | +0 |
+| 7 | ICICIBANK.NS | Financials | +64 | BUY | +60 | +100 | +80 | +100 | +0 |
+| 8 | M&M.NS | Auto | +62 | BUY | +90 | +100 | +64 | +50 | +0 |
+| 9 | UNOMINDA.NS | Auto | +62 | BUY | +90 | +100 | +26 | +100 | +0 |
+| 10 | MCX.NS | Financials | +57 | BUY | +90 | +100 | +75 | +0 | +0 |
+| 11 | ANANDRATHI.NS | Financials | +56 | BUY | +60 | +100 | +40 | +100 | +0 |
+| 12 | PETRONET.NS | Energy | +56 | BUY | +90 | +100 | +70 | +0 | +0 |
+| 13 | ACUTAAS.NS | Pharma | +55 | BUY | +88 | +100 | +70 | +0 | +0 |
+| 14 | HDFCAMC.NS | Financials | +54 | BUY | +89 | +100 | +63 | +0 | +0 |
+| 15 | BAJFINANCE.NS | Financials | +52 | BUY | +90 | +100 | +70 | -25 | +0 |
+
+### Trades executed
+- 2026-11-18: SELL 7 LAURUSLABS.NS @ ₹2,220 — Chandelier stop 2287 hit
+- 2026-11-18: BUY 1 DIVISLAB.NS @ ₹11,080 — score +72 (LLM:HOLD 0.62)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,947 (+1.1%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,585 (+11.3%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,893 (+1.4%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,387 (+4.3%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹11,080 (+0.0%)
+
+### Data & API health
+  ✗ yfinance: ok=519 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=17 failed=2 — failed: HDFCAMC.NS (no Google News headlines), KPRMILL.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~815 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

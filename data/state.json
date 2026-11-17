@@ -1,5 +1,5 @@
 {
-  "cash": 17529.22,
+  "cash": 21939.49,
   "positions": {
     "ACUTAAS.NS": {
       "qty": 2,
@@ -21,10 +21,10 @@
       "avg_price": 2288.0,
       "buy_date": "2026-11-03"
     },
-    "LAURUSLABS.NS": {
-      "qty": 7,
-      "avg_price": 2424.0,
-      "buy_date": "2026-11-17"
+    "DIVISLAB.NS": {
+      "qty": 1,
+      "avg_price": 11080.0,
+      "buy_date": "2026-11-18"
     }
   },
   "trades": [
@@ -98,6 +98,27 @@
       "value": 16968.0,
       "costs": 23.28,
       "reason": "score +71 (LLM:HOLD 0.62)"
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "LAURUSLABS.NS",
+      "side": "SELL",
+      "qty": 7,
+      "price": 2220.0,
+      "value": 15540.0,
+      "costs": 34.53,
+      "pnl": -1462.53,
+      "reason": "Chandelier stop 2287 hit"
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "DIVISLAB.NS",
+      "side": "BUY",
+      "qty": 1,
+      "price": 11080.0,
+      "value": 11080.0,
+      "costs": 15.2,
+      "reason": "score +72 (LLM:HOLD 0.62)"
     }
   ],
   "events": [
@@ -2780,10 +2801,10 @@
       "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2791,10 +2812,10 @@
       "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2802,10 +2823,10 @@
       "title": "Axis Bank, Paytm: Bearish gap on charts to weigh on sentiment, says analyst - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2813,10 +2834,10 @@
       "title": "Commercial realty, gold loans propelled NBFC credit growth to 14.2% in May - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2824,10 +2845,10 @@
       "title": "Bajaj Housing Finance slumps 9% after large trades; check all details here - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2835,10 +2856,10 @@
       "title": "Bank shares rally as RBI keeps policy rate unchanged; AU SFB, Axis, HDFC Bank rise up to 8% - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.49,
+      "car_5d": -3.75,
+      "car_20d": -5.75
     },
     {
       "date": "2026-10-15",
@@ -2846,10 +2867,10 @@
       "title": "Zaggle Prepaid shares rally 16% on robust FY27 revenue guidance, Fanuc deal - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -4.8,
+      "car_5d": -8.71,
+      "car_20d": 1.79
     },
     {
       "date": "2026-10-15",
@@ -2857,10 +2878,10 @@
       "title": "Groww shares flat despite strong Q4 results; profit jumps 122%, margins up - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -4.8,
+      "car_5d": -8.71,
+      "car_20d": 1.79
     },
     {
       "date": "2026-10-15",
@@ -2868,10 +2889,10 @@
       "title": "Nykaa, Tata Consumer, Blue Star shares: Top stocks to buy | What Kotak Neo suggests - Target price, stop loss",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.77,
+      "car_5d": -2.17,
+      "car_20d": 0.35
     },
     {
       "date": "2026-10-15",
@@ -2879,10 +2900,10 @@
       "title": "Persistent Systems Q2: Net Profit Falls 27% Even As Revenue Sees A Rise",
       "category": "earnings",
       "source": "ndtvprofit.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.34,
+      "car_5d": -0.2,
+      "car_20d": -7.6
     },
     {
       "date": "2026-10-15",
@@ -2890,10 +2911,10 @@
       "title": "Qatar declares force majeure, gas supplies to Indian industry cut - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.39,
+      "car_5d": -1.29,
+      "car_20d": 2.95
     },
     {
       "date": "2026-10-16",
@@ -4115,13 +4136,178 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "DIVISLAB.NS",
+      "title": "Divi's Labs slips 3% on margin worries; analysts positive on growth outlook - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Morgan Stanley bullish on JSW Steel with 'Overweight' call, sees 18% upside - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "JSWSTEEL.NS",
+      "title": "Will rising steel prices lift steel stocks? Key growth drivers and input cost risks investors should watch - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "TITAN.NS",
+      "title": "Titan stock crashes over 4% as Q2 jewellery growth misses some estimates; brokerages retain bullish calls - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "TITAN.NS",
+      "title": "Titan shares gain 2% after Q2 results; brokerages remain largely bullish - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "TITAN.NS",
+      "title": "Kalyan, Titan, other Jewellery stocks rally up to 5% on Dhanteras 2026. How is yellow metal placed this fe - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "TITAN.NS",
+      "title": "Titan Q3 Results: Profit rises 16.5% to Rs 1053 crore, revenue up 22% supported by festive season - The Financial Express",
+      "category": "earnings",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "SAILIFE.NS",
+      "title": "Sai Life soars 25% in 5 weeks, hits record high in weak market; here's why - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "SAILIFE.NS",
+      "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "ICICIBANK.NS",
+      "title": "India's stock market premium faces test from slower growth, tight rates: UBS - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "UNOMINDA.NS",
+      "title": "Jefferies calls Uno Minda a growth amplifier; initiates coverage with 'Buy' - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Bajaj Finance's 5% crash erodes ₹33K cr from m-cap. What's behind the fall? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "BAJFINANCE.NS",
+      "title": "India's Bajaj Finance says cenbank lifts ban on lending products - Reuters",
+      "category": "regulatory",
+      "source": "Reuters",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Stock Picks Today: SBI, BEL, NSE, Tata Motors PV, Paytm, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-18",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Divi's Labs slips 3% on margin worries; analysts positive on growth outlook - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 165,
-    "prompt_tokens": 24328,
-    "completion_tokens": 7483,
-    "runs": 43
+    "calls": 169,
+    "prompt_tokens": 24947,
+    "completion_tokens": 7679,
+    "runs": 44
   },
   "run_history": [
     {
@@ -4729,12 +4915,26 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-18",
+      "portfolio_value": 101132.49,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 2,
+      "llm_calls": 4,
+      "day_pnl_pct": -1.6,
+      "nifty": 25291.1,
+      "universe": 500,
+      "stage1": 498,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 517,
+      "ok": 519,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -4742,17 +4942,11 @@
       ]
     },
     "news": {
-      "ok": 9,
-      "failed": 8,
+      "ok": 17,
+      "failed": 2,
       "items": [
-        "ADANIPORTS.NS (no Google News headlines)",
         "HDFCAMC.NS (no Google News headlines)",
-        "JSWSTEEL.NS (no Google News headlines)",
-        "MARICO.NS (no Google News headlines)",
-        "TVSMOTOR.NS (no Google News headlines)",
-        "TATACAP.NS (no Google News headlines)",
-        "ACUTAAS.NS (no Google News headlines)",
-        "AUROPHARMA.NS (no Google News headlines)"
+        "KPRMILL.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
