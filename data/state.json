@@ -2922,10 +2922,10 @@
       "title": "Cupid shares extends record rally to 15th session; time to book profit? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 5.16,
+      "car_5d": -3.35,
+      "car_20d": 0.96
     },
     {
       "date": "2026-10-16",
@@ -2933,10 +2933,10 @@
       "title": "Karur Vysya Bank Q3 results: Net profit grows 20.39% to Rs 496 crore - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 5.16,
+      "car_5d": -3.35,
+      "car_20d": 0.96
     },
     {
       "date": "2026-10-16",
@@ -2944,10 +2944,10 @@
       "title": "Small-, mid-cap banks shine: Jana Small, South Indian Bank surge up to 7% - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 5.16,
+      "car_5d": -3.35,
+      "car_20d": 0.96
     },
     {
       "date": "2026-10-16",
@@ -2955,10 +2955,10 @@
       "title": "SBI Mutual Funds get RBI approval to acquire 9.99% stake in Karur Vysya Bank, increasing its presence in banking sector - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 5.16,
+      "car_5d": -3.35,
+      "car_20d": 0.96
     },
     {
       "date": "2026-10-16",
@@ -2966,10 +2966,10 @@
       "title": "Margin squeeze triggers selloff in pvt bank stocks; benchmarks end lower - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.07,
+      "car_5d": -3.73,
+      "car_20d": -3.56
     },
     {
       "date": "2026-10-16",
@@ -2977,10 +2977,10 @@
       "title": "Adani Total Gas soars 18% on heavy volumes in weak market; here's why - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 3.68,
+      "car_5d": -2.07,
+      "car_20d": -6.07
     },
     {
       "date": "2026-10-16",
@@ -2988,10 +2988,10 @@
       "title": "Gabriel India soars 13% on heavy volumes; up 45% in 1 year, outruns market - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 3.68,
+      "car_5d": -2.07,
+      "car_20d": -6.07
     },
     {
       "date": "2026-10-16",
@@ -2999,10 +2999,10 @@
       "title": "Brokerages upgrade these 15 stocks to buy, expect 11-75% returns in a year - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 3.68,
+      "car_5d": -2.07,
+      "car_20d": -6.07
     },
     {
       "date": "2026-10-16",
@@ -3010,10 +3010,10 @@
       "title": "Persistent Systems share price tumbles 5% after Q2 results 2026 | What should investors do? Check target price, rating",
       "category": "earnings",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": 3.6,
+      "car_20d": -6.72
     },
     {
       "date": "2026-10-19",
@@ -4301,13 +4301,68 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-19",
+      "ticker": "FEDERALBNK.NS",
+      "title": "IFC gets approval from RBI to raise stake in Federal Bank to 9.7% - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-19",
+      "ticker": "TITAN.NS",
+      "title": "Titan stock rises over 3.5%, top Nifty gainer after strong Q1 update; brokerages bullish, check target prices - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-19",
+      "ticker": "SAILIFE.NS",
+      "title": "Bharti Hexacom share price jumps 6% as Q3 net profit rises 82% YoY - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-19",
+      "ticker": "ULTRACEMCO.NS",
+      "title": "Reliance, UltraTech, Hyundai Motor shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-19",
+      "ticker": "MEDANTA.NS",
+      "title": "Wockhardt stock soars up to 16% as US FDA clears novel antibiotic Zaynich - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 169,
-    "prompt_tokens": 24947,
-    "completion_tokens": 7679,
-    "runs": 44
+    "calls": 173,
+    "prompt_tokens": 25565,
+    "completion_tokens": 7857,
+    "runs": 45
   },
   "run_history": [
     {
@@ -4929,6 +4984,20 @@
       "universe": 500,
       "stage1": 498,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-19",
+      "portfolio_value": 101529.49,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.39,
+      "nifty": 25387.4,
+      "universe": 500,
+      "stage1": 497,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -4942,11 +5011,10 @@
       ]
     },
     "news": {
-      "ok": 17,
-      "failed": 2,
+      "ok": 18,
+      "failed": 1,
       "items": [
-        "HDFCAMC.NS (no Google News headlines)",
-        "KPRMILL.NS (no Google News headlines)"
+        "HDFCAMC.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
