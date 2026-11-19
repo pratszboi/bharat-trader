@@ -3021,10 +3021,10 @@
       "title": "Kotak Mahindra Bank shares rally on robust loan, deposit growth in Q1 - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.68,
+      "car_5d": 0.65,
+      "car_20d": 1.66
     },
     {
       "date": "2026-10-21",
@@ -4356,13 +4356,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-20",
+      "ticker": "M&M.NS",
+      "title": "SML Mahindra offers shares at 37% discount as M&M steps up CV expansion",
+      "category": "general",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-20",
+      "ticker": "MARICO.NS",
+      "title": "Volume growth improving with most firms' sequential improvement: Marico CEO - Business Standard",
+      "category": "management",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-20",
+      "ticker": "SAILIFE.NS",
+      "title": "Sai Life Sciences shares surge 11% in 2 days on strong Q1 earnings - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-20",
+      "ticker": "GMRAIRPORT.NS",
+      "title": "Stock Picks Today: HUL, TVS Motor, NSE, Meesho, Pidilite, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 173,
-    "prompt_tokens": 25565,
-    "completion_tokens": 7857,
-    "runs": 45
+    "calls": 177,
+    "prompt_tokens": 26189,
+    "completion_tokens": 8043,
+    "runs": 46
   },
   "run_history": [
     {
@@ -4995,6 +5039,20 @@
       "llm_calls": 4,
       "day_pnl_pct": 0.39,
       "nifty": 25387.4,
+      "universe": 500,
+      "stage1": 497,
+      "dry_run": false
+    },
+    {
+      "date": "2026-11-20",
+      "portfolio_value": 101416.09,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.11,
+      "nifty": 25227.95,
       "universe": 500,
       "stage1": 497,
       "dry_run": false
