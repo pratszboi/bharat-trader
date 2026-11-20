@@ -3032,10 +3032,10 @@
       "title": "Whirlpool Q4 results: Net profit rises 50% to to ₹119 crore, revenue up 15% - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -2.13,
+      "car_20d": -5.08
     },
     {
       "date": "2026-10-21",
@@ -3043,10 +3043,10 @@
       "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.65,
+      "car_5d": 1.07,
+      "car_20d": -5.89
     },
     {
       "date": "2026-10-21",
@@ -3054,10 +3054,10 @@
       "title": "Nifty Bank jumps 1% as solid FX inflows spur liquidity, credit growth hopes - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.65,
+      "car_5d": 1.07,
+      "car_20d": -5.89
     },
     {
       "date": "2026-10-21",
@@ -3065,10 +3065,10 @@
       "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.65,
+      "car_5d": 1.07,
+      "car_20d": -5.89
     },
     {
       "date": "2026-10-21",
@@ -3076,10 +3076,10 @@
       "title": "What should investors do with HDFC Bank stock as Atanu Chakraborty resigns? - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.65,
+      "car_5d": 1.07,
+      "car_20d": -5.89
     },
     {
       "date": "2026-10-21",
@@ -3087,10 +3087,10 @@
       "title": "City Union Bank, L&T Finance; these 2 stocks can rally up to 28%: Analysts - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.01,
+      "car_5d": -5.96,
+      "car_20d": -9.97
     },
     {
       "date": "2026-10-21",
@@ -3098,10 +3098,10 @@
       "title": "Stock market today: Nifty 50 trade setup, RBI rate cut buzz to gold, silver prices - eight stocks to buy - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.01,
+      "car_5d": -5.96,
+      "car_20d": -9.97
     },
     {
       "date": "2026-10-21",
@@ -3109,10 +3109,10 @@
       "title": "Divi's Labs shares jump 5% as US court stays FDA approval for Entresto drug - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.1,
+      "car_5d": 7.8,
+      "car_20d": 0.72
     },
     {
       "date": "2026-10-21",
@@ -3120,10 +3120,10 @@
       "title": "Not just Nifty Bank: 5 major sector losers as Sensex, Nifty plunge 2%, small and midcaps crack - The Financial Express",
       "category": "regulatory",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.02,
+      "car_5d": -2.93,
+      "car_20d": 2.82
     },
     {
       "date": "2026-10-21",
@@ -3131,10 +3131,10 @@
       "title": "Vodafone Idea Q1 Results: Net loss narrows to ₹3,754 crore, ARPU rises to ₹195; key highlights - Livemint",
       "category": "earnings",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.72,
+      "car_5d": 3.47,
+      "car_20d": 1.49
     },
     {
       "date": "2026-10-21",
@@ -3142,10 +3142,10 @@
       "title": "Vodafone Idea narrows loss in Q2, survival hinges on government relief - Livemint",
       "category": "earnings",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.72,
+      "car_5d": 3.47,
+      "car_20d": 1.49
     },
     {
       "date": "2026-10-22",
@@ -4400,13 +4400,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-21",
+      "ticker": "TATACAP.NS",
+      "title": "92.1% gold loan growth, yet a 34% valuation discount to Muthoot: Meet its smaller rival - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-21",
+      "ticker": "ADANIPORTS.NS",
+      "title": "Adani Green Energy, Adani Power to Adani Ports: Jefferies bullish on 5 Adani shares; sees up to 43% rally | Target price",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-21",
+      "ticker": "ICICIBANK.NS",
+      "title": "Pvt banks to outperform PSBs post H1FY27: PL Capital; bets on SBI, ICICI Bk - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-21",
+      "ticker": "ICICIBANK.NS",
+      "title": "HDFC Bank gains 2% on Q1 business update; brokerages decode fine print - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 177,
-    "prompt_tokens": 26189,
-    "completion_tokens": 8043,
-    "runs": 46
+    "calls": 181,
+    "prompt_tokens": 26798,
+    "completion_tokens": 8214,
+    "runs": 47
   },
   "run_history": [
     {
@@ -5056,6 +5100,20 @@
       "universe": 500,
       "stage1": 497,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-21",
+      "portfolio_value": 101724.09,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.3,
+      "nifty": 25514.3,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -5069,10 +5127,11 @@
       ]
     },
     "news": {
-      "ok": 18,
-      "failed": 1,
+      "ok": 17,
+      "failed": 2,
       "items": [
-        "HDFCAMC.NS (no Google News headlines)"
+        "HDFCAMC.NS (no Google News headlines)",
+        "GRASIM.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
