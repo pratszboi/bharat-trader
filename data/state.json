@@ -3175,10 +3175,10 @@
       "title": "HDFC Bank share price jumps over 2%, among top gainers on Bank Nifty - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.05,
+      "car_5d": -1.73,
+      "car_20d": 1.55
     },
     {
       "date": "2026-10-23",
@@ -3186,10 +3186,10 @@
       "title": "HDFC Bank Share Price Gains 2% As RBI Considers Anup Bagchi Among Front Runners For Top Job - NDTV Profit",
       "category": "regulatory",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.05,
+      "car_5d": -1.73,
+      "car_20d": 1.55
     },
     {
       "date": "2026-10-23",
@@ -3197,10 +3197,10 @@
       "title": "ICICI Bank soars 3%, nears record high; brokerages upbeat on stock - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.05,
+      "car_5d": -1.73,
+      "car_20d": 1.55
     },
     {
       "date": "2026-10-23",
@@ -3208,10 +3208,10 @@
       "title": "Nifty Bank jumps 1% as solid FX inflows spur liquidity, credit growth hopes - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.05,
+      "car_5d": -1.73,
+      "car_20d": 1.55
     },
     {
       "date": "2026-10-23",
@@ -3219,10 +3219,10 @@
       "title": "Twinstar Industries Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.4,
+      "car_5d": -1.96,
+      "car_20d": -12.86
     },
     {
       "date": "2026-10-23",
@@ -3230,10 +3230,10 @@
       "title": "Top stocks to buy: IT stocks soar! TCS, Infosys, HCL Tech, Wipro - Nifty IT up over 3% today, jumps 22% from July low",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.04,
+      "car_5d": -1.59,
+      "car_20d": -16.24
     },
     {
       "date": "2026-10-23",
@@ -3241,10 +3241,10 @@
       "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.9,
+      "car_5d": -1.24,
+      "car_20d": -6.76
     },
     {
       "date": "2026-10-23",
@@ -3252,10 +3252,10 @@
       "title": "Asia’s richest banker Uday Kotak gets richer; wealth jumps to $11.4 billion amid 5-year tussle with RBI - The Financial Express",
       "category": "regulatory",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.9,
+      "car_5d": -1.24,
+      "car_20d": -6.76
     },
     {
       "date": "2026-10-26",
@@ -4576,13 +4576,167 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "CHOLAFIN.NS",
+      "title": "3 NBFC stocks. Why pay 4.6x book when the fastest profit grower trades at 2.1x? - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "MARICO.NS",
+      "title": "Marico jumps over 4% as strong Q1 update lifts investor sentiment - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "MARICO.NS",
+      "title": "Zydus Wellness zooms 19% on heavy volumes; stock nears record high - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "MARICO.NS",
+      "title": "Marico Q2 results: Net profit up 17% to Rs 360 crore, revenue flat - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "MARICO.NS",
+      "title": "Hero MotoCorp Q4 Preview: Company may report up to 27% growth in profit - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "M&M.NS",
+      "title": "M&M share price falls 5% on heavy volumes, trade lower for 6th straight day - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "M&M.NS",
+      "title": "Tata Motors stock rallies 5%; fixes October 14 as record date for demerger - Business Standard",
+      "category": "corporate_action",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "M&M.NS",
+      "title": "Mahindra Last Mile Mobility eyes IPO in 18 months; plans expansion into new products: Chairman",
+      "category": "management",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "GLENMARK.NS",
+      "title": "Glenmark Pharma rises 4% on USFDA final approval - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "HDFCBANK.NS",
+      "title": "HDFC Bank gains 2% on Q1 business update; brokerages decode fine print - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "HDFCBANK.NS",
+      "title": "Nifty Bank index tanks 2%; HDFC Bank, Axis Bank plunge 5% post Q1 results - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "HDFCBANK.NS",
+      "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "HDFCBANK.NS",
+      "title": "HDFC Bank shares, Bank Nifty retreat sharply from record highs",
+      "category": "regulatory",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 185,
-    "prompt_tokens": 27408,
-    "completion_tokens": 8398,
-    "runs": 48
+    "calls": 189,
+    "prompt_tokens": 28025,
+    "completion_tokens": 8563,
+    "runs": 49
   },
   "run_history": [
     {
@@ -5260,12 +5414,26 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-25",
+      "portfolio_value": 101126.69,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.78,
+      "nifty": 25349.65,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 519,
+      "ok": 518,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -5273,13 +5441,13 @@
       ]
     },
     "news": {
-      "ok": 15,
+      "ok": 14,
       "failed": 4,
       "items": [
         "HDFCAMC.NS (no Google News headlines)",
-        "NAVINFLUOR.NS (no Google News headlines)",
+        "INDHOTEL.NS (no Google News headlines)",
         "THELEELA.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)"
+        "LINDEINDIA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
