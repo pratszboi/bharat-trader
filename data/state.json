@@ -4730,13 +4730,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "BHARTIARTL.NS",
+      "title": "Nirmal Bang recommends 'Buy' on Bharti Airtel on strong ARPU, 4G/5G growth - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "HDFCBANK.NS",
+      "title": "Top Nifty Bank gainer today: HDFC Bank shares jump 4% as index soars 2%— Should you buy or book profit? Experts advice",
+      "category": "regulatory",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "HDFCBANK.NS",
+      "title": "HDFC Bank shares surge 4% as banking stocks stage sharp recovery",
+      "category": "regulatory",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "HDFCBANK.NS",
+      "title": "Buy, Sell Or Hold: Samvardhana Motherson, ITC, IRCTC, Hitachi Energy India, Shriram Finance And HDFC Bank — Ask Profit",
+      "category": "regulatory",
+      "source": "ndtvprofit.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "M&M.NS",
+      "title": "Mahindra continues to rake in profits as SUV sales surge - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-26",
+      "ticker": "GLENMARK.NS",
+      "title": "Glenmark Pharmaceuticals receives USFDA approval for Fluticasone Propionate Nasal Spray USP - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 189,
-    "prompt_tokens": 28025,
-    "completion_tokens": 8563,
-    "runs": 49
+    "calls": 193,
+    "prompt_tokens": 28641,
+    "completion_tokens": 8742,
+    "runs": 50
   },
   "run_history": [
     {
@@ -5428,6 +5494,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-26",
+      "portfolio_value": 101126.69,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25349.65,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -5441,13 +5521,12 @@
       ]
     },
     "news": {
-      "ok": 14,
-      "failed": 4,
+      "ok": 15,
+      "failed": 3,
       "items": [
         "HDFCAMC.NS (no Google News headlines)",
-        "INDHOTEL.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
-        "LINDEINDIA.NS (no Google News headlines)"
+        "ICICIBANK.NS (no Google News headlines)",
+        "THELEELA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {

@@ -2341,3 +2341,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-26
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹101,127 | Day P&L: +0.00% | Cash: ₹21,939
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +76 | BUY | +90 | +100 | +80 | +60 | +46 |
+| 2 | BAJFINANCE.NS | Financials | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 3 | CHOLAFIN.NS | Financials | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 4 | MARICO.NS | FMCG | +66 | BUY | +90 | +100 | +44 | +100 | +0 |
+| 5 | BHARTIARTL.NS | Telecom | +62 | BUY | +90 | +100 | +32 | +0 | +69 |
+| 6 | HDFCBANK.NS | Financials | +62 | BUY | +90 | +100 | +65 | +43 | +2 |
+| 7 | M&M.NS | Auto | +62 | BUY | +90 | +100 | +74 | +33 | +0 |
+| 8 | GLENMARK.NS | Pharma | +60 | BUY | +90 | +100 | +14 | +100 | +0 |
+| 9 | ADANIPORTS.NS | Services | +59 | BUY | +60 | +100 | +31 | +100 | +24 |
+| 10 | ICICIBANK.NS | Financials | +58 | BUY | +90 | +100 | +80 | +0 | +0 |
+| 11 | MCX.NS | Financials | +57 | BUY | +90 | +100 | +75 | +0 | +0 |
+| 12 | HDFCAMC.NS | Financials | +55 | BUY | +90 | +100 | +63 | +0 | +0 |
+| 13 | ANANDRATHI.NS | Financials | +52 | BUY | +63 | +100 | +40 | +100 | -25 |
+| 14 | ACUTAAS.NS | Pharma | +50 | BUY | +68 | +100 | +70 | +0 | +0 |
+| 15 | INDHOTEL.NS | Services | +49 | BUY | +90 | +100 | +34 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,875 (-0.7%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,586 (+11.3%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,919 (+2.8%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,356 (+3.0%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹11,203 (+1.1%)
+
+### Data & API health
+  ✗ yfinance: ok=518 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=15 failed=3 — failed: HDFCAMC.NS (no Google News headlines), ICICIBANK.NS (no Google News headlines), THELEELA.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~795 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---
