@@ -2391,3 +2391,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-11-27
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹102,905 | Day P&L: +1.76% | Cash: ₹21,939
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | BAJFINANCE.NS | Financials | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 2 | CHOLAFIN.NS | Financials | +71 | BUY | +90 | +100 | +70 | +100 | +0 |
+| 3 | TATACAP.NS | Financials | +70 | BUY | +90 | +100 | +65 | +100 | +0 |
+| 4 | DIVISLAB.NS | Pharma | +67 | BUY | +60 | +100 | +80 | +60 | +46 |
+| 5 | SAILIFE.NS | Pharma | +64 | BUY | +90 | +100 | +35 | +100 | +0 |
+| 6 | UNOMINDA.NS | Auto | +64 | BUY | +90 | +100 | +32 | +100 | +0 |
+| 7 | ADANIPORTS.NS | Services | +62 | BUY | +60 | +100 | +30 | +100 | +42 |
+| 8 | 360ONE.NS | Financials | +61 | BUY | +89 | +100 | +21 | +100 | +0 |
+| 9 | HDFCAMC.NS | Financials | +61 | BUY | +90 | +100 | +61 | +43 | +0 |
+| 10 | ULTRACEMCO.NS | Cement | +59 | BUY | +90 | +100 | +10 | +100 | +0 |
+| 11 | ICICIBANK.NS | Financials | +57 | BUY | +60 | +100 | +80 | +100 | -35 |
+| 12 | M&M.NS | Auto | +57 | BUY | +90 | +100 | +73 | +0 | +0 |
+| 13 | OBEROIRLTY.NS | Realty | +53 | BUY | +90 | +100 | +19 | +100 | -37 |
+| 14 | ANANDRATHI.NS | Financials | +52 | BUY | +64 | +100 | +40 | +100 | -25 |
+| 15 | NAVINFLUOR.NS | Chemicals | +52 | BUY | +90 | +100 | +49 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹3,993 (+2.3%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,640 (+15.1%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,926 (+3.2%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,380 (+4.0%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹11,716 (+5.7%)
+
+### Data & API health
+  ✗ yfinance: ok=520 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=19 failed=1 — failed: M&M.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 2/15 calls, ~257 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

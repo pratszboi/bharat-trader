@@ -3263,10 +3263,10 @@
       "title": "Karur Vysya Bank shares hit record high, jump 4% after Q3 update - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 3.84,
+      "car_5d": -1.01,
+      "car_20d": -1.32
     },
     {
       "date": "2026-10-26",
@@ -3274,10 +3274,10 @@
       "title": "Experts pick 10 rate sensitive stocks as RBI slashes repo rate, revises FY26 GDP growth forecast upward - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.32,
+      "car_5d": -0.92,
+      "car_20d": -6.75
     },
     {
       "date": "2026-10-26",
@@ -3285,10 +3285,10 @@
       "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 2.46,
+      "car_5d": 0.88,
+      "car_20d": -1.08
     },
     {
       "date": "2026-10-26",
@@ -3296,10 +3296,10 @@
       "title": "Top 3 stocks to buy tomorrow: Laurus Labs, MCX, Coforge by market expert; check stop-loss, target price for Tue, 27 Oct",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": 2.3,
+      "car_20d": -10.11
     },
     {
       "date": "2026-10-26",
@@ -3307,10 +3307,10 @@
       "title": "Coforge shares surge post Q2 results; analysts divided on valuation",
       "category": "earnings",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.22,
+      "car_5d": 2.3,
+      "car_20d": -10.11
     },
     {
       "date": "2026-10-26",
@@ -3318,10 +3318,10 @@
       "title": "Kotak Mahindra Bank shares rise 2% as top Nifty gainer | Is it right time to book profits or wait? Target, stop loss",
       "category": "regulatory",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.41,
+      "car_5d": 0.97,
+      "car_20d": 2.01
     },
     {
       "date": "2026-10-27",
@@ -4796,13 +4796,266 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Experts pick 10 rate sensitive stocks as RBI slashes repo rate, revises FY26 GDP growth forecast upward - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "TATACAP.NS",
+      "title": "India's Tata Capital posts quarterly profit rise in first earnings since listing - Reuters",
+      "category": "earnings",
+      "source": "Reuters",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "TATACAP.NS",
+      "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "360ONE.NS",
+      "title": "Dividend calendar: ABB India, 360 One WAM, Stovec to go ex-date next week - Business Standard",
+      "category": "corporate_action",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "360ONE.NS",
+      "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "360ONE.NS",
+      "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "360ONE.NS",
+      "title": "Large vs mid vs smallcaps: Which stocks may see Santa Claus rally in Dec? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "BSE, HDFC AMC, Nippon AMC jump upto 11% as US-Iran ceasefire sparks rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "Nifty Bank index tanks 2%; HDFC Bank, Axis Bank plunge 5% post Q1 results - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "Yes Bank stock jumps 13% as HDFC Bank Group secures RBI nod to acquire 9.5% stake - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "HDFCAMC.NS",
+      "title": "What should investors do with HDFC Bank stock as Atanu Chakraborty resigns? - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ULTRACEMCO.NS",
+      "title": "UltraTech Cement up 2% as co eyes 7-8% growth in future; brokerages vary - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ULTRACEMCO.NS",
+      "title": "UltraTech Cement Q2 net profit up 68.8% YoY on increased demand, govt's infra spend - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ULTRACEMCO.NS",
+      "title": "UltraTech Cement's Q2 net profit jumps 75% on-year to Rs 1,232 crore, announces Rs 10,255 crore for... - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ICICIBANK.NS",
+      "title": "NSE gets RBI approval to launch corporate bond index futures - The Economic Times",
+      "category": "regulatory",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ICICIBANK.NS",
+      "title": "Corporate bond fundraising set for record in FY27 despite rising borrowing costs - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Premium demand, solid pipeline to spur residential realty growth: Brokerage - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Nifty Realty index jumps 3%, rallies 14% in November; Sobha, Brigade, Godrej Properties lead gains –... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Arvind SmartSpaces jumps 9% as Pirojsha Godrej buys stake via bulk deal - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "BSE Realty index soars 17% in November; what's driving real estate stocks? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ANANDRATHI.NS",
+      "title": "Anand Rathi Wealth Ltd Futures: Live Anand Rathi Wealth Ltd Futures Contract Prices - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 193,
-    "prompt_tokens": 28641,
-    "completion_tokens": 8742,
-    "runs": 50
+    "calls": 195,
+    "prompt_tokens": 28837,
+    "completion_tokens": 8803,
+    "runs": 51
   },
   "run_history": [
     {
@@ -5508,12 +5761,26 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-27",
+      "portfolio_value": 102904.99,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 2,
+      "day_pnl_pct": 1.76,
+      "nifty": 25819.25,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 518,
+      "ok": 520,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -5521,12 +5788,10 @@
       ]
     },
     "news": {
-      "ok": 15,
-      "failed": 3,
+      "ok": 19,
+      "failed": 1,
       "items": [
-        "HDFCAMC.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)"
+        "M&M.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
