@@ -3329,10 +3329,10 @@
       "title": "Foseco India shares soar 15% on Q3 show, board recommends 250% dividend - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.11,
+      "car_5d": -8.8,
+      "car_20d": -8.25
     },
     {
       "date": "2026-10-27",
@@ -3340,10 +3340,10 @@
       "title": "PNB sees robust growth in deposits in Q3FY25; CSB Bank logs over 20% growth - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.11,
+      "car_5d": -8.8,
+      "car_20d": -8.25
     },
     {
       "date": "2026-10-27",
@@ -3351,10 +3351,10 @@
       "title": "A $46 Billion Rally Shows India Tech Woes Easing - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.25,
+      "car_5d": -4.58,
+      "car_20d": -8.04
     },
     {
       "date": "2026-10-27",
@@ -3362,10 +3362,10 @@
       "title": "Infosys has beaten TCS 5 times in 9 quarters in revenue growth - Livemint",
       "category": "earnings",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.25,
+      "car_5d": -4.58,
+      "car_20d": -8.04
     },
     {
       "date": "2026-10-27",
@@ -3373,10 +3373,10 @@
       "title": "Vodafone Idea Q2 loss narrows to ₹5,584 crore, Arpu rises to ₹180 - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.33,
+      "car_5d": -0.31,
+      "car_20d": -7.53
     },
     {
       "date": "2026-10-28",
@@ -5049,13 +5049,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "CHOLAFIN.NS",
+      "title": "What ‘growth phobic’ Sundaram Finance can learn from Eliud Kipchoge - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "HDFCAMC.NS",
+      "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "BLUESTARCO.NS",
+      "title": "Voltas soars 5% on crossing 1 million air conditioner sales in FY27 - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "BLUESTARCO.NS",
+      "title": "Voltas, Blue Star rally up to 3% amid LG Electronics IPO frenzy; what next? - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "BLUESTARCO.NS",
+      "title": "Blue Star shares gain as company unveils Rs 400-cr capacity expansion plan - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "TATACONSUM.NS",
+      "title": "Nifty FMCG index soars 3%; Dabur, Godrej Consumer, HUL rally up to 8% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "TATACONSUM.NS",
+      "title": "India Inc margins may fall 50-75 bps, revenue growth at 18-20% in Q3: Icra - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "TATACONSUM.NS",
+      "title": "Consumer Staples Q2 Results Preview: Slow rural recovery to weigh on revenue, volume growth; margins to expand - Livemint",
+      "category": "earnings",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 195,
-    "prompt_tokens": 28837,
-    "completion_tokens": 8803,
-    "runs": 51
+    "calls": 199,
+    "prompt_tokens": 29456,
+    "completion_tokens": 8997,
+    "runs": 52
   },
   "run_history": [
     {
@@ -5775,12 +5863,26 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-11-28",
+      "portfolio_value": 102677.29,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.22,
+      "nifty": 25884.5,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 520,
+      "ok": 519,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -5788,7 +5890,7 @@
       ]
     },
     "news": {
-      "ok": 19,
+      "ok": 18,
       "failed": 1,
       "items": [
         "M&M.NS (no Google News headlines)"
