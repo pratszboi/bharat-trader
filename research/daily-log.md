@@ -2491,3 +2491,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-01
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹102,055 | Day P&L: -0.61% | Cash: ₹21,939
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +73 | BUY | +58 | +100 | +80 | +100 | +46 |
+| 2 | MCX.NS | Financials | +72 | BUY | +90 | +100 | +75 | +100 | +0 |
+| 3 | MARICO.NS | FMCG | +66 | BUY | +90 | +100 | +44 | +100 | +0 |
+| 4 | APOLLOHOSP.NS | Pharma | +64 | BUY | +89 | +100 | +35 | +100 | +0 |
+| 5 | 360ONE.NS | Financials | +62 | BUY | +90 | +100 | +25 | +100 | +0 |
+| 6 | HDFCAMC.NS | Financials | +59 | BUY | +90 | +100 | +72 | +20 | +0 |
+| 7 | M&M.NS | Auto | +57 | BUY | +90 | +100 | +74 | +0 | +0 |
+| 8 | KOTAKBANK.NS | Financials | +55 | BUY | +90 | +100 | +65 | +0 | +0 |
+| 9 | VIJAYA.NS | Pharma | +53 | BUY | +89 | +100 | +55 | +0 | +0 |
+| 10 | TATACONSUM.NS | FMCG | +52 | BUY | +90 | +100 | -23 | +100 | +0 |
+| 11 | ADANIPORTS.NS | Services | +52 | BUY | +45 | +100 | +21 | +100 | +24 |
+| 12 | ICICIBANK.NS | Financials | +52 | BUY | +70 | +100 | +80 | +0 | +0 |
+| 13 | ACUTAAS.NS | Pharma | +50 | BUY | +68 | +100 | +70 | +0 | +0 |
+| 14 | ASAHIINDIA.NS | Auto | +48 | BUY | +90 | +100 | +30 | +0 | +0 |
+| 15 | ANANDRATHI.NS | Financials | +48 | BUY | +32 | +100 | +40 | +100 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,075 (+4.4%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,593 (+11.9%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,880 (+0.7%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,412 (+5.4%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹11,560 (+4.3%)
+
+### Data & API health
+  ✗ yfinance: ok=520 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=17 failed=3 — failed: ASAHIINDIA.NS (no Google News headlines), ACUTAAS.NS (no Google News headlines), ICICIBANK.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~791 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

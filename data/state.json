@@ -3384,10 +3384,10 @@
       "title": "These mid-cap stocks with ‘Strong Buy’ & ‘Buy’ recos can rally over 25%, according to analysts - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.18,
+      "car_5d": -7.36,
+      "car_20d": -6.84
     },
     {
       "date": "2026-10-28",
@@ -3395,10 +3395,10 @@
       "title": "Indian banks face a Q2 paradox: FCNR boosts loan growth but margins shrink - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.54,
+      "car_5d": -8.68,
+      "car_20d": -8.77
     },
     {
       "date": "2026-10-28",
@@ -3406,10 +3406,10 @@
       "title": "Strong Q2, EV gains power bullish view on TVS Motor Company; targets raised - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.1,
+      "car_5d": -3.41,
+      "car_20d": -6.05
     },
     {
       "date": "2026-10-28",
@@ -3417,10 +3417,10 @@
       "title": "Q2 Results Highlights Oct 28: Adani Ports, Bandhan Bank, TVS Motor, HUL, JSW Energy, PVR Inox, KPIT Tech, Arvind log gains, Adani Enterprises, Hyundai Q2 profit down, Vedanta Q2 loss at ₹170 cr",
       "category": "earnings",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.1,
+      "car_5d": -3.41,
+      "car_20d": -6.05
     },
     {
       "date": "2026-10-29",
@@ -5137,13 +5137,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "MCX.NS",
+      "title": "NSE gets RBI approval to launch corporate bond index futures - The Economic Times",
+      "category": "regulatory",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "MARICO.NS",
+      "title": "Marico Q2 update: Double-digit volume growth to boost profit; expects to surpass guidance - The Financial Express",
+      "category": "earnings",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "HDFCAMC.NS",
+      "title": "HDFC Bank gains 2% on Q1 business update; brokerages decode fine print - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "M&M.NS",
+      "title": "M&M Share Price Gains As Analysts See Limited Impact From Tesla's India Foray - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "M&M.NS",
+      "title": "Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Oberoi Realty target price cut by brokerages; check Q3 results, outlook - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 199,
-    "prompt_tokens": 29456,
-    "completion_tokens": 8997,
-    "runs": 52
+    "calls": 203,
+    "prompt_tokens": 30070,
+    "completion_tokens": 9174,
+    "runs": 53
   },
   "run_history": [
     {
@@ -5877,12 +5943,26 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-01",
+      "portfolio_value": 102054.69,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.61,
+      "nifty": 25607.2,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 519,
+      "ok": 520,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -5890,10 +5970,12 @@
       ]
     },
     "news": {
-      "ok": 18,
-      "failed": 1,
+      "ok": 17,
+      "failed": 3,
       "items": [
-        "M&M.NS (no Google News headlines)"
+        "ASAHIINDIA.NS (no Google News headlines)",
+        "ACUTAAS.NS (no Google News headlines)",
+        "ICICIBANK.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
