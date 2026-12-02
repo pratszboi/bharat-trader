@@ -3428,10 +3428,10 @@
       "title": "TCS, Infosys, HCL Tech: Anthropic revenue soars 14-fold in H1 2026 - Can Indian IT stocks benefit from AI boom?",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.22,
+      "car_5d": -5.08,
+      "car_20d": -11.81
     },
     {
       "date": "2026-10-29",
@@ -3439,10 +3439,10 @@
       "title": "RBL Bank Q2FY27 results: Net profit rises 2.7-fold to ₹482 crore - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.3,
+      "car_5d": -2.57,
+      "car_20d": -6.52
     },
     {
       "date": "2026-10-29",
@@ -3450,10 +3450,10 @@
       "title": "Stock Picks Today: HUL, TVS Motor, NSE, Meesho, Pidilite, And More On Brokerages' Radar - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.68,
+      "car_5d": -6.3,
+      "car_20d": -14.97
     },
     {
       "date": "2026-10-29",
@@ -3461,10 +3461,10 @@
       "title": "Q2 Results Highlights Oct 28: Adani Ports, Bandhan Bank, TVS Motor, HUL, JSW Energy, PVR Inox, KPIT Tech, Arvind log gains, Adani Enterprises, Hyundai Q2 profit down, Vedanta Q2 loss at ₹170 cr",
       "category": "earnings",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.68,
+      "car_5d": -6.3,
+      "car_20d": -14.97
     },
     {
       "date": "2026-10-29",
@@ -3472,10 +3472,10 @@
       "title": "Indian banks face a Q2 paradox: FCNR boosts loan growth but margins shrink - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.06,
+      "car_5d": -5.23,
+      "car_20d": -2.56
     },
     {
       "date": "2026-10-29",
@@ -3483,10 +3483,10 @@
       "title": "Top 3 stocks to buy tomorrow: Kotak Mahindra Bank, Nykaa, Eternal by market expert; check stop-loss, target price",
       "category": "regulatory",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.06,
+      "car_5d": -5.23,
+      "car_20d": -2.56
     },
     {
       "date": "2026-10-30",
@@ -3494,10 +3494,10 @@
       "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.01,
+      "car_5d": -3.05,
+      "car_20d": 14.26
     },
     {
       "date": "2026-10-30",
@@ -3505,10 +3505,10 @@
       "title": "Stock Picks Today: HUL, TVS Motor, NSE, Meesho, Pidilite, And More On Brokerages' Radar - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.26,
+      "car_5d": -1.51,
+      "car_20d": -8.13
     },
     {
       "date": "2026-10-30",
@@ -3516,10 +3516,10 @@
       "title": "Reliance Power Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.26,
+      "car_5d": -0.33,
+      "car_20d": 3.91
     },
     {
       "date": "2026-10-30",
@@ -3527,10 +3527,10 @@
       "title": "Ather Energy stock zooms 106% in 5 months, hits record high; here's why - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.62,
+      "car_5d": -4.84,
+      "car_20d": -0.99
     },
     {
       "date": "2026-11-03",
@@ -5203,13 +5203,156 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "DIVISLAB.NS",
+      "title": "Nifty Pharma index rises 2% as Sun Pharma, Lupin receive USFDA approval - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAHABANK.NS",
+      "title": "NSE receives RBI's approval to launch corporate bond index futures - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAHABANK.NS",
+      "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAHABANK.NS",
+      "title": "AU Small Finance Bank up 7%; first SFB to get RBI's universal bank approval - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAHABANK.NS",
+      "title": "Bank of Maharashtra Q1 profit up 23.2% at ₹1,593 cr on healthy NII growth - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "KALYANKJIL.NS",
+      "title": "Kalyan Jewellers: Jefferies sees 36% upside on festive surge, wedding season momentum - The Financial Express",
+      "category": "general",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "DLF.NS",
+      "title": "DLF Q1 net profit rises 4% to Rs 794 crore; revenue and sales bookings decline on delayed launches - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "DLF.NS",
+      "title": "DLF Q1 FY27 result: Profit rises 4% to ₹794 cr despite 46% income fall - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "TORNTPHARM.NS",
+      "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAXHEALTH.NS",
+      "title": "Max Healthcare rallies 20% in 5 days; nears record high on healthy outlook - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MAXHEALTH.NS",
+      "title": "Stock Picks Today: Delhivery, NSE, Muthoot Finance, Sun Pharma, BEL, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "HDFCBANK.NS",
+      "title": "HDFC Bank stock crashes 5%, Bank Nifty down over 3% as part-time chairman Chakraborty resigns - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Oberoi Realty Q1 results: Brokerages stay bullish after earnings; PL Capital retains Accumulate, Elara reiterates Buy - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 203,
-    "prompt_tokens": 30070,
-    "completion_tokens": 9174,
-    "runs": 53
+    "calls": 207,
+    "prompt_tokens": 30669,
+    "completion_tokens": 9362,
+    "runs": 54
   },
   "run_history": [
     {
@@ -5957,6 +6100,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio_value": 104085.69,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 1.99,
+      "nifty": 25611.6,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -5970,12 +6127,10 @@
       ]
     },
     "news": {
-      "ok": 17,
-      "failed": 3,
+      "ok": 19,
+      "failed": 1,
       "items": [
-        "ASAHIINDIA.NS (no Google News headlines)",
-        "ACUTAAS.NS (no Google News headlines)",
-        "ICICIBANK.NS (no Google News headlines)"
+        "ACUTAAS.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
