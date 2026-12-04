@@ -5467,13 +5467,156 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "MCX.NS",
+      "title": "Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "HINDUNILVR.NS",
+      "title": "Amid near-term headwinds, Street is bullish on Hindustan Unilever - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "HINDUNILVR.NS",
+      "title": "A year later Hindustan Unilever embraces volume growth over price - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "HINDUNILVR.NS",
+      "title": "HUL Results Preview | Flat sequential sales growth likely in Q1 on sluggish demand - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "HINDUNILVR.NS",
+      "title": "HUL faces margin pressure as crude prices surge and input costs rise - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "OBEROIRLTY.NS",
+      "title": "Nifty Realty index jumps 3%, rallies 14% in November; Sobha, Brigade, Godrej Properties lead gains – Check brokerage view - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "BOSCHLTD.NS",
+      "title": "Tata Motors PV rises 3% on Jan sales nos; intl biz sales jumps 251% YoY - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "BOSCHLTD.NS",
+      "title": "JBM Auto soars 10% on heavy volume; here's why the stock is buzzing - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "SBILIFE.NS",
+      "title": "Insurance stocks: HDFC Life, ICICI Prudential Life shares plunge 7% as IRDAI commission proposals rattle insurers - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "SBILIFE.NS",
+      "title": "Life insurers' new business premium jumps 39% in April on GST boost - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "SBILIFE.NS",
+      "title": "It's sell or shrink as public sector banks forage for growth capital - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Welspun Q3FY26 profit nearly wiped out due to US tariff slowdown - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "MANKIND.NS",
+      "title": "M&M share price up 8% in 3 days; analysts upbeat on growth, see 49% upside - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 211,
-    "prompt_tokens": 31289,
-    "completion_tokens": 9568,
-    "runs": 55
+    "calls": 215,
+    "prompt_tokens": 31911,
+    "completion_tokens": 9766,
+    "runs": 56
   },
   "run_history": [
     {
@@ -6249,6 +6392,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-05",
+      "portfolio_value": 104621.49,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25648.5,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -6262,11 +6419,9 @@
       ]
     },
     "news": {
-      "ok": 17,
-      "failed": 3,
+      "ok": 19,
+      "failed": 1,
       "items": [
-        "SBILIFE.NS (no Google News headlines)",
-        "BOSCHLTD.NS (no Google News headlines)",
         "ACUTAAS.NS (no Google News headlines)"
       ]
     },
