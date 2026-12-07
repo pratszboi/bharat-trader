@@ -3736,10 +3736,10 @@
       "title": "Goodluck India share price rallies 8% ahead of 2:1 bonus issue ex-date - Business Standard",
       "category": "corporate_action",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.45,
+      "car_5d": -2.26,
+      "car_20d": 4.33
     },
     {
       "date": "2026-11-04",
@@ -3747,10 +3747,10 @@
       "title": "Why UltraTech Cement is near its 52-week low despite 25.2% profit growth - The Financial Express",
       "category": "general",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.27,
+      "car_5d": -1.18,
+      "car_20d": -6.81
     },
     {
       "date": "2026-11-04",
@@ -3758,10 +3758,10 @@
       "title": "Rs 4 lakh crore loss! Why India's storied consumer stocks are languishing near the bottom in 2026 - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.5,
+      "car_5d": -3.97,
+      "car_20d": -2.59
     },
     {
       "date": "2026-11-04",
@@ -3769,10 +3769,10 @@
       "title": "HUL faces margin pressure as crude prices surge and input costs rise - Livemint",
       "category": "general",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.5,
+      "car_5d": -3.97,
+      "car_20d": -2.59
     },
     {
       "date": "2026-11-05",
@@ -5610,13 +5610,167 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "DIVISLAB.NS",
+      "title": "Granules India Q3FY25 results: Net profit drops 6% to Rs 118 crore - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MAHABANK.NS",
+      "title": "RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2% - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MAHABANK.NS",
+      "title": "Nifty Bank jumps 1% as solid FX inflows spur liquidity, credit growth hopes - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MAHABANK.NS",
+      "title": "Kanohar Electricals soars 20%; stock up 79% from IPO price in three weeks - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "ACUTAAS.NS",
+      "title": "Stocks To Watch Today: IRCTC, Indian Oil, Coal India, Asian Paints, IDFC First Bank, Poonawalla Fincorp, JK Cement & More - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "GLAXO.NS",
+      "title": "Alembic Pharma jumps 4% on US FDA approves anti-seizure drug worth $163 million - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "HDFCBANK.NS",
+      "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
+      "category": "regulatory",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "ICICIBANK.NS",
+      "title": "RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2% - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Belrise Industries Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Amara Raja Energy & Mobility Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Motherson Sumi Wiring India Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Gabriel India Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Craftsman Automation Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BELRISE.NS",
+      "title": "Sona BLW Precision Forgings Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 215,
-    "prompt_tokens": 31911,
-    "completion_tokens": 9766,
-    "runs": 56
+    "calls": 219,
+    "prompt_tokens": 32537,
+    "completion_tokens": 9966,
+    "runs": 57
   },
   "run_history": [
     {
@@ -6406,6 +6560,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-08",
+      "portfolio_value": 105080.29,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.44,
+      "nifty": 25698.9,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -6422,7 +6590,7 @@
       "ok": 19,
       "failed": 1,
       "items": [
-        "ACUTAAS.NS (no Google News headlines)"
+        "VIJAYA.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
