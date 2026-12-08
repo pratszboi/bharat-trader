@@ -3780,10 +3780,10 @@
       "title": "Dividend stocks: Coal India, TCS, HUDCO, HCL Tech, GAIL among top 10 dividend paying stocks - Check yield, annual return",
       "category": "corporate_action",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.35,
+      "car_5d": -6.15,
+      "car_20d": 0.05
     },
     {
       "date": "2026-11-05",
@@ -3791,10 +3791,10 @@
       "title": "Indian exchanges need to diversify revenue beyond trading for next growth phase: Kotak",
       "category": "general",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.77,
+      "car_5d": 2.14,
+      "car_20d": 6.22
     },
     {
       "date": "2026-11-05",
@@ -3802,10 +3802,10 @@
       "title": "Laurus Labs falls 6% despite strong Q4 results: Here's what brokerages say - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.23,
+      "car_5d": 0.89,
+      "car_20d": 11.71
     },
     {
       "date": "2026-11-05",
@@ -3813,10 +3813,10 @@
       "title": "Auto stocks: Nomura sees October growth led by EVs, SUVs and scooters; M&M, Ather and TVS outperform - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.68,
+      "car_5d": -2.07,
+      "car_20d": 1.32
     },
     {
       "date": "2026-11-06",
@@ -5764,13 +5764,156 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "KOTAKBANK.NS",
+      "title": "RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2% - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "ICICIBANK.NS",
+      "title": "NSE and BSE grant approval to ICICI Bank for delisting ICICI Securities shares - Moneycontrol.com",
+      "category": "corporate_action",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "TORNTPHARM.NS",
+      "title": "Waaree Energies up 3% on order win, strategic green hydrogen expansion - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "TORNTPHARM.NS",
+      "title": "Torrent Pharma Q4 FY26 results: Revenue jumps 42% YoY, profit at Rs 389 crore, dividend announced - The Financial Express",
+      "category": "earnings",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Craftsman Automation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Sona BLW Precision Forgings Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Gabriel India Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "IST Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Amara Raja Energy & Mobility Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Motherson Sumi Wiring India Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "ADANIPORTS.NS",
+      "title": "Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "ADANIPORTS.NS",
+      "title": "Adani Ports looks to acquisitions as growth pace moderates",
+      "category": "corporate_action",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "MANKIND.NS",
+      "title": "Symbiotec Pharmalab Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 219,
-    "prompt_tokens": 32537,
-    "completion_tokens": 9966,
-    "runs": 57
+    "calls": 223,
+    "prompt_tokens": 33183,
+    "completion_tokens": 10151,
+    "runs": 58
   },
   "run_history": [
     {
@@ -6574,6 +6717,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-09",
+      "portfolio_value": 105364.29,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.27,
+      "nifty": 25921.2,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -6587,10 +6744,13 @@
       ]
     },
     "news": {
-      "ok": 19,
-      "failed": 1,
+      "ok": 16,
+      "failed": 4,
       "items": [
-        "VIJAYA.NS (no Google News headlines)"
+        "VIJAYA.NS (no Google News headlines)",
+        "URBANCO.NS (no Google News headlines)",
+        "NEULANDLAB.NS (no Google News headlines)",
+        "BELRISE.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
