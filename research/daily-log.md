@@ -2791,3 +2791,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-10
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹105,181 | Day P&L: -0.17% | Cash: ₹21,939
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +82 | BUY | +58 | +100 | +86 | +100 | +85 |
+| 2 | ABDL.NS | FMCG | +76 | BUY | +86 | +100 | +2 | +100 | +100 |
+| 3 | AUROPHARMA.NS | Pharma | +74 | BUY | +89 | +96 | +40 | +100 | +50 |
+| 4 | ACUTAAS.NS | Pharma | +62 | BUY | +55 | +100 | +76 | +100 | +0 |
+| 5 | MAXHEALTH.NS | Pharma | +59 | BUY | +90 | +100 | +11 | +100 | +0 |
+| 6 | BELRISE.NS | Auto | +58 | BUY | +88 | +100 | +1 | +100 | +5 |
+| 7 | MCX.NS | Financials | +57 | BUY | +90 | +100 | +75 | +0 | +0 |
+| 8 | ICICIBANK.NS | Financials | +56 | BUY | +64 | +100 | +80 | +50 | -11 |
+| 9 | VIJAYA.NS | Pharma | +54 | BUY | +90 | +100 | +61 | +0 | +0 |
+| 10 | TECHM.NS | IT | +54 | BUY | +87 | +100 | +64 | +0 | +0 |
+| 11 | GLAXO.NS | Pharma | +53 | BUY | +87 | +100 | +61 | +0 | +0 |
+| 12 | CRAFTSMAN.NS | Auto | +50 | BUY | +89 | +100 | +18 | +100 | -52 |
+| 13 | AEGISVOPAK.NS | Energy | +48 | BUY | +87 | +100 | +5 | +0 | +31 |
+| 14 | BLUESTARCO.NS | Consumer Durables | +44 | BUY | +87 | +100 | +18 | +0 | +0 |
+| 15 | OBEROIRLTY.NS | Realty | +44 | BUY | +88 | +100 | +24 | +33 | -37 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,295 (+10.0%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,666 (+17.0%)
+- ADANIPORTS.NS: 10 @ ₹1,867 → ₹1,907 (+2.2%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,443 (+6.8%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹12,705 (+14.7%)
+
+### Data & API health
+  ✗ yfinance: ok=520 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=14 failed=6 — failed: MCX.NS (no Google News headlines), VIJAYA.NS (no Google News headlines), URBANCO.NS (no Google News headlines), ASTERDM.NS (no Google News headlines), TECHM.NS (no Google News headlines) +1 more
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~828 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

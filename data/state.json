@@ -3824,10 +3824,10 @@
       "title": "Tata Steel shares jump 2% to fresh record high: What's driving the gains? - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.8,
+      "car_5d": -2.7,
+      "car_20d": -3.9
     },
     {
       "date": "2026-11-06",
@@ -3835,10 +3835,10 @@
       "title": "Tata Steel, JSW Steel, Jindal Steel, Lloyds Metals get Nomura's bullish call - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.8,
+      "car_5d": -2.7,
+      "car_20d": -3.9
     },
     {
       "date": "2026-11-06",
@@ -3846,10 +3846,10 @@
       "title": "Tata Steel vs JSW Steel vs NMDC: Which metal stock is JP Morgan bullish on? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.8,
+      "car_5d": -2.7,
+      "car_20d": -3.9
     },
     {
       "date": "2026-11-06",
@@ -3857,10 +3857,10 @@
       "title": "Nomura remains bullish on steel stocks as HRC hits four-year high; retains 'Buy' on Tata Steel, JSW Steel,... - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.8,
+      "car_5d": -2.7,
+      "car_20d": -3.9
     },
     {
       "date": "2026-11-06",
@@ -3868,10 +3868,10 @@
       "title": "Metal stocks surge: Jindal Steel, SAIL, JSW Steel, Nalco rally up to 4% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.8,
+      "car_5d": -2.7,
+      "car_20d": -3.9
     },
     {
       "date": "2026-11-06",
@@ -3879,10 +3879,10 @@
       "title": "Cipla rises 2.7% after USFDA approval for generic Advair; Nomura sees sales upside - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.57,
+      "car_5d": -2.21,
+      "car_20d": 2.61
     },
     {
       "date": "2026-11-06",
@@ -3890,10 +3890,10 @@
       "title": "Q2 Results Highlights: Hindalco Q2 profit zooms, Voltas up 51%, Aster DM, Gland Pharma surge 58%, Siemens grows 5%; Bosch, Coromandel, Honasa profit down",
       "category": "earnings",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.33,
+      "car_5d": -4.8,
+      "car_20d": 7.77
     },
     {
       "date": "2026-11-06",
@@ -3901,10 +3901,10 @@
       "title": "Textile, garment stocks in demand; Kitex, Trident, Gokaldas rally up to 18% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 4.46,
+      "car_5d": 0.96,
+      "car_20d": 15.47
     },
     {
       "date": "2026-11-10",
@@ -5907,13 +5907,57 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "BELRISE.NS",
+      "title": "Motherson Sumi Wiring India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Samvardhana Motherson International Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Motherson Sumi Wiring India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "WELSPUNLIV.NS",
+      "title": "Welspun Living up 110% YTD; MOFSL bets on capex-led growth, sees 18% upside - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 223,
-    "prompt_tokens": 33183,
-    "completion_tokens": 10151,
-    "runs": 58
+    "calls": 227,
+    "prompt_tokens": 33841,
+    "completion_tokens": 10321,
+    "runs": 59
   },
   "run_history": [
     {
@@ -6731,6 +6775,20 @@
       "universe": 500,
       "stage1": 496,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-10",
+      "portfolio_value": 105180.89,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.17,
+      "nifty": 25935.35,
+      "universe": 500,
+      "stage1": 496,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -6744,13 +6802,15 @@
       ]
     },
     "news": {
-      "ok": 16,
-      "failed": 4,
+      "ok": 14,
+      "failed": 6,
       "items": [
+        "MCX.NS (no Google News headlines)",
         "VIJAYA.NS (no Google News headlines)",
         "URBANCO.NS (no Google News headlines)",
-        "NEULANDLAB.NS (no Google News headlines)",
-        "BELRISE.NS (no Google News headlines)"
+        "ASTERDM.NS (no Google News headlines)",
+        "TECHM.NS (no Google News headlines)",
+        "BLUESTARCO.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
