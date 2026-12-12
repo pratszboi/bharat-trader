@@ -5984,13 +5984,46 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "MCX.NS",
+      "title": "National Stock Exchange Of India Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "MCX.NS",
+      "title": "Behind The Decline: Why BSE, MCX Shares Are Losing Steam? - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "ICICIBANK.NS",
+      "title": "SBI to ICICI Bank: Motilal Oswal picks 4 bank stocks as FCNR inflows surge to record highs - The Financial Express",
+      "category": "regulatory",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 231,
-    "prompt_tokens": 34488,
-    "completion_tokens": 10504,
-    "runs": 60
+    "calls": 235,
+    "prompt_tokens": 35138,
+    "completion_tokens": 10701,
+    "runs": 61
   },
   "run_history": [
     {
@@ -6836,12 +6869,26 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-12",
+      "portfolio_value": 104790.49,
+      "cash": 21939.49,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25921.8,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 519,
+      "ok": 520,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -6850,12 +6897,13 @@
     },
     "news": {
       "ok": 15,
-      "failed": 4,
+      "failed": 5,
       "items": [
         "HCLTECH.NS (no Google News headlines)",
         "VIJAYA.NS (no Google News headlines)",
         "TECHM.NS (no Google News headlines)",
-        "URBANCO.NS (no Google News headlines)"
+        "URBANCO.NS (no Google News headlines)",
+        "LTTS.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
