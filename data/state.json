@@ -1,5 +1,5 @@
 {
-  "cash": 21939.49,
+  "cash": 26913.23,
   "positions": {
     "ACUTAAS.NS": {
       "qty": 2,
@@ -11,11 +11,6 @@
       "avg_price": 1424.5,
       "buy_date": "2026-11-03"
     },
-    "ADANIPORTS.NS": {
-      "qty": 10,
-      "avg_price": 1866.9000244140625,
-      "buy_date": "2026-11-03"
-    },
     "ANANDRATHI.NS": {
       "qty": 8,
       "avg_price": 2288.0,
@@ -25,6 +20,11 @@
       "qty": 1,
       "avg_price": 11080.0,
       "buy_date": "2026-11-18"
+    },
+    "CPPLUS.NS": {
+      "qty": 3,
+      "avg_price": 4460.0,
+      "buy_date": "2026-12-15"
     }
   },
   "trades": [
@@ -119,6 +119,27 @@
       "value": 11080.0,
       "costs": 15.2,
       "reason": "score +72 (LLM:HOLD 0.62)"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "ADANIPORTS.NS",
+      "side": "SELL",
+      "qty": 10,
+      "price": 1841.3,
+      "value": 18413.0,
+      "costs": 40.91,
+      "pnl": -296.91,
+      "reason": "Chandelier stop 1851 hit"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CPPLUS.NS",
+      "side": "BUY",
+      "qty": 3,
+      "price": 4460.0,
+      "value": 13380.0,
+      "costs": 18.35,
+      "reason": "score +83 (LLM:HOLD 0.55)"
     }
   ],
   "events": [
@@ -4011,10 +4032,10 @@
       "title": "Tata Capital growth outlook stays positive despite near-term headwinds - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.65,
+      "car_5d": -5.43,
+      "car_20d": -8.07
     },
     {
       "date": "2026-11-13",
@@ -4022,10 +4043,10 @@
       "title": "Tata Capital primed for strong growth, bank-like returns, says IIFL Capital - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.65,
+      "car_5d": -5.43,
+      "car_20d": -8.07
     },
     {
       "date": "2026-11-13",
@@ -4033,10 +4054,10 @@
       "title": "Tata Capital shares fall even as Emkay sees growth, asset quality on track - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.65,
+      "car_5d": -5.43,
+      "car_20d": -8.07
     },
     {
       "date": "2026-11-13",
@@ -4044,10 +4065,10 @@
       "title": "Marico sees Q1 revenue growth in early 20% range on broad-based demand - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.93,
+      "car_5d": -0.72,
+      "car_20d": 1.31
     },
     {
       "date": "2026-11-13",
@@ -4055,10 +4076,10 @@
       "title": "Bharti Airtel shares jump 3% after Q2 net profit rises 31% YoY. What are brokerages saying? - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.67,
+      "car_5d": 0.03,
+      "car_20d": -7.24
     },
     {
       "date": "2026-11-13",
@@ -4066,10 +4087,10 @@
       "title": "Finance Ministry makes EVs default choice for govt staff car purchases - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.4,
+      "car_5d": 3.75,
+      "car_20d": 2.63
     },
     {
       "date": "2026-11-13",
@@ -4077,10 +4098,10 @@
       "title": "Mahindra & Mahindra shares gain 3% after Q2 profit jumps 25% to Rs 4,588 crore, revenue grows 25% - The Economic Times",
       "category": "earnings",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.4,
+      "car_5d": 3.75,
+      "car_20d": 2.63
     },
     {
       "date": "2026-11-17",
@@ -6017,13 +6038,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "HAL.NS",
+      "title": "BEL, HAL, Garden Reach, L&T: Why Rs 2.38 trillion defence deal approval can be a gamechanger - The Financial Express",
+      "category": "regulatory",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "TATACOMM.NS",
+      "title": "Airtel, Voda Idea rally up to 3%; here's why telecom stocks are in demand - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "TECHM.NS",
+      "title": "Tech Mahindra hits 52-week high as stock extends rally",
+      "category": "general",
+      "source": "thehindubusinessline.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Uno Minda Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "JBM Auto Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Bosch Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "GNA Axles Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "MEDANTA.NS",
+      "title": "SeQuent–Viyash merger clears key hurdle with Stock Exchange approvals - The Financial Express",
+      "category": "corporate_action",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 235,
-    "prompt_tokens": 35138,
-    "completion_tokens": 10701,
-    "runs": 61
+    "calls": 239,
+    "prompt_tokens": 35773,
+    "completion_tokens": 10895,
+    "runs": 62
   },
   "run_history": [
     {
@@ -6883,6 +6992,20 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-15",
+      "portfolio_value": 104431.23,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 2,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.29,
+      "nifty": 25996.55,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -6896,14 +7019,13 @@
       ]
     },
     "news": {
-      "ok": 15,
-      "failed": 5,
+      "ok": 16,
+      "failed": 4,
       "items": [
         "HCLTECH.NS (no Google News headlines)",
-        "VIJAYA.NS (no Google News headlines)",
         "TECHM.NS (no Google News headlines)",
         "URBANCO.NS (no Google News headlines)",
-        "LTTS.NS (no Google News headlines)"
+        "NH.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {

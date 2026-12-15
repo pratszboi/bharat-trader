@@ -2941,3 +2941,54 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-15
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹104,431 | Day P&L: -0.29% | Cash: ₹26,913
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | CPPLUS.NS | Industrials | +83 | BUY | +85 | +100 | +38 | +100 | +100 |
+| 2 | MAHABANK.NS | Financials | +76 | BUY | +88 | +100 | +100 | +100 | +0 |
+| 3 | DIVISLAB.NS | Pharma | +76 | BUY | +39 | +100 | +86 | +100 | +85 |
+| 4 | ACUTAAS.NS | Pharma | +65 | BUY | +66 | +100 | +76 | +100 | +0 |
+| 5 | HAL.NS | Industrials | +65 | BUY | +88 | +100 | +94 | +100 | -52 |
+| 6 | AEGISLOG.NS | Energy | +62 | BUY | +85 | +96 | +40 | +100 | -2 |
+| 7 | 360ONE.NS | Financials | +61 | BUY | +86 | +100 | +25 | +100 | +0 |
+| 8 | TATACOMM.NS | Telecom | +59 | BUY | +89 | +96 | +14 | +100 | +0 |
+| 9 | ICICIBANK.NS | Financials | +58 | BUY | +63 | +100 | +80 | +71 | -11 |
+| 10 | HCLTECH.NS | IT | +54 | BUY | +90 | +100 | +60 | +0 | +0 |
+| 11 | TECHM.NS | IT | +54 | BUY | +90 | +100 | +64 | +100 | -81 |
+| 12 | CRAFTSMAN.NS | Auto | +51 | BUY | +90 | +100 | +24 | +100 | -52 |
+| 13 | SRF.NS | Chemicals | +51 | BUY | +90 | +100 | +43 | +0 | +0 |
+| 14 | ANANDRATHI.NS | Financials | +50 | BUY | +62 | +100 | +40 | +100 | -33 |
+| 15 | NH.NS | Pharma | +47 | BUY | +83 | +100 | +37 | +0 | +0 |
+
+### Trades executed
+- 2026-12-15: SELL 10 ADANIPORTS.NS @ ₹1,841 — Chandelier stop 1851 hit
+- 2026-12-15: BUY 3 CPPLUS.NS @ ₹4,460 — score +83 (LLM:HOLD 0.55)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,215 (+8.0%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,674 (+17.5%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,429 (+6.2%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹12,842 (+15.9%)
+- CPPLUS.NS: 3 @ ₹4,460 → ₹4,460 (+0.0%)
+
+### Data & API health
+  ✗ yfinance: ok=520 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=16 failed=4 — failed: HCLTECH.NS (no Google News headlines), TECHM.NS (no Google News headlines), URBANCO.NS (no Google News headlines), NH.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~829 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---
