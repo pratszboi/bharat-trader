@@ -3042,3 +3042,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-17
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹104,157 | Day P&L: +0.46% | Cash: ₹26,913
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | CPPLUS.NS | Industrials | +83 | BUY | +84 | +100 | +38 | +100 | +100 |
+| 2 | MAHABANK.NS | Financials | +76 | BUY | +88 | +100 | +100 | +100 | +0 |
+| 3 | DIVISLAB.NS | Pharma | +76 | BUY | +40 | +100 | +86 | +100 | +85 |
+| 4 | AUROPHARMA.NS | Pharma | +71 | BUY | +88 | +96 | +40 | +100 | +36 |
+| 5 | ACUTAAS.NS | Pharma | +65 | BUY | +66 | +100 | +76 | +100 | +0 |
+| 6 | ENRIN.NS | Industrials | +65 | BUY | +83 | +100 | +49 | +100 | +0 |
+| 7 | ICICIBANK.NS | Financials | +62 | BUY | +60 | +100 | +80 | +100 | -11 |
+| 8 | 360ONE.NS | Financials | +60 | BUY | +85 | +100 | +25 | +100 | +0 |
+| 9 | TORNTPHARM.NS | Pharma | +59 | BUY | +90 | +100 | +10 | +100 | +0 |
+| 10 | TATACOMM.NS | Telecom | +59 | BUY | +89 | +96 | +14 | +100 | +0 |
+| 11 | HCLTECH.NS | IT | +54 | BUY | +90 | +100 | +60 | +0 | +0 |
+| 12 | TECHM.NS | IT | +53 | BUY | +88 | +100 | +64 | +100 | -81 |
+| 13 | AEGISVOPAK.NS | Energy | +52 | BUY | +84 | +100 | +5 | +33 | +31 |
+| 14 | CRAFTSMAN.NS | Auto | +51 | BUY | +90 | +100 | +24 | +100 | -52 |
+| 15 | SRF.NS | Chemicals | +51 | BUY | +90 | +100 | +44 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,190 (+7.3%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,668 (+17.1%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,414 (+5.5%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹12,920 (+16.6%)
+- CPPLUS.NS: 3 @ ₹4,460 → ₹4,428 (-0.7%)
+
+### Data & API health
+  ✗ yfinance: ok=519 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=14 failed=5 — failed: HCLTECH.NS (no Google News headlines), URBANCO.NS (no Google News headlines), TECHM.NS (no Google News headlines), NH.NS (no Google News headlines), ANANDRATHI.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~824 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---
