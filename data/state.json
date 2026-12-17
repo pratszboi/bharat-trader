@@ -4109,10 +4109,10 @@
       "title": "Eicher Motors shares vroom like its Bullet, stock price jumps over 3%; what brokerages say post Q2; Buy or avoid? Target",
       "category": "earnings",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.01,
+      "car_5d": 4.79,
+      "car_20d": 6.59
     },
     {
       "date": "2026-11-17",
@@ -4120,10 +4120,10 @@
       "title": "$51 billion capex, 23% earnings growth: Adani Ports, Adani Green to Energy; Jefferies sees up to 44% upside in 6 stocks",
       "category": "earnings",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.12,
+      "car_5d": -1.22,
+      "car_20d": -5.26
     },
     {
       "date": "2026-11-17",
@@ -4131,10 +4131,10 @@
       "title": "M&M shares jump 4%, extend post-Q2 rally as brokerages remain bullish on auto growth despite tractor... - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.55,
+      "car_5d": 1.55,
+      "car_20d": 1.55
     },
     {
       "date": "2026-11-17",
@@ -4142,10 +4142,10 @@
       "title": "Tata Motors PV posts Rs 5,531-crore net loss in Q2 as JLR restructuring costs bite - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.55,
+      "car_5d": 1.55,
+      "car_20d": 1.55
     },
     {
       "date": "2026-11-17",
@@ -4153,10 +4153,10 @@
       "title": "Maruti vs M&M vs Hyundai vs Tata Motors PV: Which stock offers growth at a better price? - The Financial Express",
       "category": "general",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.55,
+      "car_5d": 1.55,
+      "car_20d": 1.55
     },
     {
       "date": "2026-11-18",
@@ -4164,10 +4164,10 @@
       "title": "Divi's Labs slips 3% on margin worries; analysts positive on growth outlook - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.03,
+      "car_5d": 2.66,
+      "car_20d": 13.54
     },
     {
       "date": "2026-11-18",
@@ -4175,10 +4175,10 @@
       "title": "Morgan Stanley bullish on JSW Steel with 'Overweight' call, sees 18% upside - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.45,
+      "car_5d": -3.58,
+      "car_20d": -1.98
     },
     {
       "date": "2026-11-18",
@@ -4186,10 +4186,10 @@
       "title": "Will rising steel prices lift steel stocks? Key growth drivers and input cost risks investors should watch - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.45,
+      "car_5d": -3.58,
+      "car_20d": -1.98
     },
     {
       "date": "2026-11-18",
@@ -4197,10 +4197,10 @@
       "title": "Titan stock crashes over 4% as Q2 jewellery growth misses some estimates; brokerages retain bullish calls - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.02,
+      "car_5d": -2.97,
+      "car_20d": -0.71
     },
     {
       "date": "2026-11-18",
@@ -4208,10 +4208,10 @@
       "title": "Titan shares gain 2% after Q2 results; brokerages remain largely bullish - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.02,
+      "car_5d": -2.97,
+      "car_20d": -0.71
     },
     {
       "date": "2026-11-18",
@@ -4219,10 +4219,10 @@
       "title": "Kalyan, Titan, other Jewellery stocks rally up to 5% on Dhanteras 2026. How is yellow metal placed this fe - The Economic Times",
       "category": "general",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.02,
+      "car_5d": -2.97,
+      "car_20d": -0.71
     },
     {
       "date": "2026-11-18",
@@ -4230,10 +4230,10 @@
       "title": "Titan Q3 Results: Profit rises 16.5% to Rs 1053 crore, revenue up 22% supported by festive season - The Financial Express",
       "category": "earnings",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.02,
+      "car_5d": -2.97,
+      "car_20d": -0.71
     },
     {
       "date": "2026-11-18",
@@ -4241,10 +4241,10 @@
       "title": "Sai Life soars 25% in 5 weeks, hits record high in weak market; here's why - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.12,
+      "car_5d": -1.23,
+      "car_20d": 18.92
     },
     {
       "date": "2026-11-18",
@@ -4252,10 +4252,10 @@
       "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.12,
+      "car_5d": -1.23,
+      "car_20d": 18.92
     },
     {
       "date": "2026-11-18",
@@ -4263,10 +4263,10 @@
       "title": "India's stock market premium faces test from slower growth, tight rates: UBS - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.66,
+      "car_5d": -2.0,
+      "car_20d": 1.92
     },
     {
       "date": "2026-11-18",
@@ -4274,10 +4274,10 @@
       "title": "Jefferies calls Uno Minda a growth amplifier; initiates coverage with 'Buy' - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.04,
+      "car_5d": -1.14,
+      "car_20d": 1.53
     },
     {
       "date": "2026-11-18",
@@ -4285,10 +4285,10 @@
       "title": "Bajaj Finance's 5% crash erodes ₹33K cr from m-cap. What's behind the fall? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.23,
+      "car_5d": -2.24,
+      "car_20d": -3.66
     },
     {
       "date": "2026-11-18",
@@ -4296,10 +4296,10 @@
       "title": "India's Bajaj Finance says cenbank lifts ban on lending products - Reuters",
       "category": "regulatory",
       "source": "Reuters",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.23,
+      "car_5d": -2.24,
+      "car_20d": -3.66
     },
     {
       "date": "2026-11-18",
@@ -4307,10 +4307,10 @@
       "title": "Stock Picks Today: SBI, BEL, NSE, Tata Motors PV, Paytm, And More On Brokerages' Radar - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.23,
+      "car_5d": -2.24,
+      "car_20d": -3.66
     },
     {
       "date": "2026-11-18",
@@ -4318,10 +4318,10 @@
       "title": "Divi's Labs slips 3% on margin worries; analysts positive on growth outlook - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.85,
+      "car_5d": 5.26,
+      "car_20d": 16.48
     },
     {
       "date": "2026-11-19",
@@ -6423,13 +6423,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "ICICIBANK.NS",
+      "title": "Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?",
+      "category": "regulatory",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "AEGISVOPAK.NS",
+      "title": "Sindhu Trade Links Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "POONAWALLA.NS",
+      "title": "Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "CIPLA.NS",
+      "title": "Cipla rallies 4% on US FDA approval to market Lanreotide injection - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "CIPLA.NS",
+      "title": "Nifty Pharma jumps nearly 2%; Dr Reddy's, Sun Pharma and Cipla lead gains, dominate Nifty gainers... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "CIPLA.NS",
+      "title": "Cipla stock crashes over 3% as brokerages cut targets on Lanreotide disruption, FY27 risks - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 247,
-    "prompt_tokens": 37045,
-    "completion_tokens": 11263,
-    "runs": 64
+    "calls": 251,
+    "prompt_tokens": 37689,
+    "completion_tokens": 11456,
+    "runs": 65
   },
   "run_history": [
     {
@@ -7331,12 +7397,26 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-17",
+      "portfolio_value": 104580.33,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.41,
+      "nifty": 25660.25,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 519,
+      "ok": 520,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -7344,14 +7424,11 @@
       ]
     },
     "news": {
-      "ok": 14,
-      "failed": 5,
+      "ok": 18,
+      "failed": 2,
       "items": [
-        "HCLTECH.NS (no Google News headlines)",
-        "URBANCO.NS (no Google News headlines)",
-        "TECHM.NS (no Google News headlines)",
-        "NH.NS (no Google News headlines)",
-        "ANANDRATHI.NS (no Google News headlines)"
+        "TATACOMM.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
