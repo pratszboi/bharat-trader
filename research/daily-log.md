@@ -3142,3 +3142,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-18
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹104,611 | Day P&L: +0.03% | Cash: ₹26,913
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +85 | BUY | +70 | +100 | +86 | +100 | +85 |
+| 2 | HAL.NS | Industrials | +65 | BUY | +90 | +100 | +94 | +100 | -52 |
+| 3 | NEULANDLAB.NS | Pharma | +65 | BUY | +85 | +100 | +46 | +100 | +0 |
+| 4 | ACUTAAS.NS | Pharma | +64 | BUY | +64 | +100 | +76 | +100 | +0 |
+| 5 | ENRIN.NS | Industrials | +64 | BUY | +80 | +100 | +49 | +100 | +0 |
+| 6 | MSUMI.NS | Auto | +62 | BUY | +90 | +82 | +38 | +100 | +0 |
+| 7 | TORNTPHARM.NS | Pharma | +60 | BUY | +90 | +100 | +13 | +100 | +0 |
+| 8 | ICICIBANK.NS | Financials | +59 | BUY | +50 | +100 | +80 | +100 | -11 |
+| 9 | KPRMILL.NS | Textiles | +57 | BUY | +80 | +100 | +13 | +100 | +0 |
+| 10 | FORTIS.NS | Pharma | +53 | BUY | +86 | +100 | -14 | +100 | +0 |
+| 11 | POONAWALLA.NS | Financials | +51 | BUY | +83 | +96 | +15 | +60 | +0 |
+| 12 | CRAFTSMAN.NS | Auto | +51 | BUY | +89 | +100 | +24 | +100 | -52 |
+| 13 | CHALET.NS | Services | +51 | BUY | +79 | +100 | +60 | +0 | +0 |
+| 14 | ANANDRATHI.NS | Financials | +48 | BUY | +50 | +100 | +40 | +100 | -23 |
+| 15 | CAMS.NS | Financials | +47 | BUY | +82 | +96 | +40 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,254 (+9.0%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,636 (+14.9%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,540 (+11.0%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹12,655 (+14.2%)
+- CPPLUS.NS: 3 @ ₹4,460 → ₹4,436 (-0.5%)
+
+### Data & API health
+  ✗ yfinance: ok=520 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=17 failed=3 — failed: CAMS.NS (no Google News headlines), COFORGE.NS (no Google News headlines), CPPLUS.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~823 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

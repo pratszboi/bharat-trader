@@ -4329,10 +4329,10 @@
       "title": "IFC gets approval from RBI to raise stake in Federal Bank to 9.7% - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.35,
+      "car_5d": -1.6,
+      "car_20d": -6.74
     },
     {
       "date": "2026-11-19",
@@ -4340,10 +4340,10 @@
       "title": "Titan stock rises over 3.5%, top Nifty gainer after strong Q1 update; brokerages bullish, check target prices - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.82,
+      "car_5d": -0.89,
+      "car_20d": -1.64
     },
     {
       "date": "2026-11-19",
@@ -4351,10 +4351,10 @@
       "title": "Bharti Hexacom share price jumps 6% as Q3 net profit rises 82% YoY - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.43,
+      "car_5d": 0.63,
+      "car_20d": 17.27
     },
     {
       "date": "2026-11-19",
@@ -4362,10 +4362,10 @@
       "title": "Reliance, UltraTech, Hyundai Motor shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.9,
+      "car_5d": -0.22,
+      "car_20d": -4.35
     },
     {
       "date": "2026-11-19",
@@ -4373,10 +4373,10 @@
       "title": "Wockhardt stock soars up to 16% as US FDA clears novel antibiotic Zaynich - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.99,
+      "car_5d": -0.68,
+      "car_20d": 7.14
     },
     {
       "date": "2026-11-20",
@@ -6489,13 +6489,145 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "NEULANDLAB.NS",
+      "title": "Stocks To Watch Today: IRCTC, Indian Oil, Coal India, Asian Paints, IDFC First Bank, Poonawalla Fincorp, JK Cement & More - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Milestone Gears Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Motherson Sumi Wiring India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Motherson Sumi Wiring shares surge 12% on stellar 47% Q2 revenue growth; Nomura retains 'Buy' - Moneycontrol.com",
+      "category": "earnings",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Hero Motors Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Motherson Sumi Wiring surges 6% on fixing record date for 1:2 bonus issue - Business Standard",
+      "category": "corporate_action",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MSUMI.NS",
+      "title": "Samvardhana Motherson International Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "KPRMILL.NS",
+      "title": "K P R Mill Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "KPRMILL.NS",
+      "title": "Bangladesh Loses $254 Million In Apparel Orders: Can Gokaldas Exports, Pearl Global And KPR Mill Cash In - NDTV Profit",
+      "category": "regulatory",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "KPRMILL.NS",
+      "title": "Riyaasat Lifestyle Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "KPRMILL.NS",
+      "title": "Vedant Fashions Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Hero Motors Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 251,
-    "prompt_tokens": 37689,
-    "completion_tokens": 11456,
-    "runs": 65
+    "calls": 255,
+    "prompt_tokens": 38325,
+    "completion_tokens": 11643,
+    "runs": 66
   },
   "run_history": [
     {
@@ -7411,6 +7543,20 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-18",
+      "portfolio_value": 104611.03,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.03,
+      "nifty": 25728.55,
+      "universe": 500,
+      "stage1": 493,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -7424,11 +7570,12 @@
       ]
     },
     "news": {
-      "ok": 18,
-      "failed": 2,
+      "ok": 17,
+      "failed": 3,
       "items": [
-        "TATACOMM.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)"
+        "CAMS.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)",
+        "CPPLUS.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
