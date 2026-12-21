@@ -6621,13 +6621,79 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CAMS.NS",
+      "title": "Nifty Capital Market index jumps 2%; Angel One, MOFSL, KFin zoom up to 9% - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "MSUMI.NS",
+      "title": "JTEKT India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "KPRMILL.NS",
+      "title": "Kitex Garments Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Remsons Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Subros Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "HAL.NS",
+      "title": "HAL vs BEL vs BDL vs Mazagon Dock Shipbuilders: Best defence stock to buy? Know experts' views, target price, stop-loss",
+      "category": "general",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 255,
-    "prompt_tokens": 38325,
-    "completion_tokens": 11643,
-    "runs": 66
+    "calls": 259,
+    "prompt_tokens": 38962,
+    "completion_tokens": 11823,
+    "runs": 67
   },
   "run_history": [
     {
@@ -7557,6 +7623,20 @@
       "universe": 500,
       "stage1": 493,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-22",
+      "portfolio_value": 104611.03,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
+      "nifty": 25728.55,
+      "universe": 500,
+      "stage1": 493,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -7570,12 +7650,11 @@
       ]
     },
     "news": {
-      "ok": 17,
-      "failed": 3,
+      "ok": 18,
+      "failed": 2,
       "items": [
-        "CAMS.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)",
-        "CPPLUS.NS (no Google News headlines)"
+        "COROMANDEL.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
