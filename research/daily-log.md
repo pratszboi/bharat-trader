@@ -3292,3 +3292,53 @@ Fallbacks/failures: groq: ok
 Fallbacks/failures: groq: ok
 
 ---
+## 2026-12-23
+
+**Regime:** NORMAL — NIFTY above SMA50, VIX calm
+**Portfolio:** ₹105,018 | Day P&L: +1.08% | Cash: ₹26,913
+
+### Ranked (top 15, stage-2 shortlist)
+
+| # | Ticker | Sector | Score | Label | Tech | LT | Fund | News | Event |
+|---|--------|--------|-------|-------|------|----|------|------|-------|
+| 1 | DIVISLAB.NS | Pharma | +85 | BUY | +70 | +100 | +86 | +100 | +85 |
+| 2 | CPPLUS.NS | Industrials | +76 | BUY | +63 | +100 | +38 | +100 | +100 |
+| 3 | AUROPHARMA.NS | Pharma | +70 | BUY | +85 | +96 | +40 | +100 | +36 |
+| 4 | LAURUSLABS.NS | Pharma | +66 | BUY | +90 | +100 | +61 | +71 | +6 |
+| 5 | MINDACORP.NS | Auto | +64 | BUY | +89 | +96 | +52 | +83 | +0 |
+| 6 | ICICIBANK.NS | Financials | +62 | BUY | +48 | +100 | +74 | +100 | +15 |
+| 7 | ACUTAAS.NS | Pharma | +61 | BUY | +53 | +100 | +76 | +100 | +0 |
+| 8 | ANANDRATHI.NS | Financials | +58 | BUY | +85 | +100 | +34 | +100 | -23 |
+| 9 | POONAWALLA.NS | Financials | +57 | BUY | +86 | +96 | +9 | +100 | +0 |
+| 10 | BSE.NS | Financials | +55 | BUY | +89 | +100 | +69 | +0 | +0 |
+| 11 | LTTS.NS | IT | +55 | BUY | +90 | +100 | +64 | +0 | +0 |
+| 12 | COFORGE.NS | IT | +45 | BUY | +80 | +100 | +30 | +0 | +0 |
+| 13 | MEDANTA.NS | Pharma | +42 | BUY | +83 | +100 | +36 | +100 | -100 |
+| 14 | ASTERDM.NS | Pharma | +42 | BUY | +90 | +100 | -2 | +0 | +0 |
+| 15 | THELEELA.NS | Services | +40 | BUY | +85 | +100 | -4 | +0 | +0 |
+
+### Trades executed
+(none)
+
+### Positions
+- ACUTAAS.NS: 2 @ ₹3,904 → ₹4,525 (+15.9%)
+- ICICIBANK.NS: 14 @ ₹1,424 → ₹1,632 (+14.6%)
+- ANANDRATHI.NS: 8 @ ₹2,288 → ₹2,502 (+9.4%)
+- DIVISLAB.NS: 1 @ ₹11,080 → ₹12,887 (+16.3%)
+- CPPLUS.NS: 3 @ ₹4,460 → ₹4,434 (-0.6%)
+
+### Data & API health
+  ✗ yfinance: ok=519 failed=2 — failed: DUMMYHEG.NS (no price data (10y)), DUMMYHEG.NS (insufficient history for stage 1)
+  ✗ news: ok=15 failed=4 — failed: LTTS.NS (no Google News headlines), URBANCO.NS (no Google News headlines), THELEELA.NS (no Google News headlines), COFORGE.NS (no Google News headlines)
+  ✓ llm_groq: ok=4 failed=0
+  – llm_gemini: ok=0 failed=0
+  – telegram: ok=0 failed=0
+  – email: ok=0 failed=0
+  ✓ news_livemint_markets: ok=1 failed=0
+  ✓ news_businessline_markets: ok=1 failed=0
+  ✓ news_ndtvprofit_latest: ok=1 failed=0
+
+**LLM:** 4/15 calls, ~866 tokens, provider=groq
+Fallbacks/failures: groq: ok
+
+---

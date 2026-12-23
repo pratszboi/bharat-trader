@@ -6720,13 +6720,134 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Symbiotec Pharmalab Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Morepen Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Dr Reddys Laboratories Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Dr Reddy’s Q2 Results: Net profit falls 36% YoY to Rs 913 crore, revenue declines marginally - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MINDACORP.NS",
+      "title": "Mahindra & Mahindra shares gain 3% after Q2 profit jumps 25% to Rs 4,588 crore, revenue grows 25% - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MINDACORP.NS",
+      "title": "Auto stocks rebound up to 1% from early losses as bullish brokerage calls lift sentiment; Maruti Suzuki, ancillaries lead gains - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MINDACORP.NS",
+      "title": "Minda Corp Q2 Results: Net profit jumps 68% to Rs 143 crore on strong revenue growth - The Economic Times",
+      "category": "earnings",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MINDACORP.NS",
+      "title": "Minda Corp: Partnership with Flash Electronics bodes well for EV expansion - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MINDACORP.NS",
+      "title": "India Proprietary Trading Slumps to 4-Year Low on Closing Auction Woes - Bloomberg.com",
+      "category": "general",
+      "source": "Bloomberg.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ICICIBANK.NS",
+      "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
+      "category": "earnings",
+      "source": "livemint.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "POONAWALLA.NS",
+      "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises - The Economic Times",
+      "category": "regulatory",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 263,
-    "prompt_tokens": 39618,
-    "completion_tokens": 11996,
-    "runs": 68
+    "calls": 267,
+    "prompt_tokens": 40274,
+    "completion_tokens": 12206,
+    "runs": 69
   },
   "run_history": [
     {
@@ -7684,6 +7805,20 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-23",
+      "portfolio_value": 105017.63,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 1.08,
+      "nifty": 25526.0,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -7697,10 +7832,13 @@
       ]
     },
     "news": {
-      "ok": 18,
-      "failed": 1,
+      "ok": 15,
+      "failed": 4,
       "items": [
-        "URBANCO.NS (no Google News headlines)"
+        "LTTS.NS (no Google News headlines)",
+        "URBANCO.NS (no Google News headlines)",
+        "THELEELA.NS (no Google News headlines)",
+        "COFORGE.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
