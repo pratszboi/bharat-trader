@@ -4472,10 +4472,10 @@
       "title": "Uno Minda zooms 26% in November, stock nears record high; here's why - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.84,
+      "car_5d": 0.94,
+      "car_20d": -1.32
     },
     {
       "date": "2026-11-24",
@@ -4483,10 +4483,10 @@
       "title": "Uno Minda zooms 18% after deal with Inovance Automotive for e-4W expansion - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.84,
+      "car_5d": 0.94,
+      "car_20d": -1.32
     },
     {
       "date": "2026-11-24",
@@ -4494,10 +4494,10 @@
       "title": "Uno Minda hits record high, up 18% on deal with Chinese company for E-4W expansion - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.84,
+      "car_5d": 0.94,
+      "car_20d": -1.32
     },
     {
       "date": "2026-11-24",
@@ -4505,10 +4505,10 @@
       "title": "Auto stocks rebound up to 1% from early losses as bullish brokerage calls lift sentiment; Maruti Suzuki,... - Moneycontrol.com",
       "category": "general",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.84,
+      "car_5d": 0.94,
+      "car_20d": -1.32
     },
     {
       "date": "2026-11-24",
@@ -4516,10 +4516,10 @@
       "title": "Aditya Birla Capital share price jumps 3.5% on foray into gold loan biz - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.62,
+      "car_5d": -2.44,
+      "car_20d": -3.5
     },
     {
       "date": "2026-11-24",
@@ -4527,10 +4527,10 @@
       "title": "Bajaj Finance's 5% crash erodes ₹33K cr from m-cap. What's behind the fall? - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.62,
+      "car_5d": -2.44,
+      "car_20d": -3.5
     },
     {
       "date": "2026-11-24",
@@ -4538,10 +4538,10 @@
       "title": "Glenmark Pharma share price rises on final USFDA approval for a generic - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.53,
+      "car_5d": 7.69,
+      "car_20d": 23.58
     },
     {
       "date": "2026-11-24",
@@ -4549,10 +4549,10 @@
       "title": "Glenmark Pharma share price rises on US FDA final approval - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.53,
+      "car_5d": 7.69,
+      "car_20d": 23.58
     },
     {
       "date": "2026-11-24",
@@ -4560,10 +4560,10 @@
       "title": "Aegis Logistics Ltd soars 13.83%, Gains for third straight session - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.53,
+      "car_5d": 7.69,
+      "car_20d": 23.58
     },
     {
       "date": "2026-11-24",
@@ -4571,10 +4571,10 @@
       "title": "Stock Market Today: All You Need To Know Before Going Into Trade On October 5 - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.21,
+      "car_5d": -3.54,
+      "car_20d": -2.78
     },
     {
       "date": "2026-11-24",
@@ -4582,10 +4582,10 @@
       "title": "Oil & Gas index surges nearly 3%; HPCL, Oil India, BPCL, IOC rally up to 6% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.42,
+      "car_5d": 1.92,
+      "car_20d": 4.91
     },
     {
       "date": "2026-11-24",
@@ -4593,10 +4593,10 @@
       "title": "Caplin Steriles receives USFDA approval for Foscarnet Sodium Injection - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.36,
+      "car_5d": -4.85,
+      "car_20d": 4.64
     },
     {
       "date": "2026-11-25",
@@ -4604,10 +4604,10 @@
       "title": "Rate-sensitive stocks rise after RBI MPC outcome; Nifty Auto hits record high, Nifty Realty up over 2.5% - Livemint",
       "category": "regulatory",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -3.21,
+      "car_5d": -3.54,
+      "car_20d": -2.78
     },
     {
       "date": "2026-11-25",
@@ -4615,10 +4615,10 @@
       "title": "3 NBFC stocks. Why pay 4.6x book when the fastest profit grower trades at 2.1x? - The Financial Express",
       "category": "general",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.6,
+      "car_5d": -4.24,
+      "car_20d": -6.04
     },
     {
       "date": "2026-11-25",
@@ -4626,10 +4626,10 @@
       "title": "Marico jumps over 4% as strong Q1 update lifts investor sentiment - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.16,
+      "car_5d": -0.51,
+      "car_20d": 3.91
     },
     {
       "date": "2026-11-25",
@@ -4637,10 +4637,10 @@
       "title": "Zydus Wellness zooms 19% on heavy volumes; stock nears record high - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.16,
+      "car_5d": -0.51,
+      "car_20d": 3.91
     },
     {
       "date": "2026-11-25",
@@ -4648,10 +4648,10 @@
       "title": "Marico Q2 results: Net profit up 17% to Rs 360 crore, revenue flat - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.16,
+      "car_5d": -0.51,
+      "car_20d": 3.91
     },
     {
       "date": "2026-11-25",
@@ -4659,10 +4659,10 @@
       "title": "Hero MotoCorp Q4 Preview: Company may report up to 27% growth in profit - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.16,
+      "car_5d": -0.51,
+      "car_20d": 3.91
     },
     {
       "date": "2026-11-25",
@@ -4670,10 +4670,10 @@
       "title": "M&M share price falls 5% on heavy volumes, trade lower for 6th straight day - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.88,
+      "car_5d": -1.74,
+      "car_20d": 1.0
     },
     {
       "date": "2026-11-25",
@@ -4681,10 +4681,10 @@
       "title": "Tata Motors stock rallies 5%; fixes October 14 as record date for demerger - Business Standard",
       "category": "corporate_action",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.88,
+      "car_5d": -1.74,
+      "car_20d": 1.0
     },
     {
       "date": "2026-11-25",
@@ -4692,10 +4692,10 @@
       "title": "Mahindra Last Mile Mobility eyes IPO in 18 months; plans expansion into new products: Chairman",
       "category": "management",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.88,
+      "car_5d": -1.74,
+      "car_20d": 1.0
     },
     {
       "date": "2026-11-25",
@@ -4703,10 +4703,10 @@
       "title": "Glenmark Pharma rises 4% on USFDA final approval - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.53,
+      "car_5d": 7.69,
+      "car_20d": 23.58
     },
     {
       "date": "2026-11-25",
@@ -4714,10 +4714,10 @@
       "title": "HDFC Bank gains 2% on Q1 business update; brokerages decode fine print - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.61,
+      "car_5d": 1.99,
+      "car_20d": 3.36
     },
     {
       "date": "2026-11-25",
@@ -4725,10 +4725,10 @@
       "title": "Nifty Bank index tanks 2%; HDFC Bank, Axis Bank plunge 5% post Q1 results - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.61,
+      "car_5d": 1.99,
+      "car_20d": 3.36
     },
     {
       "date": "2026-11-25",
@@ -4736,10 +4736,10 @@
       "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.61,
+      "car_5d": 1.99,
+      "car_20d": 3.36
     },
     {
       "date": "2026-11-25",
@@ -4747,10 +4747,10 @@
       "title": "HDFC Bank shares, Bank Nifty retreat sharply from record highs",
       "category": "regulatory",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.61,
+      "car_5d": 1.99,
+      "car_20d": 3.36
     },
     {
       "date": "2026-11-26",
@@ -4758,10 +4758,10 @@
       "title": "Nirmal Bang recommends 'Buy' on Bharti Airtel on strong ARPU, 4G/5G growth - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.57,
+      "car_5d": -1.4,
+      "car_20d": -5.4
     },
     {
       "date": "2026-11-26",
@@ -4769,10 +4769,10 @@
       "title": "Top Nifty Bank gainer today: HDFC Bank shares jump 4% as index soars 2%— Should you buy or book profit? Experts advice",
       "category": "regulatory",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.52,
+      "car_5d": 0.91,
+      "car_20d": 2.08
     },
     {
       "date": "2026-11-26",
@@ -4780,10 +4780,10 @@
       "title": "HDFC Bank shares surge 4% as banking stocks stage sharp recovery",
       "category": "regulatory",
       "source": "thehindubusinessline.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.52,
+      "car_5d": 0.91,
+      "car_20d": 2.08
     },
     {
       "date": "2026-11-26",
@@ -4791,10 +4791,10 @@
       "title": "Buy, Sell Or Hold: Samvardhana Motherson, ITC, IRCTC, Hitachi Energy India, Shriram Finance And HDFC Bank — Ask Profit",
       "category": "regulatory",
       "source": "ndtvprofit.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.52,
+      "car_5d": 0.91,
+      "car_20d": 2.08
     },
     {
       "date": "2026-11-26",
@@ -4802,10 +4802,10 @@
       "title": "Mahindra continues to rake in profits as SUV sales surge - Livemint",
       "category": "general",
       "source": "Livemint",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.0,
+      "car_5d": -1.86,
+      "car_20d": 1.03
     },
     {
       "date": "2026-11-26",
@@ -4813,10 +4813,10 @@
       "title": "Glenmark Pharmaceuticals receives USFDA approval for Fluticasone Propionate Nasal Spray USP - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 4.53,
+      "car_5d": 7.91,
+      "car_20d": 22.5
     },
     {
       "date": "2026-11-27",
@@ -6841,13 +6841,101 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "ZYDUSLIFE.NS",
+      "title": "Zydus Lifesciences shares rally over 8% to hit 52-week high on Health Canada nod for Keytruda biosimilar r - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "LAURUSLABS.NS",
+      "title": "Zydus Lifesciences Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "HONASA.NS",
+      "title": "Stock Picks Today: Lupin, Dabur, Niva Bupa, Torrent Power, Lenskart, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "HONASA.NS",
+      "title": "Analysts turn bullish on Asian Paints as demand, margins show fresh colour - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "POONAWALLA.NS",
+      "title": "Shares of NBFCs, MFIs rally up to 15% as RBI reduces risk weight on loans - Business Standard",
+      "category": "regulatory",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "SUNPHARMA.NS",
+      "title": "Sun Pharma share price falls 3% after US FDA conducts inspection in Baska facility. Should you buy, sell or hold? - Livemint",
+      "category": "general",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "SUNPHARMA.NS",
+      "title": "Nifty Pharma jumps nearly 2%; Dr Reddy's, Sun Pharma and Cipla lead gains, dominate Nifty gainers... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "MEDANTA.NS",
+      "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
+      "category": "regulatory",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 267,
-    "prompt_tokens": 40274,
-    "completion_tokens": 12206,
-    "runs": 69
+    "calls": 271,
+    "prompt_tokens": 40950,
+    "completion_tokens": 12386,
+    "runs": 70
   },
   "run_history": [
     {
@@ -7819,12 +7907,26 @@
       "universe": 500,
       "stage1": 494,
       "dry_run": false
+    },
+    {
+      "date": "2026-12-24",
+      "portfolio_value": 104763.63,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.24,
+      "nifty": 25280.4,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
     }
   ],
   "locked_date": null,
   "health": {
     "yfinance": {
-      "ok": 519,
+      "ok": 520,
       "failed": 2,
       "items": [
         "DUMMYHEG.NS (no price data (10y))",
@@ -7832,13 +7934,10 @@
       ]
     },
     "news": {
-      "ok": 15,
-      "failed": 4,
+      "ok": 19,
+      "failed": 1,
       "items": [
-        "LTTS.NS (no Google News headlines)",
-        "URBANCO.NS (no Google News headlines)",
-        "THELEELA.NS (no Google News headlines)",
-        "COFORGE.NS (no Google News headlines)"
+        "URBANCO.NS (no Google News headlines)"
       ]
     },
     "llm_groq": {
