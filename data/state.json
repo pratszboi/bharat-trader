@@ -6929,13 +6929,46 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "HONASA.NS",
+      "title": "Tata Motors, Tata Motors PV gain 3%; rally up to 15% in 1 month; here's why - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "SUNPHARMA.NS",
+      "title": "Sun Pharmaceutical gains 1% on first USFDA approval from Halol plant - Moneycontrol.com",
+      "category": "regulatory",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "MEDANTA.NS",
+      "title": "Emergent Bio's smallpox vaccine gets US approval for mpox - Reuters",
+      "category": "regulatory",
+      "source": "Reuters",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 271,
-    "prompt_tokens": 40950,
-    "completion_tokens": 12386,
-    "runs": 70
+    "calls": 275,
+    "prompt_tokens": 41626,
+    "completion_tokens": 12579,
+    "runs": 71
   },
   "run_history": [
     {
@@ -7917,6 +7950,20 @@
       "trades": 0,
       "llm_calls": 4,
       "day_pnl_pct": -0.24,
+      "nifty": 25280.4,
+      "universe": 500,
+      "stage1": 494,
+      "dry_run": false
+    },
+    {
+      "date": "2026-12-25",
+      "portfolio_value": 104763.63,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": 0.0,
       "nifty": 25280.4,
       "universe": 500,
       "stage1": 494,
