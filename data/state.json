@@ -7226,13 +7226,46 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "MINDACORP.NS",
+      "title": "Jefferies calls Uno Minda a growth amplifier; initiates coverage with 'Buy' - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "ENDURANCE.NS",
+      "title": "Amara Raja Energy & Mobility Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "ENDURANCE.NS",
+      "title": "Bosch Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 283,
-    "prompt_tokens": 42950,
-    "completion_tokens": 12966,
-    "runs": 73
+    "calls": 286,
+    "prompt_tokens": 43389,
+    "completion_tokens": 13066,
+    "runs": 74
   },
   "run_history": [
     {
@@ -8256,6 +8289,20 @@
       "trades": 0,
       "llm_calls": 4,
       "day_pnl_pct": 0.39,
+      "nifty": 25274.85,
+      "universe": 500,
+      "stage1": 493,
+      "dry_run": false
+    },
+    {
+      "date": "2026-12-31",
+      "portfolio_value": 105175.23,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 3,
+      "day_pnl_pct": 0.0,
       "nifty": 25274.85,
       "universe": 500,
       "stage1": 493,
