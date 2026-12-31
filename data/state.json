@@ -5165,10 +5165,10 @@
       "title": "NSE gets RBI approval to launch corporate bond index futures - The Economic Times",
       "category": "regulatory",
       "source": "The Economic Times",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.64,
+      "car_5d": 3.0,
+      "car_20d": -1.37
     },
     {
       "date": "2026-12-01",
@@ -5176,10 +5176,10 @@
       "title": "Marico Q2 update: Double-digit volume growth to boost profit; expects to surpass guidance - The Financial Express",
       "category": "earnings",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.02,
+      "car_5d": -0.13,
+      "car_20d": 1.39
     },
     {
       "date": "2026-12-01",
@@ -5187,10 +5187,10 @@
       "title": "HDFC Bank gains 2% on Q1 business update; brokerages decode fine print - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.46,
+      "car_5d": -1.28,
+      "car_20d": 3.07
     },
     {
       "date": "2026-12-01",
@@ -5198,10 +5198,10 @@
       "title": "M&M Share Price Gains As Analysts See Limited Impact From Tesla's India Foray - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.04,
+      "car_5d": -0.71,
+      "car_20d": 2.59
     },
     {
       "date": "2026-12-01",
@@ -5209,10 +5209,10 @@
       "title": "Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views",
       "category": "general",
       "source": "livemint.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.04,
+      "car_5d": -0.71,
+      "car_20d": 2.59
     },
     {
       "date": "2026-12-01",
@@ -5220,10 +5220,10 @@
       "title": "Oberoi Realty target price cut by brokerages; check Q3 results, outlook - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.79,
+      "car_5d": -1.81,
+      "car_20d": -10.36
     },
     {
       "date": "2026-12-02",
@@ -5231,10 +5231,10 @@
       "title": "Nifty Pharma index rises 2% as Sun Pharma, Lupin receive USFDA approval - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.94,
+      "car_5d": 0.29,
+      "car_20d": 6.46
     },
     {
       "date": "2026-12-02",
@@ -5242,10 +5242,10 @@
       "title": "NSE receives RBI's approval to launch corporate bond index futures - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.85,
+      "car_5d": 4.98,
+      "car_20d": -11.75
     },
     {
       "date": "2026-12-02",
@@ -5253,10 +5253,10 @@
       "title": "Private bank stocks rally up to 4% day ahead of RBI MPC Oct meet outcome - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.85,
+      "car_5d": 4.98,
+      "car_20d": -11.75
     },
     {
       "date": "2026-12-02",
@@ -5264,10 +5264,10 @@
       "title": "AU Small Finance Bank up 7%; first SFB to get RBI's universal bank approval - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.85,
+      "car_5d": 4.98,
+      "car_20d": -11.75
     },
     {
       "date": "2026-12-02",
@@ -5275,10 +5275,10 @@
       "title": "Bank of Maharashtra Q1 profit up 23.2% at ₹1,593 cr on healthy NII growth - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -1.85,
+      "car_5d": 4.98,
+      "car_20d": -11.75
     },
     {
       "date": "2026-12-02",
@@ -5286,10 +5286,10 @@
       "title": "Kalyan Jewellers: Jefferies sees 36% upside on festive surge, wedding season momentum - The Financial Express",
       "category": "general",
       "source": "The Financial Express",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.86,
+      "car_5d": -1.4,
+      "car_20d": -0.88
     },
     {
       "date": "2026-12-02",
@@ -5297,10 +5297,10 @@
       "title": "DLF Q1 net profit rises 4% to Rs 794 crore; revenue and sales bookings decline on delayed launches - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.86,
+      "car_5d": -2.01,
+      "car_20d": 0.55
     },
     {
       "date": "2026-12-02",
@@ -5308,10 +5308,10 @@
       "title": "DLF Q1 FY27 result: Profit rises 4% to ₹794 cr despite 46% income fall - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.86,
+      "car_5d": -2.01,
+      "car_20d": 0.55
     },
     {
       "date": "2026-12-02",
@@ -5319,10 +5319,10 @@
       "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.07,
+      "car_5d": -2.03,
+      "car_20d": 3.57
     },
     {
       "date": "2026-12-02",
@@ -5330,10 +5330,10 @@
       "title": "Max Healthcare rallies 20% in 5 days; nears record high on healthy outlook - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 6.0,
+      "car_5d": 1.86,
+      "car_20d": 7.87
     },
     {
       "date": "2026-12-02",
@@ -5341,10 +5341,10 @@
       "title": "Stock Picks Today: Delhivery, NSE, Muthoot Finance, Sun Pharma, BEL, And More On Brokerages' Radar - NDTV Profit",
       "category": "general",
       "source": "NDTV Profit",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 6.0,
+      "car_5d": 1.86,
+      "car_20d": 7.87
     },
     {
       "date": "2026-12-02",
@@ -5352,10 +5352,10 @@
       "title": "HDFC Bank stock crashes 5%, Bank Nifty down over 3% as part-time chairman Chakraborty resigns - Moneycontrol.com",
       "category": "regulatory",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.53,
+      "car_5d": -0.17,
+      "car_20d": 0.21
     },
     {
       "date": "2026-12-02",
@@ -5363,10 +5363,10 @@
       "title": "Oberoi Realty Q1 results: Brokerages stay bullish after earnings; PL Capital retains Accumulate, Elara reiterates Buy - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.35,
+      "car_5d": -4.29,
+      "car_20d": -10.24
     },
     {
       "date": "2026-12-03",
@@ -7259,13 +7259,222 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "GROWW.NS",
+      "title": "Groww Shares In Focus: Motilal Oswal Sees 25% Upside As Regulatory Overhang Eases; Check Target Price - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "GROWW.NS",
+      "title": "CAS review: Nifty Capital Market index jumps 2%; Angel One, BSE lead rally - Business Standard",
+      "category": "general",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Samvardhana Motherson International Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Belrise Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Amara Raja Energy & Mobility Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Exide Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Uno Minda Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BELRISE.NS",
+      "title": "Bosch Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "ALKEM.NS",
+      "title": "Alkem Labs Jumps 5%; Gujarat Unit Gets USFDA Nod - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "ALKEM.NS",
+      "title": "Nifty Pharma jumps nearly 2%; Dr Reddy's, Sun Pharma and Cipla lead gains, dominate Nifty gainers... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Stock Picks Today: NSE, Dalmia Bharat, Bajaj Finance, Varun Beverages, And More On Brokerages' Radar - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BAJFINANCE.NS",
+      "title": "NBFC loans against shares, bonds surge 47% to Rs 39,136 crore in FY26 - The Economic Times",
+      "category": "general",
+      "source": "The Economic Times",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "BAJFINANCE.NS",
+      "title": "Bajaj Finance jumps over 7% as RBI removes restrictions on Insta EMI Card - The Financial Express",
+      "category": "regulatory",
+      "source": "The Financial Express",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "IST Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "Amara Raja Energy & Mobility Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "MRF.NS",
+      "title": "MRF stock hits record high on auto demand surge - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "MRF.NS",
+      "title": "TMPV tumbles on JLR hit in Q2; analysts cut outlook, flag structural risks - Business Standard",
+      "category": "earnings",
+      "source": "Business Standard",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "SUNPHARMA.NS",
+      "title": "Sun Pharma falls 1% post USFDA audit of Maharashtra plant - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 286,
-    "prompt_tokens": 43389,
-    "completion_tokens": 13066,
-    "runs": 74
+    "calls": 290,
+    "prompt_tokens": 44017,
+    "completion_tokens": 13251,
+    "runs": 75
   },
   "run_history": [
     {
@@ -8304,6 +8513,20 @@
       "llm_calls": 3,
       "day_pnl_pct": 0.0,
       "nifty": 25274.85,
+      "universe": 500,
+      "stage1": 493,
+      "dry_run": false
+    },
+    {
+      "date": "2026-12-31",
+      "portfolio_value": 104894.93,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.27,
+      "nifty": 25309.9,
       "universe": 500,
       "stage1": 493,
       "dry_run": false
