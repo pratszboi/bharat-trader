@@ -5374,10 +5374,10 @@
       "title": "Nifty Pharma index rises 2% as Sun Pharma, Lupin receive USFDA approval - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.04,
+      "car_5d": -0.97,
+      "car_20d": 3.31
     },
     {
       "date": "2026-12-03",
@@ -5385,10 +5385,10 @@
       "title": "Nuvama retains 'Buy' on Neuland Labs, sees CMS, peptide-driven growth - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.4,
+      "car_5d": -1.68,
+      "car_20d": 8.75
     },
     {
       "date": "2026-12-03",
@@ -5396,10 +5396,10 @@
       "title": "HUL Q3 net profit more than doubles to ₹6,607 crore on demerger gain - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.63,
+      "car_5d": 2.15,
+      "car_20d": -0.05
     },
     {
       "date": "2026-12-03",
@@ -5407,10 +5407,10 @@
       "title": "HUL Q2FY26 volume growth flat amid GST transition; profit rises 3.6% - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.63,
+      "car_5d": 2.15,
+      "car_20d": -0.05
     },
     {
       "date": "2026-12-03",
@@ -5418,10 +5418,10 @@
       "title": "HUL sees profit booking after Q1FY25 results beat estimates; down 3% - Business Standard",
       "category": "earnings",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.63,
+      "car_5d": 2.15,
+      "car_20d": -0.05
     },
     {
       "date": "2026-12-03",
@@ -5429,10 +5429,10 @@
       "title": "Hindustan Unilever cracks 5% as Q2 show misses Street's estimates, margins disappoint - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.63,
+      "car_5d": 2.15,
+      "car_20d": -0.05
     },
     {
       "date": "2026-12-03",
@@ -5440,10 +5440,10 @@
       "title": "ICICI Sec upgrades HUL to 'Buy' on GST-led volume, premium growth outlook - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 1.63,
+      "car_5d": 2.15,
+      "car_20d": -0.05
     },
     {
       "date": "2026-12-03",
@@ -5451,10 +5451,10 @@
       "title": "NSE jumps 5% to new high on ICICI Sec's 'buy' call; target signals 20% rise - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -2.65,
+      "car_5d": -0.31,
+      "car_20d": -7.05
     },
     {
       "date": "2026-12-03",
@@ -5462,10 +5462,10 @@
       "title": "Bank Nifty falls 1% as analysts expect 50 bps rate hike by RBI post-strong Q2 GDP - Moneycontrol.com",
       "category": "earnings",
       "source": "Moneycontrol.com",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": -0.18,
+      "car_5d": -1.2,
+      "car_20d": -0.81
     },
     {
       "date": "2026-12-03",
@@ -5473,10 +5473,10 @@
       "title": "Urban Company jumps 16% after SBI MF buys additional stake via bulk deal - Business Standard",
       "category": "regulatory",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.35,
+      "car_5d": -0.31,
+      "car_20d": 5.11
     },
     {
       "date": "2026-12-03",
@@ -5484,10 +5484,10 @@
       "title": "Nifty Pharma index hits record high; Sun, Laurus, Zydus, Sai rally up to 6% - Business Standard",
       "category": "general",
       "source": "Business Standard",
-      "done": false,
-      "car_1d": null,
-      "car_5d": null,
-      "car_20d": null
+      "done": true,
+      "car_1d": 0.35,
+      "car_5d": -0.31,
+      "car_20d": 5.11
     },
     {
       "date": "2026-12-05",
@@ -7468,13 +7468,134 @@
       "car_1d": null,
       "car_5d": null,
       "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "CHALET.NS",
+      "title": "IndiGo, Air India, SpiceJet: Falling ATF Costs Offer Relief, But Where Is The Passenger Growth? - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "SONACOMS.NS",
+      "title": "Sona BLW Precision Forgings Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "SONACOMS.NS",
+      "title": "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target... - Moneycontrol.com",
+      "category": "general",
+      "source": "Moneycontrol.com",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "SONACOMS.NS",
+      "title": "SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "BELRISE.NS",
+      "title": "Craftsman Automation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "CRAFTSMAN.NS",
+      "title": "PPAP Automotive Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "GABRIEL.NS",
+      "title": "Milestone Gears Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "GABRIEL.NS",
+      "title": "Samvardhana Motherson International Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "GABRIEL.NS",
+      "title": "IST Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "GABRIEL.NS",
+      "title": "Gabriel India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+      "category": "general",
+      "source": "NDTV Profit",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "POWERGRID.NS",
+      "title": "US Midterm Election Results Impact Decoded: Can Sensex, Nifty hit new peak? Gold, silver rates rebound with Trump loss - Livemint",
+      "category": "earnings",
+      "source": "Livemint",
+      "done": false,
+      "car_1d": null,
+      "car_5d": null,
+      "car_20d": null
     }
   ],
   "llm_usage": {
-    "calls": 290,
-    "prompt_tokens": 44017,
-    "completion_tokens": 13251,
-    "runs": 75
+    "calls": 294,
+    "prompt_tokens": 44645,
+    "completion_tokens": 13455,
+    "runs": 76
   },
   "run_history": [
     {
@@ -8530,6 +8651,20 @@
       "universe": 500,
       "stage1": 493,
       "dry_run": false
+    },
+    {
+      "date": "2027-01-01",
+      "portfolio_value": 104703.13,
+      "cash": 26913.23,
+      "n_positions": 5,
+      "regime": "NORMAL",
+      "trades": 0,
+      "llm_calls": 4,
+      "day_pnl_pct": -0.18,
+      "nifty": 25275.5,
+      "universe": 500,
+      "stage1": 493,
+      "dry_run": false
     }
   ],
   "locked_date": null,
@@ -8543,9 +8678,11 @@
       ]
     },
     "news": {
-      "ok": 19,
-      "failed": 0,
-      "items": []
+      "ok": 18,
+      "failed": 1,
+      "items": [
+        "NYKAA.NS (no Google News headlines)"
+      ]
     },
     "llm_groq": {
       "ok": 4,
